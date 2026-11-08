@@ -34,3 +34,7 @@ python backend\llm_runner\merge_check.py --model gpt-5.6-terra --run-dir <RunDir
 ## 額度
 
 OpenAI 的 mini 與 nano 小模型共用每個 UTC 日 10,000,000 token 的免費額度(UTC 00:00 = 台灣 08:00 重置)。一次 300 題約 440 萬到 550 萬 token(實測:比較基準 gpt-5.4-mini 推理強度 medium 為 4,793,649(2026-12-23);12-23 改程式前的舊版 gpt-4o-mini 約 442 萬、gpt-5-nano 約 549 萬、gpt-5-mini 為 4,936,782),所以兩個模型**不放在同一天跑**:各自一個額度日,啟動前先看 `python -m app.agent.usage_tracker`(在 `backend/` 下)確認當天已用多少。
+
+## Gemini 版(launch_gemini.ps1)
+
+`launch_gemini.ps1 -Model gemini-3.1-flash-lite|gemini-3.5-flash-lite -RunDir <RunDir> -Python <python.exe> [-Limit N] [-Resume] [-DryRun]`:模型經子程序環境變數 `GOOGLE_GENAI_MODEL` 傳入,由 `run_gemini.py` 在程序內把 `OPENAI_API_KEY` 設成空字串(PowerShell 設空字串等於刪除變數,系統會再從 `backend/.env` 讀到 OpenAI 金鑰而悄悄用 OpenAI);Google 金鑰來自 `backend/.env` 的 `GOOGLE_API_KEY`(不進 git)。先跑訓練集 150 題(2 個分片),跑完再跑獨立測試集 150 題,兩段的起訖時間寫在 `<RunDir>\phases.json`,用量與耗時依這兩個時間窗分開記。免費額度約每個模型每天 500 次呼叫,用完時回覆是 fallback 形式,用 `drop_failed.py --apply` 移除後隔天 `-Resume` 續跑。`-DryRun` 只產生 `driver.ps1`、不啟動任何程序。
