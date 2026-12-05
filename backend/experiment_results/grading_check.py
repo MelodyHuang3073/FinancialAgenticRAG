@@ -5,7 +5,7 @@ catches inconsistencies that need no reading:
 
   1. every label file is well formed (300 questions, ids unique, label in C/S/P/W);
   2. every label other than C names the rule it was judged by, and the label is one that rule allows
-     (a decision-table row 1-22 of section 9.5, or a section 9.4 rule such as "9.4-6");
+     (a decision-table row 1-23 of section 9.5, or a section 9.4 rule such as "9.4-6");
   3. across groups: any question whose label differs between groups is listed, with each group's rule,
      so the answers can be re-read together and unified.
 
@@ -21,7 +21,7 @@ ANY = set(LABELS)
 ROW_LABELS = {
     1: {"S"}, 2: {"P"}, 3: {"W"}, 4: {"S"}, 5: {"P"}, 6: {"P", "W"}, 7: {"C"}, 8: {"C"},
     9: ANY, 10: {"C", "S"}, 11: {"P"}, 12: {"P"}, 13: {"W"}, 14: {"W"}, 15: {"P"}, 16: {"P"},
-    17: {"C"}, 18: {"P", "W"}, 19: {"C", "P", "W"}, 20: {"C"}, 21: ANY, 22: ANY,
+    17: {"C"}, 18: {"P", "W"}, 19: {"C", "P", "W"}, 20: {"C"}, 21: ANY, 22: ANY, 23: {"P"},
 }
 #: Labels each section 9.4 rule allows ("9.4-<n>").
 TEXT_LABELS = {

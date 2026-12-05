@@ -356,7 +356,7 @@
  {
   "doc_name": "COSTCO_2025_10K",
   "question": "Looking at recent years, is Costco's gross margin steady (within roughly 2 percentage points year to year)? If the metric is not relevant for a company like Costco, explain why instead.",
-  "answer": "Yes, the margins have been consistent. Gross margin was 12.8% in fiscal 2025 versus 12.6% in fiscal 2024, a change of +0.2 percentage points.",
+  "answer": "Yes, the margins have been consistent. Gross margin was 11.1% in fiscal 2025 versus 10.9% in fiscal 2024 (net sales less merchandise costs, as printed in the filing), a change of +0.2 percentage points. A total-revenue basis that includes membership fees (12.8% versus 12.6%) is also acceptable.",
   "question_type": "domain-relevant"
  },
  {

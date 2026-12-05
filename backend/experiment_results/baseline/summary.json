@@ -8,31 +8,31 @@
  },
  "train": {
   "n": 150,
-  "C": 145,
+  "C": 144,
   "S": 0,
-  "P": 2,
+  "P": 3,
   "W": 3
  },
  "test": {
   "n": 150,
-  "C": 135,
+  "C": 136,
   "S": 1,
-  "P": 9,
+  "P": 8,
   "W": 5
  },
  "by_type": {
   "domain-relevant": {
    "n": 100,
-   "C": 92,
+   "C": 93,
    "S": 0,
-   "P": 6,
+   "P": 5,
    "W": 2
   },
   "metrics-generated": {
    "n": 100,
-   "C": 94,
+   "C": 93,
    "S": 1,
-   "P": 2,
+   "P": 3,
    "W": 3
   },
   "novel-generated": {
@@ -53,9 +53,9 @@
   },
   "train/metrics-generated": {
    "n": 50,
-   "C": 50,
+   "C": 49,
    "S": 0,
-   "P": 0,
+   "P": 1,
    "W": 0
   },
   "train/novel-generated": {
@@ -67,9 +67,9 @@
   },
   "test/domain-relevant": {
    "n": 50,
-   "C": 44,
+   "C": 45,
    "S": 0,
-   "P": 4,
+   "P": 3,
    "W": 2
   },
   "test/metrics-generated": {
@@ -88,6 +88,11 @@
   }
  },
  "not_correct": [
+  {
+   "id": "train-82",
+   "label": "P",
+   "rule": 2
+  },
   {
    "id": "train-109",
    "label": "W",
@@ -130,11 +135,6 @@
   },
   {
    "id": "out-45",
-   "label": "P",
-   "rule": "9.4-4"
-  },
-  {
-   "id": "out-60",
    "label": "P",
    "rule": "9.4-4"
   },

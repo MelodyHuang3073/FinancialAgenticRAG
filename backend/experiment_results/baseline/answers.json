@@ -1144,8 +1144,9 @@
   "answer": "General Mills’ FY2019 cash conversion cycle (CCC) was -3.72 days.  \n\nI computed this from DIO = 365*(average inventory 1,600.75)/COGS 11,108.4 = 52.61 days; DSO = 365*(average receivables 1,681.95)/Net sales 16,865.2 = 36.40 days; and DPO = 365*(average accounts payable 2,800.15)/(COGS + change in inventory 11,025.5) = 92.73 days, giving CCC = 52.61 + 36.40 - 92.73 = -3.72 days.  \n\nInputs are taken from the Form 10‑K tables: \"Inventories\" $1,559.3 (2019) and $1,642.2 (2018), \"Receivables\" $1,679.7 (2019) and $1,684.2 (2018), \"Accounts payable\" $2,854.1 (2019) and $2,746.2 (2018), \"Cost of sales\" $11,108.4 and \"Net sales\" $16,865.2.",
   "error": null,
   "elapsed": 37.6,
-  "label": "C",
-  "rule": null
+  "label": "P",
+  "rule": 2,
+  "note": "要求兩位小數,財報金額算出 -3.70,答 -3.72,差兩位"
  },
  {
   "id": "train-83",
@@ -3002,14 +3003,14 @@
   "doc_name": "COSTCO_2025_10K",
   "question_type": "domain-relevant",
   "question": "Looking at recent years, is Costco's gross margin steady (within roughly 2 percentage points year to year)? If the metric is not relevant for a company like Costco, explain why instead.",
-  "gold": "Yes, the margins have been consistent. Gross margin was 12.8% in fiscal 2025 versus 12.6% in fiscal 2024, a change of +0.2 percentage points.",
+  "gold": "Yes, the margins have been consistent. Gross margin was 11.1% in fiscal 2025 versus 10.9% in fiscal 2024 (net sales less merchandise costs, as printed in the filing), a change of +0.2 percentage points. A total-revenue basis that includes membership fees (12.8% versus 12.6%) is also acceptable.",
   "answer": "Yes. Costco’s gross margin (gross profit / net sales) was about **11.1%** in 2025, **10.9%** in 2024 and **10.6%** in 2023, so year-to-year swings were small (≈+0.2 and +0.3 percentage points) and well within roughly 2 percentage points. These percentages come from net sales (269,912; 249,625; 237,710) less merchandise costs (239,886; 222,358; 212,586) as reported in the filing. This conclusion rests on the filing’s reported lines for \"Net sales\" and \"Merchandise costs.\"",
   "error": null,
   "elapsed": 23.2,
-  "label": "P",
-  "rule": "9.4-4",
+  "label": "C",
+  "rule": null,
   "form": "D",
-  "note": "結論 Yes 對,但毛利率用淨銷售額為分母(11.1%、10.9%),標準答案是含會員費的總營收(12.8%、12.6%)"
+  "note": "標準答案 2026-12-06 更正為財報印的淨銷售口徑 11.1%、10.9%(含會員費的總營收口徑 12.8%、12.6% 也接受);答案結論與數字符合,判 C"
  },
  {
   "id": "out-61",

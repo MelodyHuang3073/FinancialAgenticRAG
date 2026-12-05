@@ -406,8 +406,8 @@
  },
  {
   "id": "train-82",
-  "label": "C",
-  "rule": null
+  "label": "P",
+  "rule": 2
  },
  {
   "id": "train-83",
@@ -1046,8 +1046,8 @@
  },
  {
   "id": "out-60",
-  "label": "P",
-  "rule": "9.4-4"
+  "label": "C",
+  "rule": null
  },
  {
   "id": "out-61",
