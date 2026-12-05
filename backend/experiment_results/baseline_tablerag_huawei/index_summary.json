@@ -1,0 +1,590 @@
+{
+ "3M_2018_10K": {
+  "tables_loaded": 74,
+  "tables_failed": 0,
+  "chunks": 849,
+  "embed_seconds": 64,
+  "load_seconds": 2
+ },
+ "3M_2022_10K": {
+  "tables_loaded": 66,
+  "tables_failed": 0,
+  "chunks": 1333,
+  "embed_seconds": 85,
+  "load_seconds": 2
+ },
+ "3M_2023Q2_10Q": {
+  "tables_loaded": 41,
+  "tables_failed": 0,
+  "chunks": 526,
+  "embed_seconds": 42,
+  "load_seconds": 1
+ },
+ "ACTIVISIONBLIZZARD_2019_10K": {
+  "tables_loaded": 60,
+  "tables_failed": 0,
+  "chunks": 914,
+  "embed_seconds": 55,
+  "load_seconds": 1
+ },
+ "ADOBE_2015_10K": {
+  "tables_loaded": 37,
+  "tables_failed": 0,
+  "chunks": 659,
+  "embed_seconds": 34,
+  "load_seconds": 1
+ },
+ "ADOBE_2016_10K": {
+  "tables_loaded": 50,
+  "tables_failed": 0,
+  "chunks": 593,
+  "embed_seconds": 45,
+  "load_seconds": 1
+ },
+ "ADOBE_2017_10K": {
+  "tables_loaded": 49,
+  "tables_failed": 0,
+  "chunks": 576,
+  "embed_seconds": 42,
+  "load_seconds": 1
+ },
+ "ADOBE_2022_10K": {
+  "tables_loaded": 26,
+  "tables_failed": 0,
+  "chunks": 514,
+  "embed_seconds": 30,
+  "load_seconds": 1
+ },
+ "AES_2022_10K": {
+  "tables_loaded": 81,
+  "tables_failed": 0,
+  "chunks": 1291,
+  "embed_seconds": 92,
+  "load_seconds": 2
+ },
+ "AMAZON_2017_10K": {
+  "tables_loaded": 37,
+  "tables_failed": 0,
+  "chunks": 439,
+  "embed_seconds": 29,
+  "load_seconds": 1
+ },
+ "AMAZON_2019_10K": {
+  "tables_loaded": 34,
+  "tables_failed": 0,
+  "chunks": 413,
+  "embed_seconds": 29,
+  "load_seconds": 1
+ },
+ "AMCOR_2020_10K": {
+  "tables_loaded": 66,
+  "tables_failed": 0,
+  "chunks": 860,
+  "embed_seconds": 58,
+  "load_seconds": 1
+ },
+ "AMCOR_2022_8K_2022_07_01": {
+  "tables_loaded": 0,
+  "tables_failed": 0,
+  "chunks": 33,
+  "embed_seconds": 2,
+  "load_seconds": 0
+ },
+ "AMCOR_2023_10K": {
+  "tables_loaded": 57,
+  "tables_failed": 0,
+  "chunks": 714,
+  "embed_seconds": 48,
+  "load_seconds": 1
+ },
+ "AMCOR_2023Q2_10Q": {
+  "tables_loaded": 32,
+  "tables_failed": 0,
+  "chunks": 199,
+  "embed_seconds": 16,
+  "load_seconds": 1
+ },
+ "AMCOR_2023Q4_EARNINGS": {
+  "tables_loaded": 8,
+  "tables_failed": 0,
+  "chunks": 73,
+  "embed_seconds": 6,
+  "load_seconds": 0
+ },
+ "AMD_2015_10K": {
+  "tables_loaded": 54,
+  "tables_failed": 2,
+  "chunks": 1080,
+  "embed_seconds": 60,
+  "load_seconds": 1
+ },
+ "AMD_2022_10K": {
+  "tables_loaded": 39,
+  "tables_failed": 0,
+  "chunks": 592,
+  "embed_seconds": 40,
+  "load_seconds": 1
+ },
+ "AMERICANEXPRESS_2022_10K": {
+  "tables_loaded": 80,
+  "tables_failed": 0,
+  "chunks": 1193,
+  "embed_seconds": 81,
+  "load_seconds": 2
+ },
+ "AMERICANWATERWORKS_2020_10K": {
+  "tables_loaded": 63,
+  "tables_failed": 0,
+  "chunks": 888,
+  "embed_seconds": 60,
+  "load_seconds": 1
+ },
+ "AMERICANWATERWORKS_2021_10K": {
+  "tables_loaded": 63,
+  "tables_failed": 0,
+  "chunks": 976,
+  "embed_seconds": 64,
+  "load_seconds": 1
+ },
+ "AMERICANWATERWORKS_2022_10K": {
+  "tables_loaded": 71,
+  "tables_failed": 0,
+  "chunks": 1452,
+  "embed_seconds": 91,
+  "load_seconds": 2
+ },
+ "BESTBUY_2017_10K": {
+  "tables_loaded": 54,
+  "tables_failed": 0,
+  "chunks": 519,
+  "embed_seconds": 38,
+  "load_seconds": 1
+ },
+ "BESTBUY_2019_10K": {
+  "tables_loaded": 54,
+  "tables_failed": 0,
+  "chunks": 531,
+  "embed_seconds": 36,
+  "load_seconds": 1
+ },
+ "BESTBUY_2023_10K": {
+  "tables_loaded": 33,
+  "tables_failed": 0,
+  "chunks": 434,
+  "embed_seconds": 34,
+  "load_seconds": 1
+ },
+ "BESTBUY_2024Q2_10Q": {
+  "tables_loaded": 20,
+  "tables_failed": 0,
+  "chunks": 158,
+  "embed_seconds": 17,
+  "load_seconds": 0
+ },
+ "BLOCK_2016_10K": {
+  "tables_loaded": 47,
+  "tables_failed": 0,
+  "chunks": 557,
+  "embed_seconds": 30,
+  "load_seconds": 1
+ },
+ "BLOCK_2020_10K": {
+  "tables_loaded": 55,
+  "tables_failed": 0,
+  "chunks": 781,
+  "embed_seconds": 53,
+  "load_seconds": 1
+ },
+ "BOEING_2018_10K": {
+  "tables_loaded": 72,
+  "tables_failed": 0,
+  "chunks": 573,
+  "embed_seconds": 42,
+  "load_seconds": 2
+ },
+ "BOEING_2022_10K": {
+  "tables_loaded": 74,
+  "tables_failed": 0,
+  "chunks": 756,
+  "embed_seconds": 56,
+  "load_seconds": 2
+ },
+ "COCACOLA_2017_10K": {
+  "tables_loaded": 80,
+  "tables_failed": 0,
+  "chunks": 1090,
+  "embed_seconds": 66,
+  "load_seconds": 2
+ },
+ "COCACOLA_2021_10K": {
+  "tables_loaded": 67,
+  "tables_failed": 0,
+  "chunks": 1019,
+  "embed_seconds": 66,
+  "load_seconds": 1
+ },
+ "COCACOLA_2022_10K": {
+  "tables_loaded": 67,
+  "tables_failed": 0,
+  "chunks": 991,
+  "embed_seconds": 61,
+  "load_seconds": 2
+ },
+ "CORNING_2020_10K": {
+  "tables_loaded": 71,
+  "tables_failed": 0,
+  "chunks": 612,
+  "embed_seconds": 45,
+  "load_seconds": 2
+ },
+ "CORNING_2021_10K": {
+  "tables_loaded": 67,
+  "tables_failed": 0,
+  "chunks": 611,
+  "embed_seconds": 48,
+  "load_seconds": 2
+ },
+ "CORNING_2022_10K": {
+  "tables_loaded": 56,
+  "tables_failed": 0,
+  "chunks": 701,
+  "embed_seconds": 50,
+  "load_seconds": 1
+ },
+ "COSTCO_2021_10K": {
+  "tables_loaded": 29,
+  "tables_failed": 0,
+  "chunks": 333,
+  "embed_seconds": 21,
+  "load_seconds": 1
+ },
+ "CVSHEALTH_2018_10K": {
+  "tables_loaded": 71,
+  "tables_failed": 0,
+  "chunks": 2006,
+  "embed_seconds": 116,
+  "load_seconds": 2
+ },
+ "CVSHEALTH_2022_10K": {
+  "tables_loaded": 66,
+  "tables_failed": 0,
+  "chunks": 1226,
+  "embed_seconds": 80,
+  "load_seconds": 1
+ },
+ "FOOTLOCKER_2022_8K_dated_2022_08_19": {
+  "tables_loaded": 0,
+  "tables_failed": 0,
+  "chunks": 120,
+  "embed_seconds": 6,
+  "load_seconds": 0
+ },
+ "FOOTLOCKER_2022_8K_dated_2022_05_20": {
+  "tables_loaded": 1,
+  "tables_failed": 0,
+  "chunks": 10,
+  "embed_seconds": 1,
+  "load_seconds": 0
+ },
+ "GENERALMILLS_2019_10K": {
+  "tables_loaded": 74,
+  "tables_failed": 0,
+  "chunks": 649,
+  "embed_seconds": 51,
+  "load_seconds": 2
+ },
+ "GENERALMILLS_2020_10K": {
+  "tables_loaded": 53,
+  "tables_failed": 0,
+  "chunks": 634,
+  "embed_seconds": 49,
+  "load_seconds": 1
+ },
+ "GENERALMILLS_2022_10K": {
+  "tables_loaded": 61,
+  "tables_failed": 0,
+  "chunks": 594,
+  "embed_seconds": 46,
+  "load_seconds": 1
+ },
+ "JOHNSON_JOHNSON_2022_10K": {
+  "tables_loaded": 56,
+  "tables_failed": 0,
+  "chunks": 764,
+  "embed_seconds": 56,
+  "load_seconds": 1
+ },
+ "JOHNSON_JOHNSON_2022Q4_EARNINGS": {
+  "tables_loaded": 20,
+  "tables_failed": 0,
+  "chunks": 84,
+  "embed_seconds": 24,
+  "load_seconds": 1
+ },
+ "JOHNSON_JOHNSON_2023_8K_dated_2023_08_30": {
+  "tables_loaded": 17,
+  "tables_failed": 0,
+  "chunks": 87,
+  "embed_seconds": 8,
+  "load_seconds": 0
+ },
+ "JOHNSON_JOHNSON_2023Q2_EARNINGS": {
+  "tables_loaded": 20,
+  "tables_failed": 0,
+  "chunks": 81,
+  "embed_seconds": 24,
+  "load_seconds": 0
+ },
+ "JPMORGAN_2021Q1_10Q": {
+  "tables_loaded": 118,
+  "tables_failed": 0,
+  "chunks": 884,
+  "embed_seconds": 79,
+  "load_seconds": 3
+ },
+ "JPMORGAN_2022_10K": {
+  "tables_loaded": 157,
+  "tables_failed": 0,
+  "chunks": 2142,
+  "embed_seconds": 201,
+  "load_seconds": 4
+ },
+ "JPMORGAN_2022Q2_10Q": {
+  "tables_loaded": 135,
+  "tables_failed": 0,
+  "chunks": 982,
+  "embed_seconds": 103,
+  "load_seconds": 3
+ },
+ "JPMORGAN_2023Q2_10Q": {
+  "tables_loaded": 144,
+  "tables_failed": 0,
+  "chunks": 1102,
+  "embed_seconds": 116,
+  "load_seconds": 3
+ },
+ "KRAFTHEINZ_2019_10K": {
+  "tables_loaded": 80,
+  "tables_failed": 0,
+  "chunks": 810,
+  "embed_seconds": 60,
+  "load_seconds": 2
+ },
+ "LOCKHEEDMARTIN_2020_10K": {
+  "tables_loaded": 41,
+  "tables_failed": 0,
+  "chunks": 745,
+  "embed_seconds": 47,
+  "load_seconds": 1
+ },
+ "LOCKHEEDMARTIN_2021_10K": {
+  "tables_loaded": 40,
+  "tables_failed": 0,
+  "chunks": 776,
+  "embed_seconds": 52,
+  "load_seconds": 1
+ },
+ "LOCKHEEDMARTIN_2022_10K": {
+  "tables_loaded": 43,
+  "tables_failed": 0,
+  "chunks": 724,
+  "embed_seconds": 49,
+  "load_seconds": 1
+ },
+ "MGMRESORTS_2018_10K": {
+  "tables_loaded": 70,
+  "tables_failed": 0,
+  "chunks": 974,
+  "embed_seconds": 62,
+  "load_seconds": 2
+ },
+ "MGMRESORTS_2020_10K": {
+  "tables_loaded": 49,
+  "tables_failed": 0,
+  "chunks": 840,
+  "embed_seconds": 56,
+  "load_seconds": 1
+ },
+ "MGMRESORTS_2022_10K": {
+  "tables_loaded": 53,
+  "tables_failed": 0,
+  "chunks": 1001,
+  "embed_seconds": 64,
+  "load_seconds": 1
+ },
+ "MGMRESORTS_2022Q4_EARNINGS": {
+  "tables_loaded": 9,
+  "tables_failed": 0,
+  "chunks": 67,
+  "embed_seconds": 7,
+  "load_seconds": 0
+ },
+ "MGMRESORTS_2023Q2_10Q": {
+  "tables_loaded": 34,
+  "tables_failed": 0,
+  "chunks": 266,
+  "embed_seconds": 23,
+  "load_seconds": 1
+ },
+ "MICROSOFT_2016_10K": {
+  "tables_loaded": 1,
+  "tables_failed": 0,
+  "chunks": 558,
+  "embed_seconds": 36,
+  "load_seconds": 0
+ },
+ "MICROSOFT_2023_10K": {
+  "tables_loaded": 39,
+  "tables_failed": 0,
+  "chunks": 509,
+  "embed_seconds": 36,
+  "load_seconds": 1
+ },
+ "NETFLIX_2015_10K": {
+  "tables_loaded": 33,
+  "tables_failed": 0,
+  "chunks": 355,
+  "embed_seconds": 24,
+  "load_seconds": 1
+ },
+ "NETFLIX_2017_10K": {
+  "tables_loaded": 35,
+  "tables_failed": 0,
+  "chunks": 354,
+  "embed_seconds": 21,
+  "load_seconds": 1
+ },
+ "NIKE_2018_10K": {
+  "tables_loaded": 41,
+  "tables_failed": 0,
+  "chunks": 577,
+  "embed_seconds": 42,
+  "load_seconds": 1
+ },
+ "NIKE_2019_10K": {
+  "tables_loaded": 40,
+  "tables_failed": 0,
+  "chunks": 558,
+  "embed_seconds": 42,
+  "load_seconds": 1
+ },
+ "NIKE_2021_10K": {
+  "tables_loaded": 43,
+  "tables_failed": 0,
+  "chunks": 616,
+  "embed_seconds": 44,
+  "load_seconds": 1
+ },
+ "NIKE_2023_10K": {
+  "tables_loaded": 39,
+  "tables_failed": 0,
+  "chunks": 535,
+  "embed_seconds": 33,
+  "load_seconds": 1
+ },
+ "PAYPAL_2022_10K": {
+  "tables_loaded": 56,
+  "tables_failed": 0,
+  "chunks": 711,
+  "embed_seconds": 66,
+  "load_seconds": 1
+ },
+ "PEPSICO_2021_10K": {
+  "tables_loaded": 68,
+  "tables_failed": 0,
+  "chunks": 1585,
+  "embed_seconds": 101,
+  "load_seconds": 2
+ },
+ "PEPSICO_2022_10K": {
+  "tables_loaded": 73,
+  "tables_failed": 0,
+  "chunks": 1682,
+  "embed_seconds": 111,
+  "load_seconds": 2
+ },
+ "PEPSICO_2023_8K_dated_2023_05_05": {
+  "tables_loaded": 3,
+  "tables_failed": 0,
+  "chunks": 10,
+  "embed_seconds": 1,
+  "load_seconds": 0
+ },
+ "PEPSICO_2023_8K_dated_2023_05_30": {
+  "tables_loaded": 6,
+  "tables_failed": 0,
+  "chunks": 752,
+  "embed_seconds": 41,
+  "load_seconds": 0
+ },
+ "PEPSICO_2023Q1_EARNINGS": {
+  "tables_loaded": 12,
+  "tables_failed": 0,
+  "chunks": 61,
+  "embed_seconds": 6,
+  "load_seconds": 0
+ },
+ "PFIZER_2021_10K": {
+  "tables_loaded": 49,
+  "tables_failed": 0,
+  "chunks": 1044,
+  "embed_seconds": 78,
+  "load_seconds": 1
+ },
+ "Pfizer_2023Q2_10Q": {
+  "tables_loaded": 32,
+  "tables_failed": 0,
+  "chunks": 398,
+  "embed_seconds": 28,
+  "load_seconds": 1
+ },
+ "ULTABEAUTY_2023_10K": {
+  "tables_loaded": 36,
+  "tables_failed": 0,
+  "chunks": 462,
+  "embed_seconds": 30,
+  "load_seconds": 1
+ },
+ "ULTABEAUTY_2023Q4_EARNINGS": {
+  "tables_loaded": 5,
+  "tables_failed": 0,
+  "chunks": 32,
+  "embed_seconds": 3,
+  "load_seconds": 0
+ },
+ "VERIZON_2021_10K": {
+  "tables_loaded": 58,
+  "tables_failed": 0,
+  "chunks": 694,
+  "embed_seconds": 45,
+  "load_seconds": 1
+ },
+ "VERIZON_2022_10K": {
+  "tables_loaded": 57,
+  "tables_failed": 0,
+  "chunks": 684,
+  "embed_seconds": 35,
+  "load_seconds": 1
+ },
+ "WALMART_2018_10K": {
+  "tables_loaded": 62,
+  "tables_failed": 0,
+  "chunks": 1335,
+  "embed_seconds": 79,
+  "load_seconds": 2
+ },
+ "WALMART_2019_10K": {
+  "tables_loaded": 47,
+  "tables_failed": 0,
+  "chunks": 688,
+  "embed_seconds": 47,
+  "load_seconds": 1
+ },
+ "WALMART_2020_10K": {
+  "tables_loaded": 48,
+  "tables_failed": 0,
+  "chunks": 845,
+  "embed_seconds": 53,
+  "load_seconds": 1
+ }
+}
