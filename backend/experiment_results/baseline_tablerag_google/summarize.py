@@ -16,18 +16,18 @@ def tab(sel):
 
 
 out = {"all": tab(rows)}
-for name, key in (("train", "original"),):
+for name, key in (("train", "original"), ("out", "outsample")):
     out[name] = tab([r for r in rows if r["set"] == key])
 out["by_type"] = {t: tab([r for r in rows if r["question_type"] == t]) for t in sorted({r["question_type"] for r in rows})}
 out["by_type_and_set"] = {f"{s}/{t}": tab([r for r in rows if r["set"] == s and r["question_type"] == t])
-                          for s in ("original",) for t in sorted({r["question_type"] for r in rows})}
+                          for s in ("original", "outsample") for t in sorted({r["question_type"] for r in rows})}
 out["not_correct"] = [{"id": r["id"], "label": r["label"], "rule": r["rule"], "final_answer": r["final_answer"]}
                       for r in rows if r["label"] != "C"]
 out["errors"] = sum(bool(r["error"]) for r in rows)
 e = [r["elapsed"] for r in rows]
 out["seconds_per_question"] = {"mean": round(st.mean(e), 1), "median": round(st.median(e), 1), "max": round(max(e), 1)}
 use = {}
-for name in ("train", "rerun", "trials"):
+for name in ("train", "out", "rerun", "trials", "out_trial"):
     c = collections.Counter()
     for line in open(os.path.join(HERE, "usage_ledger", f"{name}.jsonl"), encoding="utf-8"):
         d = json.loads(line)
@@ -37,6 +37,6 @@ for name in ("train", "rerun", "trials"):
         c["capped_replies"] += d["completion_tokens"] >= 4000
     use[name] = dict(c)
 out["usage"] = use
-out["usage"]["final_runs_total_tokens"] = use["train"]["total_tokens"] + use["rerun"]["total_tokens"]
+out["usage"]["final_runs_total_tokens"] = use["train"]["total_tokens"] + use["out"]["total_tokens"] + use["rerun"]["total_tokens"]
 json.dump(out, open(os.path.join(HERE, "summary.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(json.dumps(out, ensure_ascii=False, indent=1))
