@@ -1,0 +1,783 @@
+{
+ "all": {
+  "n": 150,
+  "C": 41,
+  "S": 0,
+  "P": 6,
+  "W": 103,
+  "with_final_answer": 58,
+  "C_among_final_answers": 41,
+  "used_all_5_rounds": 108,
+  "empty_answer": 0
+ },
+ "train": {
+  "n": 150,
+  "C": 41,
+  "S": 0,
+  "P": 6,
+  "W": 103,
+  "with_final_answer": 58,
+  "C_among_final_answers": 41,
+  "used_all_5_rounds": 108,
+  "empty_answer": 0
+ },
+ "by_type": {
+  "domain-relevant": {
+   "n": 50,
+   "C": 12,
+   "S": 0,
+   "P": 5,
+   "W": 33,
+   "with_final_answer": 19,
+   "C_among_final_answers": 12,
+   "used_all_5_rounds": 32,
+   "empty_answer": 0
+  },
+  "metrics-generated": {
+   "n": 50,
+   "C": 21,
+   "S": 0,
+   "P": 0,
+   "W": 29,
+   "with_final_answer": 24,
+   "C_among_final_answers": 21,
+   "used_all_5_rounds": 35,
+   "empty_answer": 0
+  },
+  "novel-generated": {
+   "n": 50,
+   "C": 8,
+   "S": 0,
+   "P": 1,
+   "W": 41,
+   "with_final_answer": 15,
+   "C_among_final_answers": 8,
+   "used_all_5_rounds": 41,
+   "empty_answer": 0
+  }
+ },
+ "by_type_and_set": {
+  "original/domain-relevant": {
+   "n": 50,
+   "C": 12,
+   "S": 0,
+   "P": 5,
+   "W": 33,
+   "with_final_answer": 19,
+   "C_among_final_answers": 12,
+   "used_all_5_rounds": 32,
+   "empty_answer": 0
+  },
+  "original/metrics-generated": {
+   "n": 50,
+   "C": 21,
+   "S": 0,
+   "P": 0,
+   "W": 29,
+   "with_final_answer": 24,
+   "C_among_final_answers": 21,
+   "used_all_5_rounds": 35,
+   "empty_answer": 0
+  },
+  "original/novel-generated": {
+   "n": 50,
+   "C": 8,
+   "S": 0,
+   "P": 1,
+   "W": 41,
+   "with_final_answer": 15,
+   "C_among_final_answers": 8,
+   "used_all_5_rounds": 41,
+   "empty_answer": 0
+  }
+ },
+ "not_correct": [
+  {
+   "id": "train-2",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-3",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-4",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-5",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-6",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-7",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-8",
+   "label": "P",
+   "rule": "9.4-4",
+   "final_answer": true
+  },
+  {
+   "id": "train-9",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-10",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-12",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-14",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-15",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-17",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-18",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-23",
+   "label": "W",
+   "rule": 13,
+   "final_answer": true
+  },
+  {
+   "id": "train-24",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-25",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-26",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-27",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-28",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-29",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-33",
+   "label": "P",
+   "rule": 19,
+   "final_answer": true
+  },
+  {
+   "id": "train-35",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-37",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-40",
+   "label": "P",
+   "rule": 19,
+   "final_answer": true
+  },
+  {
+   "id": "train-41",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-42",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-44",
+   "label": "W",
+   "rule": 6,
+   "final_answer": true
+  },
+  {
+   "id": "train-45",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-46",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-48",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-49",
+   "label": "W",
+   "rule": 6,
+   "final_answer": true
+  },
+  {
+   "id": "train-51",
+   "label": "P",
+   "rule": "9.4-4",
+   "final_answer": true
+  },
+  {
+   "id": "train-52",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-54",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-55",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-56",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-58",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-59",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-60",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-61",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-62",
+   "label": "W",
+   "rule": 14,
+   "final_answer": true
+  },
+  {
+   "id": "train-63",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-64",
+   "label": "W",
+   "rule": 6,
+   "final_answer": true
+  },
+  {
+   "id": "train-65",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-66",
+   "label": "W",
+   "rule": 13,
+   "final_answer": true
+  },
+  {
+   "id": "train-69",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-71",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-73",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-74",
+   "label": "P",
+   "rule": "9.4-4",
+   "final_answer": true
+  },
+  {
+   "id": "train-76",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-77",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-78",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-79",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-80",
+   "label": "W",
+   "rule": 14,
+   "final_answer": true
+  },
+  {
+   "id": "train-82",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-85",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-86",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-87",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-88",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-89",
+   "label": "W",
+   "rule": 13,
+   "final_answer": true
+  },
+  {
+   "id": "train-90",
+   "label": "W",
+   "rule": 6,
+   "final_answer": true
+  },
+  {
+   "id": "train-91",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-92",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-93",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-96",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-98",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-99",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-100",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-101",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-104",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-105",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-107",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-108",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-109",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-110",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-111",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-113",
+   "label": "W",
+   "rule": 6,
+   "final_answer": true
+  },
+  {
+   "id": "train-115",
+   "label": "W",
+   "rule": 6,
+   "final_answer": true
+  },
+  {
+   "id": "train-117",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-119",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-120",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-121",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-122",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-123",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-124",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-125",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-126",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-127",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-128",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-129",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-130",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-132",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-133",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-134",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-136",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-137",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-138",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-139",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-140",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-141",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-142",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-143",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-144",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-145",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-146",
+   "label": "P",
+   "rule": 15,
+   "final_answer": true
+  },
+  {
+   "id": "train-148",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-149",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  },
+  {
+   "id": "train-150",
+   "label": "W",
+   "rule": 13,
+   "final_answer": false
+  }
+ ],
+ "errors": 0,
+ "seconds_per_question": {
+  "mean": 82.1,
+  "median": 77.2,
+  "max": 294.9
+ },
+ "usage": {
+  "train": {
+   "calls": 980,
+   "prompt_tokens": 1538862,
+   "completion_tokens": 1026200,
+   "reasoning_tokens": 605056,
+   "total_tokens": 2565062,
+   "capped_replies": 12
+  },
+  "rerun": {
+   "calls": 21,
+   "prompt_tokens": 59612,
+   "completion_tokens": 26862,
+   "reasoning_tokens": 13696,
+   "total_tokens": 86474,
+   "capped_replies": 0
+  },
+  "trials": {
+   "calls": 106,
+   "prompt_tokens": 178096,
+   "completion_tokens": 113408,
+   "reasoning_tokens": 61408,
+   "total_tokens": 291504,
+   "capped_replies": 5
+  },
+  "final_runs_total_tokens": 2651536
+ }
+}
