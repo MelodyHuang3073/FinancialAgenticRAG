@@ -57,6 +57,9 @@ def test_answer_sends_one_user_message_and_nothing_else():
     text, usage = run.answer(Client, "m", "PROMPT")
     assert text == "ok" and usage == (3, 4)
     assert seen == {"model": "m", "messages": [{"role": "user", "content": "PROMPT"}]}
+    seen.clear()
+    run.answer(Client, "m", "PROMPT", "medium")
+    assert seen == {"model": "m", "messages": [{"role": "user", "content": "PROMPT"}], "reasoning_effort": "medium"}
 
 
 def test_nothing_of_the_system_is_imported():

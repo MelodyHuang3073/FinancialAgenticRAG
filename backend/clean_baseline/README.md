@@ -26,6 +26,8 @@ python backend/clean_baseline/run.py --set original --shard 1/4 --out single_cle
 cd backend/clean_baseline && python -m pytest -q               # 離線測試
 ```
 
+`--model` 換模型,`--effort` 設推理強度(`reasoning_effort`);沒給 `--effort` 時送出的參數和原本完全相同。gpt-5.4-mini 預設不推理,基準的 gpt-5-mini 預設是 medium,所以跑 gpt-5.4-mini 一定要給 `--effort medium`,沒給就拒絕執行。
+
 `--shard i/n` 把題目平均分給 n 個程序;`--out` 每題存一次,中斷後重跑會從沒做過的題繼續。結果每題記錄:題目、標準答案、模型答案、檢索到的 chunk 序號(`retrieved`,只是序號,不進提示詞)、token 數、秒數。
 
 ## 結果(2026-11-20 重跑,gpt-5-mini、單檔、300 題各跑一次;Claude Opus 5.5 依 EXPERIMENT_PLAN.md 第 9 節逐題讀完評分、作者複核)

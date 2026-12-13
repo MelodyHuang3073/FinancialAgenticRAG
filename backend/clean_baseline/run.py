@@ -55,12 +55,14 @@ def build_prompt(chunks, question: str) -> str:
     return "Context:\n" + "\n\n".join(chunks) + "\n\nQuestion: " + question
 
 
-def answer(client, model: str, prompt: str):
-    """One call, no system message, no sampling or reasoning settings. Returns (text, usage)."""
+def answer(client, model: str, prompt: str, effort: str = ""):
+    """One call, no system message, no sampling settings. `effort` is sent as reasoning_effort only
+    when given (gpt-5.4-mini does not reason by default). Returns (text, usage)."""
     last = None
+    extra = {"reasoning_effort": effort} if effort else {}
     for attempt in range(3):
         try:
-            r = client.chat.completions.create(model=model, messages=[{"role": "user", "content": prompt}])
+            r = client.chat.completions.create(model=model, messages=[{"role": "user", "content": prompt}], **extra)
             u = r.usage
             return (r.choices[0].message.content or ""), ((u.prompt_tokens, u.completion_tokens) if u else None)
         except Exception as e:  # rate limit or transient error: wait and retry
@@ -75,9 +77,12 @@ def main():
     ap.add_argument("--shard", default="1/1", help="i/n: questions whose (number - 1) %% n equals i - 1")
     ap.add_argument("--out", default=None)
     ap.add_argument("--model", default="gpt-5-mini")
+    ap.add_argument("--effort", default="", choices=["", "low", "medium", "high"], help="reasoning_effort; empty: not sent")
     ap.add_argument("--top-k", type=int, default=TOP_K)
     ap.add_argument("--dry-run", action="store_true", help="retrieve and print the first prompt; no API call")
     a = ap.parse_args()
+    if a.model.startswith("gpt-5.4-mini") and not a.effort:
+        raise SystemExit("gpt-5.4-mini does not reason by default; pass --effort (medium = the default of gpt-5-mini)")
     qa_file, cache_file = SETS[a.set]
     questions = json.load(open(os.path.join(TESTS, qa_file), encoding="utf-8"))
     corpus = pickle.load(open(os.path.join(TESTS, cache_file), "rb"))
@@ -109,7 +114,7 @@ def main():
                "question": q["question"], "gold": q["answer"], "model_answer": "", "error": None,
                "retrieved": top, "tokens": None}
         try:
-            row["model_answer"], row["tokens"] = answer(client, a.model, prompt)
+            row["model_answer"], row["tokens"] = answer(client, a.model, prompt, a.effort)
         except Exception as e:
             row["error"] = str(e)[:300]
         row["elapsed"] = round(time.time() - t0, 1)
