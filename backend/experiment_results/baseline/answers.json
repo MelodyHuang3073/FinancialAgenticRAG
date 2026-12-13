@@ -1201,9 +1201,9 @@
   "answer": "No (0). Johnson & Johnson’s FY2022 financials do not look like those of a high‑growth company: consolidated earnings before tax fell to $21.7 billion in 2022 from $22.8 billion in 2021 (down 4.8%), and net earnings fell to $17.941 billion from $20.878 billion (down 14.1%). The provided excerpts do not show strong revenue expansion and the profit declines indicate FY2022 was not a high‑growth year. As the filing notes, \"Consolidated earnings before provision for taxes on income was $21.7 billion and $22.8 billion for the years 2022 and 2021, respectively.\"",
   "error": null,
   "elapsed": 36.9,
-  "label": "C",
-  "rule": null,
-  "note": "結論 No 正確,以稅前利益與淨利下降作依據(數字正確),沒有寫標準答案的營收成長 1.3%;疊加第 4 步對同樣寫法的答案判 C,依跨組一致改判 C(2026-11-19 複核)"
+  "label": "P",
+  "rule": 15,
+  "note": "結論 No 正確,以稅前利益與淨利下降作依據(數字正確),但沒有標準答案要的營收成長 1.3%:是非題結論對、缺標準答案要的數字,依決策表第 15 列判 P(2026-12-13 複核,與訓練集 146 等同型的題同判)"
  },
  {
   "id": "train-87",
