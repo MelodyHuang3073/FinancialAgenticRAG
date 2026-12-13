@@ -291,6 +291,8 @@ class QueryDecomposer:
                 }
                 if not reasoning:
                     create_kwargs["temperature"] = 0
+                elif os.getenv("OPENAI_REASONING_EFFORT"):  # unset: the model's own default effort
+                    create_kwargs["reasoning_effort"] = os.environ["OPENAI_REASONING_EFFORT"]
                 response = client.chat.completions.create(**create_kwargs)
                 record_usage(self._llm_model, "decomposer", getattr(response, "usage", None), len(user_content))
                 raw = response.choices[0].message.content or ""
@@ -376,6 +378,8 @@ class QueryDecomposer:
                 }
                 if not reasoning:
                     create_kwargs["temperature"] = 0
+                elif os.getenv("OPENAI_REASONING_EFFORT"):  # unset: the model's own default effort
+                    create_kwargs["reasoning_effort"] = os.environ["OPENAI_REASONING_EFFORT"]
                 response = client.chat.completions.create(**create_kwargs)
                 record_usage(self._llm_model, "decomposer", getattr(response, "usage", None), len(prompt))
                 raw = (response.choices[0].message.content or "").strip()

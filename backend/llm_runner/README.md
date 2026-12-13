@@ -1,6 +1,8 @@
-# OpenAI 換模型實驗的執行工具(gpt-5-nano、gpt-4o-mini)
+# OpenAI 換模型實驗的執行工具(gpt-5-nano、gpt-4o-mini、gpt-5.4-mini)
 
-規劃見 [EXPERIMENT_PLAN.md](../experiment_results/EXPERIMENT_PLAN.md) 第 8 節,評分規則在第 9 節。完整系統七個元件全開、不動任何系統程式,只把作答與拆題器的 LLM 換成指定模型:系統本來就從環境變數 `OPENAI_MODEL` 選模型(未設定時是基準的 gpt-5-mini),`gpt-5-*` 走推理模型的參數(不設 temperature、用 `max_completion_tokens`),`gpt-4o-mini` 走一般參數,所以**這個分支沒有改 `app/`**。
+規劃見 [EXPERIMENT_PLAN.md](../experiment_results/EXPERIMENT_PLAN.md) 第 8 節,評分規則在第 9 節。完整系統七個元件全開、不動任何系統程式,只把作答與拆題器的 LLM 換成指定模型:系統本來就從環境變數 `OPENAI_MODEL` 選模型(未設定時是基準的 gpt-5-mini),`gpt-5-*` 走推理模型的參數(不設 temperature、用 `max_completion_tokens`),`gpt-4o-mini` 走一般參數,所以 gpt-5-nano 與 gpt-4o-mini 兩組**沒有改 `app/`**。
+
+gpt-5.4-mini 預設不推理(`none`),基準的 gpt-5-mini 預設是 `medium`,所以加了環境變數 `OPENAI_REASONING_EFFORT`:有設定時,作答與拆題器的呼叫(推理模型)帶上 `reasoning_effort`;沒設定時送出的參數和原本完全相同。啟動時由 `launch.ps1 -ReasoningEffort medium` 傳入,並寫進 `config.json`;gpt-5.4-mini 沒給這個參數就拒絕啟動。
 
 ## 檔案
 

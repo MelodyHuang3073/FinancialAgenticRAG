@@ -69,7 +69,7 @@ def ledger(model, since, ledger_dir=LEDGER):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", choices=["gpt-5-nano", "gpt-4o-mini"], required=True)
+    ap.add_argument("--model", choices=["gpt-5-nano", "gpt-4o-mini", "gpt-5.4-mini"], required=True)
     ap.add_argument("--run-dir", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--ledger-since", default="", help="'YYYY-MM-DD HH:MM:SS'; default = start time in config.json")

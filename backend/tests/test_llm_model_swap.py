@@ -40,7 +40,8 @@ class _FakeOpenAI:
 def swapped(monkeypatch, tmp_path):
     monkeypatch.setitem(sys.modules, "openai", types.SimpleNamespace(OpenAI=_FakeOpenAI))
     monkeypatch.setenv("OPENAI_API_KEY", "test-key")
-    for k in ("GOOGLE_API_KEY", "GEMINI_API_KEY", "GOOGLE_GENAI_API_KEY", "ABLATE_ROW", "ABLATE_POT"):
+    for k in ("GOOGLE_API_KEY", "GEMINI_API_KEY", "GOOGLE_GENAI_API_KEY", "ABLATE_ROW", "ABLATE_POT",
+              "OPENAI_REASONING_EFFORT"):
         monkeypatch.delenv(k, raising=False)
     monkeypatch.setattr(ut, "USAGE_DIR", str(tmp_path / "usage"))
     monkeypatch.setattr(ut, "BASE_DIR", str(tmp_path))
@@ -84,6 +85,21 @@ def test_answer_and_decomposer_calls_use_the_swapped_model(swapped, tmp_path, mo
         assert calls[0]["temperature"] == 0.2 and [c["temperature"] for c in calls[1:]] == [0, 0]
         assert [c["max_completion_tokens"] for c in calls[1:]] == [768, 100]
     assert _ledger_models(tmp_path) == {model}
+
+
+@pytest.mark.parametrize("model,effort,sent", [("gpt-5.4-mini", "medium", "medium"), ("gpt-5.4-mini", None, None),
+                                                ("gpt-5-mini", None, None), ("gpt-4o-mini", "medium", None)])
+def test_reasoning_effort_is_sent_only_when_set_and_only_to_reasoning_models(swapped, monkeypatch, model, effort, sent):
+    swapped(model)
+    if effort:
+        monkeypatch.setenv("OPENAI_REASONING_EFFORT", effort)
+    llm_mod.LLMAnswerGenerator().generate_answer(query="q", answer_mode="EXPLANATION", evidence=[], route_res={})
+    dec = dec_mod.QueryDecomposer()
+    dec._llm_decompose("What was 3M's FY2018 capital expenditure?", "3M", ["capex"], ["2018"])
+    dec.suggest_narrative_topic_query("What legal battles did 3M face?", "3M")
+    calls = _FakeOpenAI.calls
+    assert len(calls) == 3 and [c.get("reasoning_effort") for c in calls] == [sent] * 3
+    assert all(("temperature" in c) == (model == "gpt-4o-mini") for c in calls)
 
 
 def test_default_model_is_the_baseline_model_when_nothing_is_set(swapped, monkeypatch):

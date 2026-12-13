@@ -460,6 +460,8 @@ the filing sentence it rests on.
                 }
                 if not _is_reasoning_model(self._model):
                     create_kwargs["temperature"] = 0.2
+                elif os.getenv("OPENAI_REASONING_EFFORT"):  # unset: the model's own default effort
+                    create_kwargs["reasoning_effort"] = os.environ["OPENAI_REASONING_EFFORT"]
                 response = client.chat.completions.create(**create_kwargs)
                 record_usage(self._model, "answer", getattr(response, "usage", None), len(prompt))
                 if response and getattr(response, "choices", None):
