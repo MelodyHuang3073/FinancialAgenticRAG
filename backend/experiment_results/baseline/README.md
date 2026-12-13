@@ -13,7 +13,7 @@
 | 語料庫 | `tests/original_corpus_cache.pkl`、`tests/outsample_corpus_cache.pkl` |
 | 跑法 | `tests/run_single_file_subset.py`,先跑訓練集、再跑獨立題組,各用 4 個程序;兩階段分開跑,用量與耗時才能分開記錄 |
 | 檢查 | 300 題齊全,0 次錯誤 |
-| 評分 | 依 EXPERIMENT_PLAN.md 第 9 節逐題讀完 300 題答案,非 C 的標籤都記依據,通過 `grading_check.py`;獨立題組是全新題目,沒有舊標籤可對照 |
+| 評分 | Claude Opus 5.5 依 EXPERIMENT_PLAN.md 第 9 節逐題讀完 300 題答案、作者複核(2026-12-14 全部重新盲判一次,標籤沒有變),非 C 的標籤都記依據,通過 `grading_check.py`;獨立題組是全新題目,沒有舊標籤可對照 |
 
 ## 結果(C / S / P / W)
 
