@@ -1,0 +1,12 @@
+# tested on Python 3.13 (Windows, CPU) with torch 2.15.0; scikit-learn, sentence-transformers, transformers, pandas and the
+# spaCy model are the versions of T-RAG's own requirements.txt
+scikit-learn==1.6.0
+sentence-transformers==3.3.1
+transformers==4.47.1
+pandas==2.2.3
+numpy==2.3.5
+spacy==3.8.21
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+openai==3.68.0
+python-dotenv
+pytest
