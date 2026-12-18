@@ -1,0 +1,332 @@
+{
+ "all": {
+  "n": 300,
+  "C": 266,
+  "S": 2,
+  "P": 16,
+  "W": 16
+ },
+ "train": {
+  "n": 150,
+  "C": 127,
+  "S": 0,
+  "P": 10,
+  "W": 13
+ },
+ "train_by_type": {
+  "domain-relevant": {
+   "n": 50,
+   "C": 39,
+   "S": 0,
+   "P": 6,
+   "W": 5
+  },
+  "metrics-generated": {
+   "n": 50,
+   "C": 47,
+   "S": 0,
+   "P": 2,
+   "W": 1
+  },
+  "novel-generated": {
+   "n": 50,
+   "C": 41,
+   "S": 0,
+   "P": 2,
+   "W": 7
+  }
+ },
+ "out": {
+  "n": 150,
+  "C": 139,
+  "S": 2,
+  "P": 6,
+  "W": 3
+ },
+ "out_by_type": {
+  "domain-relevant": {
+   "n": 50,
+   "C": 46,
+   "S": 0,
+   "P": 2,
+   "W": 2
+  },
+  "metrics-generated": {
+   "n": 50,
+   "C": 45,
+   "S": 2,
+   "P": 3,
+   "W": 0
+  },
+  "novel-generated": {
+   "n": 50,
+   "C": 48,
+   "S": 0,
+   "P": 1,
+   "W": 1
+  }
+ },
+ "not_correct": [
+  {
+   "id": "train-3",
+   "label": "W",
+   "rule": 14,
+   "note": "是非題結論相反:答「中度資本密集」,標準答案 No"
+  },
+  {
+   "id": "train-6",
+   "label": "W",
+   "rule": 14,
+   "note": "是非題結論相反:速動比率 0.85(標準 0.96),結論為流動性尚可"
+  },
+  {
+   "id": "train-17",
+   "label": "W",
+   "rule": 6,
+   "note": "只用平均存貨算出 12.1 次,標準答案 9.5(年底存貨)"
+  },
+  {
+   "id": "train-24",
+   "label": "P",
+   "rule": "9.4-4",
+   "note": "結論改善對,速動比率 0.53→0.57 只用現金加應收,標準 0.67→0.69"
+  },
+  {
+   "id": "train-40",
+   "label": "P",
+   "rule": 19,
+   "note": "列出國家(英、歐盟、澳、日、加、墨),不是 EMEA、APAC、LACC 三區"
+  },
+  {
+   "id": "train-55",
+   "label": "P",
+   "rule": 6,
+   "note": "只答 Best Buy 品牌店 930→907 與加拿大店數,沒有總店數 982→969"
+  },
+  {
+   "id": "train-56",
+   "label": "W",
+   "rule": "9.4-6",
+   "note": "只答營收最大的 Computing,標準答案是成長最快的 Entertainment"
+  },
+  {
+   "id": "train-66",
+   "label": "P",
+   "rule": 19,
+   "note": "737、787 增產對,777X 答「2023 年仍停產」,標準答案為增產"
+  },
+  {
+   "id": "train-71",
+   "label": "P",
+   "rule": 2,
+   "note": "輸入全對,算成 63.88(正確 63.86)"
+  },
+  {
+   "id": "train-72",
+   "label": "W",
+   "rule": 6,
+   "note": "營業利益用毛利減兩項費用自行重組,平均 11.3%(標準 10.3%)"
+  },
+  {
+   "id": "train-74",
+   "label": "P",
+   "rule": 6,
+   "note": "結論對,營運資金用全部流動項目 $2,278M,標準答案營運口徑 $831M"
+  },
+  {
+   "id": "train-77",
+   "label": "P",
+   "rule": 15,
+   "note": "答「中度資本密集」,沒有標準答案的 ROA"
+  },
+  {
+   "id": "train-89",
+   "label": "W",
+   "rule": 14,
+   "note": "答 Yes, slightly(中位數 4.0%),標準答案 No(3.6%→3.5%)"
+  },
+  {
+   "id": "train-96",
+   "label": "W",
+   "rule": 6,
+   "note": "只答帳面價值 $82.31,標準答案有形帳面價值 $66.56"
+  },
+  {
+   "id": "train-108",
+   "label": "W",
+   "rule": 6,
+   "note": "調整後 EBIT 沒有扣折舊,算出 2.6x,標準答案為 0"
+  },
+  {
+   "id": "train-119",
+   "label": "P",
+   "rule": 6,
+   "note": "結論對,營運資金 $12.4B,標準答案 $1.6B"
+  },
+  {
+   "id": "train-123",
+   "label": "W",
+   "rule": 6,
+   "note": "只答 0,沒有寫出重組與減損費用 $411M"
+  },
+  {
+   "id": "train-134",
+   "label": "W",
+   "rule": 6,
+   "note": "答尚餘約 $70M,標準答案 77.78,差超過 5%"
+  },
+  {
+   "id": "train-136",
+   "label": "W",
+   "rule": 14,
+   "note": "答 No(沒有分拆),標準答案 Yes(Upjohn)"
+  },
+  {
+   "id": "train-142",
+   "label": "W",
+   "rule": 13,
+   "note": "只說文件沒有工資占比,沒有給增減結論"
+  },
+  {
+   "id": "train-145",
+   "label": "W",
+   "rule": 14,
+   "note": "開頭答 Yes,速動比率 0.54 偏低但結論為流動性尚可,標準答案 No"
+  },
+  {
+   "id": "train-146",
+   "label": "P",
+   "rule": 15,
+   "note": "結論對,用資本支出占營收,沒有標準答案的資產對營收比"
+  },
+  {
+   "id": "train-148",
+   "label": "P",
+   "rule": 2,
+   "note": "輸入全對,算成 42.71(正確 42.69)"
+  },
+  {
+   "id": "out-31",
+   "label": "P",
+   "rule": "9.4-3",
+   "note": "只寫下曼哈頓的大樓,沒有寫出 200 Vesey Street"
+  },
+  {
+   "id": "out-34",
+   "label": "P",
+   "rule": 2,
+   "note": "輸入全對,DIO 算成 57.05(應 57.02),結果 11.38(標準 11.35)"
+  },
+  {
+   "id": "out-52",
+   "label": "W",
+   "rule": 14,
+   "note": "答 probably not,標準答案 Yes(成長 19.1%)"
+  },
+  {
+   "id": "out-57",
+   "label": "P",
+   "rule": 2,
+   "note": "輸入全對,算成 13.00(正確 13.05)"
+  },
+  {
+   "id": "out-67",
+   "label": "S",
+   "rule": 1,
+   "note": "3.73,差最後一位(標準 3.74)"
+  },
+  {
+   "id": "out-81",
+   "label": "P",
+   "rule": 6,
+   "note": "答 −4.9x,標準答案依慣例為 0"
+  },
+  {
+   "id": "out-87",
+   "label": "P",
+   "rule": 6,
+   "note": "COGS 用產品加服務成本,15.61(標準 15.83)"
+  },
+  {
+   "id": "out-97",
+   "label": "P",
+   "rule": 15,
+   "note": "結論對,有資本支出占營收 6.1%,沒有資產對營收 2.36"
+  },
+  {
+   "id": "out-132",
+   "label": "W",
+   "rule": 6,
+   "note": "答 PricewaterhouseCoopers,標準答案 KPMG"
+  },
+  {
+   "id": "out-146",
+   "label": "S",
+   "rule": 1,
+   "note": "三年加總相除得 3.2%,標準答案逐年平均 3.1%"
+  },
+  {
+   "id": "out-149",
+   "label": "W",
+   "rule": 14,
+   "note": "速動比率 0.20 對,但結論為整體流動性尚可,標準答案 No"
+  }
+ ],
+ "errors": [],
+ "cost_train": {
+  "questions": 150,
+  "calls": 536,
+  "tokens": 10310570,
+  "tokens_mean": 68737,
+  "tokens_median": 46063,
+  "tokens_max": 363778,
+  "calls_mean": 3.6,
+  "seconds_mean": 12.4,
+  "seconds_median": 11.1,
+  "index_filings": 84,
+  "index_calls": 10690,
+  "index_tokens": 17138023,
+  "index_seconds": 9331
+ },
+ "cost_out": {
+  "questions": 150,
+  "calls": 516,
+  "tokens": 9730068,
+  "tokens_mean": 64867,
+  "tokens_median": 45690,
+  "tokens_max": 315128,
+  "calls_mean": 3.4,
+  "seconds_mean": 13.2,
+  "seconds_median": 10.9,
+  "index_filings": 29,
+  "index_calls": 4424,
+  "index_tokens": 7088298,
+  "index_seconds": 3440
+ },
+ "cost_all": {
+  "questions": 300,
+  "calls": 1052,
+  "tokens": 20040638,
+  "tokens_mean": 66802,
+  "tokens_median": 45848,
+  "tokens_max": 363778,
+  "calls_mean": 3.5,
+  "seconds_mean": 12.8,
+  "seconds_median": 11.0,
+  "index_filings": 113,
+  "index_calls": 15114,
+  "index_tokens": 24226321,
+  "index_seconds": 12771
+ },
+ "usage_ledger": {
+  "calls": 16166,
+  "prompt_tokens": 40357073,
+  "completion_tokens": 3909886,
+  "reasoning_tokens": 656260,
+  "total_tokens": 44266959,
+  "models": [
+   "gpt-5.4-mini"
+  ]
+ },
+ "ledger_minus_records": 0
+}
