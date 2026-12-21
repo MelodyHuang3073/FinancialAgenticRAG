@@ -1,0 +1,996 @@
+{
+ "total": {
+  "n": 300,
+  "C": 153,
+  "S": 2,
+  "P": 70,
+  "W": 75,
+  "accuracy": 0.51
+ },
+ "train": {
+  "n": 150,
+  "C": 74,
+  "S": 0,
+  "P": 36,
+  "W": 40,
+  "accuracy": 0.493,
+  "by_type": {
+   "domain-relevant": {
+    "n": 50,
+    "C": 17,
+    "S": 0,
+    "P": 23,
+    "W": 10,
+    "accuracy": 0.34
+   },
+   "metrics-generated": {
+    "n": 50,
+    "C": 37,
+    "S": 0,
+    "P": 5,
+    "W": 8,
+    "accuracy": 0.74
+   },
+   "novel-generated": {
+    "n": 50,
+    "C": 20,
+    "S": 0,
+    "P": 8,
+    "W": 22,
+    "accuracy": 0.4
+   }
+  },
+  "rules_not_correct": {
+   "S": {},
+   "P": {
+    "9.4-1": 2,
+    "9.4-4": 11,
+    "19": 6,
+    "15": 4,
+    "18": 4,
+    "11": 2,
+    "6": 6,
+    "16": 1
+   },
+   "W": {
+    "14": 6,
+    "13": 8,
+    "19": 2,
+    "6": 22,
+    "18": 1,
+    "9.4-6": 1
+   }
+  },
+  "not_correct": [
+   {
+    "id": "train-3",
+    "label": "W",
+    "rule": 14
+   },
+   {
+    "id": "train-4",
+    "label": "P",
+    "rule": "9.4-1"
+   },
+   {
+    "id": "train-6",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "train-7",
+    "label": "W",
+    "rule": 19
+   },
+   {
+    "id": "train-15",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "train-17",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-19",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-23",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "train-24",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "train-25",
+    "label": "P",
+    "rule": 19
+   },
+   {
+    "id": "train-27",
+    "label": "P",
+    "rule": 15
+   },
+   {
+    "id": "train-28",
+    "label": "P",
+    "rule": "9.4-1"
+   },
+   {
+    "id": "train-30",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-32",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "train-33",
+    "label": "P",
+    "rule": 19
+   },
+   {
+    "id": "train-34",
+    "label": "W",
+    "rule": 18
+   },
+   {
+    "id": "train-35",
+    "label": "P",
+    "rule": 18
+   },
+   {
+    "id": "train-38",
+    "label": "W",
+    "rule": 14
+   },
+   {
+    "id": "train-40",
+    "label": "P",
+    "rule": 19
+   },
+   {
+    "id": "train-44",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-51",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "train-52",
+    "label": "P",
+    "rule": 19
+   },
+   {
+    "id": "train-54",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "train-55",
+    "label": "W",
+    "rule": 14
+   },
+   {
+    "id": "train-56",
+    "label": "W",
+    "rule": "9.4-6"
+   },
+   {
+    "id": "train-61",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "train-62",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "train-63",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "train-66",
+    "label": "P",
+    "rule": 19
+   },
+   {
+    "id": "train-67",
+    "label": "P",
+    "rule": 11
+   },
+   {
+    "id": "train-69",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-71",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "train-72",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-74",
+    "label": "P",
+    "rule": 15
+   },
+   {
+    "id": "train-77",
+    "label": "P",
+    "rule": 15
+   },
+   {
+    "id": "train-78",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "train-79",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "train-80",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "train-82",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-85",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-86",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "train-87",
+    "label": "P",
+    "rule": 18
+   },
+   {
+    "id": "train-89",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "train-90",
+    "label": "P",
+    "rule": 11
+   },
+   {
+    "id": "train-92",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-96",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-98",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-100",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-106",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "train-108",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-110",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-111",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "train-112",
+    "label": "W",
+    "rule": 14
+   },
+   {
+    "id": "train-113",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-115",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "train-119",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "train-121",
+    "label": "P",
+    "rule": 19
+   },
+   {
+    "id": "train-123",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-124",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-125",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "train-127",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-128",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-133",
+    "label": "W",
+    "rule": 19
+   },
+   {
+    "id": "train-134",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-135",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-136",
+    "label": "W",
+    "rule": 14
+   },
+   {
+    "id": "train-138",
+    "label": "P",
+    "rule": 16
+   },
+   {
+    "id": "train-139",
+    "label": "P",
+    "rule": 18
+   },
+   {
+    "id": "train-140",
+    "label": "P",
+    "rule": 18
+   },
+   {
+    "id": "train-141",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "train-142",
+    "label": "W",
+    "rule": 14
+   },
+   {
+    "id": "train-144",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "train-145",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "train-146",
+    "label": "P",
+    "rule": 15
+   },
+   {
+    "id": "train-147",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "train-150",
+    "label": "P",
+    "rule": 6
+   }
+  ],
+  "voting": {
+   "distinct_answer_strings_among_5_runs": {
+    "1": 3,
+    "2": 10,
+    "3": 16,
+    "4": 26,
+    "5": 95
+   },
+   "questions_with_5_different_strings": 95,
+   "questions_whose_answer_equals_run_1": 120,
+   "p_or_w_numeric_questions_where_a_run_printed_the_gold_number": [
+    "train-19",
+    "train-69",
+    "train-85",
+    "train-100",
+    "train-113",
+    "train-115",
+    "train-124",
+    "train-125",
+    "train-150"
+   ]
+  },
+  "records": {
+   "calls": 2194,
+   "calls_per_question": 14.6,
+   "input_tokens": 8018747,
+   "output_tokens": 1664377,
+   "reasoning_tokens": 1512090,
+   "tokens": 9683124,
+   "tokens_per_question": {
+    "mean": 64554.2,
+    "median": 54792.0,
+    "max": 199778
+   },
+   "seconds_per_question": {
+    "mean": 75.1,
+    "median": 64.4,
+    "max": 273.1
+   },
+   "seconds_sum": 11267,
+   "forced_answer_calls": 69,
+   "questions_with_a_forced_answer_call": 40,
+   "empty_replies": 0
+  },
+  "ledger_minus_records_tokens": 0,
+  "ledger_minus_records_calls": 0
+ },
+ "out": {
+  "n": 150,
+  "C": 79,
+  "S": 2,
+  "P": 34,
+  "W": 35,
+  "accuracy": 0.527,
+  "by_type": {
+   "domain-relevant": {
+    "n": 50,
+    "C": 23,
+    "S": 0,
+    "P": 19,
+    "W": 8,
+    "accuracy": 0.46
+   },
+   "metrics-generated": {
+    "n": 50,
+    "C": 31,
+    "S": 1,
+    "P": 6,
+    "W": 12,
+    "accuracy": 0.62
+   },
+   "novel-generated": {
+    "n": 50,
+    "C": 25,
+    "S": 1,
+    "P": 9,
+    "W": 15,
+    "accuracy": 0.5
+   }
+  },
+  "rules_not_correct": {
+   "S": {
+    "1": 2
+   },
+   "P": {
+    "9.4-4": 13,
+    "9.4-1": 2,
+    "6": 9,
+    "18": 5,
+    "9.4-3": 1,
+    "15": 1,
+    "12": 2,
+    "11": 1
+   },
+   "W": {
+    "6": 24,
+    "13": 7,
+    "14": 2,
+    "19": 2
+   }
+  },
+  "not_correct": [
+   {
+    "id": "out-3",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-4",
+    "label": "P",
+    "rule": "9.4-1"
+   },
+   {
+    "id": "out-5",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-7",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-8",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-10",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-13",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-15",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-16",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "out-17",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-18",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "out-20",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "out-24",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "out-27",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-28",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-29",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "out-32",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-34",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "out-38",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-44",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-45",
+    "label": "W",
+    "rule": 14
+   },
+   {
+    "id": "out-46",
+    "label": "P",
+    "rule": 18
+   },
+   {
+    "id": "out-47",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-48",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-52",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-53",
+    "label": "P",
+    "rule": 18
+   },
+   {
+    "id": "out-55",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-57",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "out-58",
+    "label": "S",
+    "rule": 1
+   },
+   {
+    "id": "out-65",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-66",
+    "label": "P",
+    "rule": "9.4-3"
+   },
+   {
+    "id": "out-67",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-69",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-71",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-72",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-73",
+    "label": "W",
+    "rule": 19
+   },
+   {
+    "id": "out-81",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-82",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "out-83",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-84",
+    "label": "P",
+    "rule": "9.4-1"
+   },
+   {
+    "id": "out-87",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "out-95",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-96",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-97",
+    "label": "P",
+    "rule": 15
+   },
+   {
+    "id": "out-101",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-102",
+    "label": "S",
+    "rule": 1
+   },
+   {
+    "id": "out-105",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-106",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "out-108",
+    "label": "W",
+    "rule": 14
+   },
+   {
+    "id": "out-110",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-111",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-112",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-115",
+    "label": "P",
+    "rule": 18
+   },
+   {
+    "id": "out-117",
+    "label": "P",
+    "rule": 12
+   },
+   {
+    "id": "out-121",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "out-123",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "out-124",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-125",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-126",
+    "label": "P",
+    "rule": 11
+   },
+   {
+    "id": "out-127",
+    "label": "W",
+    "rule": 19
+   },
+   {
+    "id": "out-129",
+    "label": "P",
+    "rule": "9.4-4"
+   },
+   {
+    "id": "out-130",
+    "label": "P",
+    "rule": 18
+   },
+   {
+    "id": "out-132",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-134",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-136",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "out-137",
+    "label": "P",
+    "rule": 18
+   },
+   {
+    "id": "out-139",
+    "label": "W",
+    "rule": 13
+   },
+   {
+    "id": "out-142",
+    "label": "P",
+    "rule": 12
+   },
+   {
+    "id": "out-143",
+    "label": "W",
+    "rule": 6
+   },
+   {
+    "id": "out-145",
+    "label": "P",
+    "rule": 6
+   },
+   {
+    "id": "out-149",
+    "label": "W",
+    "rule": 13
+   }
+  ],
+  "voting": {
+   "distinct_answer_strings_among_5_runs": {
+    "1": 4,
+    "2": 9,
+    "3": 18,
+    "4": 40,
+    "5": 79
+   },
+   "questions_with_5_different_strings": 79,
+   "questions_whose_answer_equals_run_1": 119,
+   "p_or_w_numeric_questions_where_a_run_printed_the_gold_number": [
+    "out-67",
+    "out-111",
+    "out-112",
+    "out-125",
+    "out-134",
+    "out-145"
+   ]
+  },
+  "records": {
+   "calls": 2295,
+   "calls_per_question": 15.3,
+   "input_tokens": 8488202,
+   "output_tokens": 1353022,
+   "reasoning_tokens": 1202120,
+   "tokens": 9841224,
+   "tokens_per_question": {
+    "mean": 65608.2,
+    "median": 54470.5,
+    "max": 176555
+   },
+   "seconds_per_question": {
+    "mean": 59.0,
+    "median": 45.8,
+    "max": 193.7
+   },
+   "seconds_sum": 8853,
+   "forced_answer_calls": 89,
+   "questions_with_a_forced_answer_call": 47,
+   "empty_replies": 0
+  },
+  "ledger_minus_records_tokens": 0,
+  "ledger_minus_records_calls": 0
+ },
+ "usage_ledger": {
+  "train": {
+   "calls": 2194,
+   "prompt_tokens": 8018747,
+   "completion_tokens": 1664377,
+   "total_tokens": 9683124,
+   "models": {
+    "gpt-5.4-mini": 2194
+   },
+   "by_utc_day": {
+    "2026-12-19": {
+     "calls": 2057,
+     "prompt_tokens": 7484646,
+     "completion_tokens": 1526644,
+     "total_tokens": 9011290
+    },
+    "2026-12-20": {
+     "calls": 137,
+     "prompt_tokens": 534101,
+     "completion_tokens": 137733,
+     "total_tokens": 671834
+    }
+   }
+  },
+  "out": {
+   "calls": 2295,
+   "prompt_tokens": 8488202,
+   "completion_tokens": 1353022,
+   "total_tokens": 9841224,
+   "models": {
+    "gpt-5.4-mini": 2295
+   },
+   "by_utc_day": {
+    "2026-12-20": {
+     "calls": 2136,
+     "prompt_tokens": 7904716,
+     "completion_tokens": 1250978,
+     "total_tokens": 9155694
+    },
+    "2026-12-21": {
+     "calls": 159,
+     "prompt_tokens": 583486,
+     "completion_tokens": 102044,
+     "total_tokens": 685530
+    }
+   }
+  }
+ }
+}
