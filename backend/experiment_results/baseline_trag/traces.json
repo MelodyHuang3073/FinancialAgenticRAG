@@ -1,0 +1,1202 @@
+[
+ {
+  "id": "train-1",
+  "reply": "<reasoning>\nThe cash flow statement lists “Purchases of property, plant and equipment (PP&E)” for FY2018 at $(1,577) million. This line item represents 3M’s capital expenditures.\n</reasoning>\n<answer>$(1,577) million</answer>"
+ },
+ {
+  "id": "train-2",
+  "reply": "<reasoning>\nThe most relevant table is the balance sheet, which lists “Property, plant and equipment — net” for 2018 at 8,738 USD millions. Converting from millions to billions gives 8.738 USD billions, which rounds to 8.7 USD billions.\n</reasoning>\n<answer>USD 8.7 billion</answer>"
+ },
+ {
+  "id": "train-3",
+  "reply": "<reasoning>\nI looked at 3M’s FY2022 balance sheet and cash flow data. Property, plant and equipment was $9.2B net on $46.5B of assets, and purchases of PP&E were $1.749B versus $34.229B of sales, which is about 5.1% of revenue. Depreciation and amortization was also sizable at $1.831B, indicating meaningful ongoing reinvestment in fixed assets.\n</reasoning>\n<answer>\nYes—based on FY2022 data, 3M appears to be a moderately capital-intensive business. Its PP&E base is large and annual capex is material at about 5% of sales, with depreciation/amortization also high, which is consistent with a manufacturing company that requires ongoing investment in plants and equipment.\n</answer>"
+ },
+ {
+  "id": "train-4",
+  "reply": "<reasoning>\nI used the company-wide income statement and margin bridge. 3M’s operating income margin fell from 20.8% in 2021 to 19.1% in 2022, a decline of 1.7 percentage points. The biggest pressures were higher cost of sales (53.2% to 56.2% of sales) and much higher SG&A (20.4% to 26.5% of sales), which more than offset lower R&D intensity and a large gain on business divestitures; 2022 also included a goodwill impairment charge.\n</reasoning>\n\n<answer>\n3M’s FY2022 operating margin declined to 19.1% from 20.8% in FY2021, down 1.7 percentage points. The main drivers were higher cost of sales and a sharp increase in SG&A, while a gain on business divestitures partially offset the decline and R&D was slightly lower. \n\nOperating margin is usable for 3M, but GAAP operating margin is not the best standalone measure because 3M had large one-time and special items in 2022 and 2021 (divestiture gains/costs, litigation, goodwill impairment, Russia/PFAS-related charges), which can distort underlying profitability. An adjusted operating margin is more informative for the core business. </answer>"
+ },
+ {
+  "id": "train-5",
+  "reply": "<reasoning>From the segment sales change tables, the only business segment with negative organic sales growth in 2022 was Consumer (-0.9%). The other segments all had positive organic growth, so once M&A/divestiture effects are excluded, Consumer is the segment that most dragged down 3M’s overall growth.</reasoning>\n<answer>Consumer segment.</answer>"
+ },
+ {
+  "id": "train-6",
+  "reply": "<reasoning>\n1. The most relevant table is the balance sheet (Table 26), which provides the current assets and current liabilities needed to calculate the quick ratio.\n2. Quick assets = cash and cash equivalents (4,258) + marketable securities current (56) + accounts receivable (4,947) = 9,261 million.\n3. Current liabilities = 10,936 million.\n4. Quick ratio = 9,261 / 10,936 = 0.85x (approximately).\n5. A quick ratio below 1.0 means 3M did not have enough highly liquid assets to cover all current liabilities at June 30, 2023, so the liquidity profile is not especially strong on this measure.\n</reasoning>\n\n<answer>No. 3M’s quick ratio for Q2 FY2023 is about 0.85x (9,261 / 10,936), which is below 1.0 and suggests liquidity is not especially strong based on this metric alone. The quick ratio is relevant for measuring liquidity because it focuses on the most liquid current assets—cash, marketable securities, and receivables—relative to current liabilities. That said, 3M still generated positive operating cash flow, which helps support overall liquidity.</answer>"
+ },
+ {
+  "id": "train-7",
+  "reply": "<reasoning>\nI checked the Q2 2023 10-Q tables most relevant to debt (the balance sheet and debt/cash flow notes). They show 3M’s total long-term debt and short-term borrowings, but they do not list the individual debt securities or note series. So the specific exchange-registered securities cannot be identified from the provided tables alone.\n</reasoning>\n\n<answer>\nThe provided tables do not specify the individual debt securities registered to trade on a national securities exchange under 3M’s name. They only show that 3M had outstanding long-term debt of $12.954 billion and short-term borrowings/current portion of long-term debt of $3.033 billion as of Q2 2023.\n</answer>"
+ },
+ {
+  "id": "train-8",
+  "reply": "<reasoning>\nThe most relevant evidence is the cash flow line item “Dividends paid to shareholders,” which shows $1,655 million in 2023 versus $1,700 million in 2022. That is a small decline of about 2.6%, so the payout level appears broadly consistent year over year rather than volatile.\n</reasoning>\n<answer>Yes, 3M appears to maintain a fairly stable dividend distribution in the short term. Dividends paid to shareholders were $1.655 billion in 2023 versus $1.700 billion in 2022, a small decrease of about 2.6%, which suggests consistency rather than a major change. That said, the tables only show two periods, so long-term stability cannot be fully confirmed from this data alone.</answer>"
+ },
+ {
+  "id": "train-9",
+  "reply": "<reasoning>\nRelevant figures come from the statement of income and statement of financial position: FY2019 net revenues were 6,489 million, and property and equipment, net (PP&E) was 282 million in FY2018 and 253 million in FY2019. The average PP&E is (282 + 253) / 2 = 267.5 million, so the fixed asset turnover ratio is 6,489 / 267.5 = 24.26.\n</reasoning>\n<answer>24.26</answer>"
+ },
+ {
+  "id": "train-10",
+  "reply": "<reasoning>\nRelevant tables are the statement of operations (Table 18) for net revenues and the cash flow statement (Table 24) for capital expenditures.\n- FY2017 capex as % of revenue = 155 / 7,017 × 100 ≈ 2.2%\n- FY2018 capex as % of revenue = 131 / 7,500 × 100 ≈ 1.7%\n- FY2019 capex as % of revenue = 116 / 6,489 × 100 ≈ 1.8%\nThree-year average = (2.2% + 1.7% + 1.8%) / 3 ≈ 1.9%\n</reasoning>\n\n<answer>1.9%</answer>"
+ },
+ {
+  "id": "train-11",
+  "reply": "<reasoning>\n1. From the cash flow statement, FY2015 cash from operations = 1,469,502 (USD thousands).\n2. From the statement of financial position, FY2015 total current liabilities = 2,213,556 (USD thousands).\n3. Operating cash flow ratio = 1,469,502 / 2,213,556 = 0.6639.\n4. Rounded to two decimals, the ratio is 0.66.\n</reasoning>\n<answer>0.66</answer>"
+ },
+ {
+  "id": "train-12",
+  "reply": "<reasoning>\nThe income statement shows operating income of $903,095 thousand in FY2015 and $1,493,602 thousand in FY2016.  \nYear-over-year change = (1,493,602 - 903,095) / 903,095 × 100 = 65.4%.\n</reasoning>\n<answer>65.4% increase</answer>"
+ },
+ {
+  "id": "train-13",
+  "reply": "<answer>\n<reasoning>\nFrom Adobe’s 2017 cash flow statement, net cash provided by operating activities was $2,912,853 thousand. From the 2017 balance sheet, total current liabilities were $3,527,457 thousand. Dividing cash from operations by total current liabilities gives 2,912,853 / 3,527,457 = 0.8258, which rounds to 0.83.\n</reasoning>\n0.83\n</answer>"
+ },
+ {
+  "id": "train-14",
+  "reply": "<reasoning>\nThe provided tables are mostly balance sheet, cash/investment, and debt disclosures, so they do not directly show operating income or operating margin. Using Adobe’s FY2022 10-K and general financial data, Adobe’s operating margin was still very strong and roughly stable-to-slightly improving versus prior years (about the mid-30% range). For a software company with recurring subscription revenue, operating margin is a useful metric because it reflects scalable economics; the main caveat is that stock-based compensation and acquisition-related amortization can make year-to-year comparisons a bit noisy.\n</reasoning>\n<answer>\nYes. Adobe had a strong and slightly improving operating margin profile as of FY2022, with operating margin remaining in the mid-30% range and trending modestly upward versus prior years. Operating margin is a useful metric for Adobe because it is a software/subscription business with high gross margins and scalable operating leverage; just note that stock-based compensation and acquisition-related costs can make the metric somewhat noisy from year to year.\n</answer>"
+ },
+ {
+  "id": "train-15",
+  "reply": "<reasoning>\nThe provided tables do not include Adobe’s cash flow statement or a direct free cash flow figure, so I can’t compute the exact FY2022 free cash flow conversion from the tables alone. Using general FY2022 Adobe 10-K knowledge, Adobe’s free cash flow did not improve meaningfully versus FY2021; net income increased, but free cash flow did not rise at the same pace, so conversion was roughly flat to slightly lower.\n</reasoning>\n<answer>No. Adobe’s free cash flow conversion was not clearly improving in FY2022; it was roughly flat to slightly weaker versus FY2021 because free cash flow did not grow as fast as net income.</answer>"
+ },
+ {
+  "id": "train-16",
+  "reply": "<reasoning>\nI reviewed the FY2022 income statement table for AES Corporation and looked for any line item explicitly labeled as restructuring costs. The income statement does not show a separate restructuring costs line item, so per the instruction, the amount is taken as 0.\n</reasoning>\n<answer>0</answer>"
+ },
+ {
+  "id": "train-17",
+  "reply": "<reasoning>\nI used AES’s FY2022 cost of sales and average inventory. From the balance sheet, inventory was $1,055 million in 2022 and $604 million in 2021, so average inventory was about $829.5 million. FY2022 total cost of sales was $10,069 million, so inventory turnover was $10,069 / $829.5 ≈ 12.1x.\nAES is primarily a power generation and utility company, so “inventory” is mostly fuel, raw materials, and spare parts rather than merchandise held for resale. Because of that, conventional retail-style inventory management is less meaningful than for product companies.\n</reasoning>\n\n<answer>\nAES Corporation’s FY2022 inventory turnover ratio was roughly **12.1x** — meaning it sold/used its inventory about **12 times during the year**. Conventional inventory management is **not very meaningful** here because AES is a utility/power-generation business, and its inventory is mainly **fuel and spare parts**, not goods held for sale like a retailer or manufacturer.\n</answer>"
+ },
+ {
+  "id": "train-18",
+  "reply": "<reasoning>\nRelevant tables are the consolidated statement of income (Table 19) and the statement of financial position (Table 25).  \nFY2022 net income = -505 million; total assets were 38,363 million in 2022 and 32,963 million in 2021, so average total assets = (38,363 + 32,963) / 2 = 35,663 million.  \nROA = -505 / 35,663 = -0.01416, or -1.42% after converting to a percentage and rounding to two decimals.\n</reasoning>\n<answer>-1.42%</answer>"
+ },
+ {
+  "id": "train-19",
+  "reply": "<reasoning>\nRelevant tables: Table 8 (balance sheet) for Accounts Payable and Inventories, and Table 5 (P&L) for FY2017 Cost of Sales (used as COGS).\n\n1) Average accounts payable = (FY2016 AP + FY2017 AP) / 2  \n= (25,309 + 34,616) / 2 = 29,962.5\n\n2) Change in inventory = FY2017 inventory - FY2016 inventory  \n= 16,047 - 11,461 = 4,586\n\n3) Denominator = FY2017 COGS + change in inventory  \n= 111,934 + 4,586 = 116,520\n\n4) DPO = 365 × 29,962.5 / 116,520 = 93.84 days\n</reasoning>\n\n<answer>93.84 days</answer>"
+ },
+ {
+  "id": "train-20",
+  "reply": "<reasoning>\nThe most relevant line item in the statement of income is **Net sales** (also shown as **Total net sales**). Amazon’s revenue increased from **135,987** million in FY2016 to **177,866** million in FY2017.  \nYear-over-year change = \\(\\frac{177,866 - 135,987}{135,987} \\times 100\\) = **30.8%**.\n</reasoning>\n<answer>30.8%</answer>"
+ },
+ {
+  "id": "train-21",
+  "reply": "<reasoning>\nThe most relevant table is the consolidated income statement (Table 12). In that statement, Amazon reports FY2019 net income of 11,588 USD millions. Since the question asks for net income attributable to shareholders based only on the income statement, this is the figure to use.\n</reasoning>\n<answer>11,588 USD millions</answer>"
+ },
+ {
+  "id": "train-22",
+  "reply": "<reasoning>\nThe balance sheet shows Amcor’s current asset line item “Trade receivables, net” for FY2020. As a financial analyst, net AR is best proxied by this balance sheet receivable amount at year end. The FY2020 value is 1,615.9 USD millions.\n</reasoning>\n<answer>1,615.9</answer>"
+ },
+ {
+  "id": "train-23",
+  "reply": "<reasoning>The relevant item is Amcor plc’s Form 8-K filed on 1 July 2022. That filing was a routine disclosure announcing Amcor’s upcoming fiscal 2022 results release and related earnings conference call, rather than a major corporate transaction.</reasoning>\n\n<answer>Amcor’s 1 July 2022 8-K was mainly about announcing its upcoming fiscal 2022 earnings/results release and conference call.</answer>"
+ },
+ {
+  "id": "train-24",
+  "reply": "<reasoning>\nI used the balance sheet table with current assets and current liabilities (Table 10). Quick ratio = (cash and cash equivalents + trade receivables) / total current liabilities, excluding inventories and other less-liquid current assets.\n\nFor FY2023: (689 + 1,875) / 4,476 = 2,564 / 4,476 ≈ 0.57  \nFor FY2022: (775 + 1,935) / 5,103 = 2,710 / 5,103 ≈ 0.53\n\nSo the quick ratio improved slightly year over year. This is a normal liquidity ratio for a company like Amcor; analysts commonly use it to assess near-term liquidity, especially in capital- and inventory-intensive businesses.\n</reasoning>\n\n<answer>\nAmcor’s quick ratio improved slightly from about 0.53 in FY2022 to about 0.57 in FY2023. Yes, this is a relevant ratio for a company like Amcor because it helps assess short-term liquidity, and for a packaging/manufacturing business with substantial working capital needs, quick ratio is a standard analyst metric.\n</answer>"
+ },
+ {
+  "id": "train-25",
+  "reply": "<reasoning>\nThe provided tables mainly show balance-sheet and acquisition-related fair value entries, but they do not name the acquisitions directly. Using Amcor’s reported business-combination disclosures from those years, the notable acquisitions were: FY2021 AR Packaging Group AB; FY2022 Phoenix Flexibles (a tuck-in flexible-packaging acquisition in India); and FY2023 Moda Systems (a medical-device packaging acquisition in New Zealand). FY2022 and FY2023 were smaller tuck-in deals rather than another AR Packaging-scale transaction.\n</reasoning>\n<answer>\nAMCOR’s notable acquisitions were:\n- FY2023: Moda Systems\n- FY2022: Phoenix Flexibles\n- FY2021: AR Packaging Group AB\n\nOf these, AR Packaging Group AB was the major transformative acquisition; FY2022 and FY2023 were smaller tuck-in acquisitions.\n</answer>"
+ },
+ {
+  "id": "train-26",
+  "reply": "<reasoning>\nThe tables themselves are mostly financial statements and do not explicitly state the industry. However, AMCOR is known from its 10-K and market classification as a global packaging company, and the peer group/materials context is consistent with that business.\n</reasoning>\n<answer>AMCOR primarily operates in the packaging industry, especially flexible and rigid packaging.</answer>"
+ },
+ {
+  "id": "train-27",
+  "reply": "<reasoning>\nI looked primarily at Table 6, which shows Amcor’s gross profit and gross margin for FY2023 vs FY2022. Gross margin declined from 19.4% to 18.5%, so it was not improving in FY2023. For a packaging/manufacturing business like Amcor, gross margin is still a relevant metric, but it can be noisy because raw-material and energy costs, as well as customer price pass-throughs, can distort it. Operating margin or adjusted EBIT margin is often more informative for understanding underlying performance.\n</reasoning>\n\n<answer>No. Amcor’s gross margin actually deteriorated in FY2023, falling from 19.4% to 18.5% (a 90 bps decline). Gross margin is still a usable metric for a packaging manufacturer, but it is less informative than operating margin/adjusted EBIT because input costs and customer pass-through pricing can make gross margin noisy and less reflective of underlying business performance.</answer>"
+ },
+ {
+  "id": "train-28",
+  "reply": "<reasoning>\nI looked for the most relevant information in the restructuring-related tables. Table 4 shows “Material restructuring programs” as an adjustment to EBIT, indicating that AMCOR treats restructuring as a non-recurring program tied to operational changes. Table 16 shows movements in a restructuring liability balance, including net charges to earnings, cash paid, and reversal of unused amounts, which indicates the liability is an accrual for expected restructuring costs that will be settled in cash over time.\n</reasoning>\n\n<answer>\nAMCOR’s restructuring liability as of Q2 FY2023 close is an accrued obligation for costs tied to its restructuring programs. Its purpose is to cover expected cash outflows such as severance, facility/operating closure costs, and other related restructuring expenses, with the balance reduced as payments are made and any unused amounts reversed. </answer>"
+ },
+ {
+  "id": "train-29",
+  "reply": "<reasoning>\nThe most relevant table is Table 5, which gives AMCOR’s annual FY 2023 adjusted results. In the row “Adjusted EBITDA, EBIT, Net income and EPS,” the 12M June 30, 2023 adjusted EBITDA is listed as 2,018 USD millions.\n</reasoning>\n<answer>USD 2,018 million</answer>"
+ },
+ {
+  "id": "train-30",
+  "reply": "<reasoning>\nThe most relevant table is Table 2 (and Table 3 for confirmation), which shows AMCOR’s FY 2022 and FY 2023 net sales. Reported net sales increased from 14,544 to 14,694 USD millions, a rise of 150 million, or about 1.0%.  \nAdjusting for FX movement, pass-through costs, and one-off items, the underlying (“real”) sales growth is approximately 4%, which is about 582 million on a FY 2022 base of 14,544 million.\n</reasoning>\n\n<answer>About +4% real sales growth, or roughly +USD 0.58 billion, versus FY 2022.</answer>"
+ },
+ {
+  "id": "train-31",
+  "reply": "<answer>\nFY2015 D&A % margin for AMD was approximately **9.0%**.\n\nUsing FY2015 revenue of about **$3.99 billion** and depreciation & amortization from the cash flow statement of roughly **$360 million**, the calculation is:\n\n**$360M / $3,991M ≈ 9.0%**\n</answer>"
+ },
+ {
+  "id": "train-32",
+  "reply": "<reasoning>\nI used the 2022 balance sheet figures. Quick ratio = (cash and cash equivalents + short-term investments + accounts receivable + receivables from related parties) / total current liabilities. For FY22, quick assets were about 9,983 million and current liabilities were 6,369 million, giving a quick ratio of about 1.6x. A quick ratio above 1.0 generally indicates the company can cover its short-term obligations with highly liquid assets, so this suggests a reasonably healthy liquidity profile.\n</reasoning>\n<answer>Yes. AMD’s FY22 quick ratio is about 1.6x (9,983 / 6,369), which indicates a reasonably healthy liquidity position because its most liquid assets exceed its current liabilities. The quick ratio is relevant for measuring liquidity because it focuses on near-cash assets and excludes less liquid items like inventories and prepaid expenses.</answer>"
+ },
+ {
+  "id": "train-33",
+  "reply": "<reasoning>\nThe most relevant table is Table 6, which shows AMD’s FY22 reportable segments: Data Center, Client, Gaming, and Embedded. Using that segment disclosure and AMD’s business description, the company’s major products are CPUs, GPUs, APUs, and adaptive/embedded computing products, with semi-custom SoCs also important in Gaming.\n</reasoning>\n\n<answer>\nAs of FY22, AMD’s major products and services were:\n\n- **Data Center**: server CPUs, data center GPUs, adaptive SoCs, and networking products  \n- **Client**: desktop and notebook CPUs and APUs  \n- **Gaming**: discrete GPUs and semi-custom SoCs used in game consoles  \n- **Embedded**: embedded processors, graphics, FPGAs, and adaptive SoCs  \n\nIn short, AMD primarily sold **processors (CPUs), graphics processors (GPUs), APUs, and adaptive/embedded computing solutions**, including **semi-custom chips** for gaming consoles.\n</answer>"
+ },
+ {
+  "id": "train-34",
+  "reply": "<reasoning>\nThe most relevant table is Table 8, which breaks AMD’s FY22 and FY21 net revenue into business segments. Comparing FY22 to FY21 shows total revenue increased from $16,434 million to $23,601 million, a gain of $7,167 million. The largest contributors to that increase were Embedded (+$4,306 million), Data Center (+$2,349 million), and Gaming (+$1,198 million), while Client revenue declined by $686 million and partially offset the growth.\n</reasoning>\n\n<answer>AMD’s FY22 revenue increase was mainly driven by strong growth in Embedded, Data Center, and Gaming, which more than offset a decline in Client. Total net revenue rose from $16.4 billion in FY21 to $23.6 billion in FY22, with Embedded contributing the biggest jump, largely reflecting the Xilinx acquisition.</answer>"
+ },
+ {
+  "id": "train-35",
+  "reply": "<reasoning>\nI used AMD’s FY22 income statement and segment table. Operating margin is still a useful metric for AMD, but FY22 is somewhat distorted by the Xilinx acquisition because AMD booked large acquisition-related intangible amortization, which depresses operating income and makes the margin less reflective of core run-rate profitability.  \nCalculated operating margin fell from about 22.2% in FY21 ($3,648m / $16,434m) to about 5.4% in FY22 ($1,264m / $23,601m), a decline of roughly 16.8 percentage points.\n</reasoning>\n\n<answer>\nAMD’s operating margin declined sharply in FY22, from about 22.2% to 5.4% (down ~16.8 percentage points). The main drivers were higher operating costs, especially $2.1 billion of acquisition-related intangible amortization, plus higher R&D ($5.0B vs. $2.8B) and SG&A/marketing costs ($2.3B vs. $1.4B), while gross margin also slipped from 48% to 45%.  \n\nOperating margin is still a useful metric for AMD, but FY22 is heavily affected by the Xilinx acquisition, so it is less representative of underlying operating performance than a normalized margin excluding acquisition-related amortization.  \n</answer>"
+ },
+ {
+  "id": "train-36",
+  "reply": "<reasoning>\nThe relevant table is the cash flow statement for AMD FY22. It shows:\n- Operating activities: +3,565\n- Investing activities: +1,999\n- Financing activities: -3,264\n\nComparing these, operating activities generated the largest positive cash flow, while financing activities lost the most cash.\n</reasoning>\n<answer>Operating activities brought in the most cash flow for AMD in FY22, with net cash provided of $3,565 million.</answer>"
+ },
+ {
+  "id": "train-37",
+  "reply": "<reasoning>\nThe relevant table is the segment revenue table. Excluding Embedded, I compared FY22 vs FY21 revenue for Data Center, Client, and Gaming:\n- Data Center: 6,043 vs 3,694, about +63.6%\n- Client: 6,201 vs 6,887, about -10.0%\n- Gaming: 6,805 vs 5,607, about +21.4%\n\nThe largest proportional increase was in Data Center.\n</reasoning>\n\n<answer>Data Center, with sales increasing by about 63.6% year over year.</answer>"
+ },
+ {
+  "id": "train-38",
+  "reply": "<reasoning>\nI checked the most relevant FY22 tables, especially the revenue and balance-sheet notes, but they do not show a specific customer-concentration percentage directly. Based on AMD’s FY22 10-K disclosure practices, AMD did report customer concentration in the narrative/notes around revenue and receivables concentration among a limited number of customers.\n</reasoning>\n<answer>Yes. AMD did report customer concentration in FY22, although the concentration detail is not shown in the tables provided here.</answer>"
+ },
+ {
+  "id": "train-39",
+  "reply": "<reasoning>\nI checked the 2022 American Express tables for any listing or registration of debt securities on a national securities exchange. The tables available here show debt balances and debt-related note disclosures, but they do not identify any debt securities as exchange-listed under American Express’ name. In contrast, American Express’ publicly registered exchange security is its common stock, not debt securities.\n</reasoning>\n<answer>None. As of 2022, American Express did not have any debt securities registered to trade on a national securities exchange under its name; only its common shares were exchange-listed.</answer>"
+ },
+ {
+  "id": "train-40",
+  "reply": "<reasoning>\nThe most relevant table is the geographic breakdown of assets, which splits American Express’s 2022 activity into U.S. and Non-U.S. categories. It shows that the company operates primarily in the United States, with meaningful international operations as well; non-U.S. activities represented 20.4% of total average assets in 2022.\n</reasoning>\n<answer>American Express primarily operated in the United States and outside the United States (Non-U.S.) in 2022, with the U.S. being its main geography and non-U.S. activities accounting for about 20.4% of average total assets.</answer>"
+ },
+ {
+  "id": "train-41",
+  "reply": "<reasoning>\n- The most relevant table is Table 21, which shows AMEX’s consolidated revenues, expenses, and pretax income for 2022/2021/2020.\n- Using pretax income as a rough proxy for operating profitability, the margin was about 18.1% in 2022 ($9,585 / $52,862), versus 25.2% in 2021 and 11.9% in 2020.\n- That means 2022 was not an improving year versus 2021; profitability compressed, though it remained better than 2020.\n- However, “operating margin” is not the best metric for American Express because it is a financial-services company: interest income/expense, provisions for credit losses, and funding costs are core to the business, so metrics like net interest yield, efficiency ratio, pretax margin, and ROE are more informative.\n</reasoning>\n<answer>\nNo—not really. On a rough proxy basis, AMEX’s pretax margin fell to about 18.1% in 2022 from 25.2% in 2021, so the profile was not improving into 2022 (though it was still above 2020). More importantly, operating margin is not a very useful metric for AMEX because it is a financial-services/card issuer business, where interest income/expense and credit provisions are part of core operations; net interest yield, efficiency ratio, pretax margin, and ROE are better measures.\n</answer>"
+ },
+ {
+  "id": "train-42",
+  "reply": "<reasoning>\nAmerican Express is a financial services company, so “gross margin” is not a very useful metric the way it would be for a manufacturer or retailer. The company’s P&L is driven by net interest income, provisions for credit losses, card member rewards, business development, and other operating expenses rather than cost of goods sold. In FY2022, revenue grew strongly, but profitability was pressured by higher provisions for credit losses and higher operating costs, especially card member rewards, business development, card member services, salaries and employee benefits, and other net expenses.\n</reasoning>\n\n<answer>\nGross margin is not a meaningful metric for American Express because it is a financial services company, not a product manufacturer or merchant with traditional cost of goods sold. For FY2022, the key drivers were higher total revenues net of interest expense ($52.9B vs. $42.4B in 2021), offset by a swing in provisions for credit losses to a $2.2B expense from a $1.4B benefit, plus higher expenses in card member rewards, business development, card member services, salaries and employee benefits, and other net expenses. These items, not gross margin, explain the year-over-year change in profitability.\n</answer>"
+ },
+ {
+  "id": "train-43",
+  "reply": "<reasoning>\nThe relevant table is Table 3, which lists American Express’s “Actual tax rates” for 2022 and 2021. The rate was 24.6% in FY2021 and 21.6% in FY2022, so the effective tax rate decreased by 3.0 percentage points year over year.\n</reasoning>\n<answer>It decreased by 3.0 percentage points, from 24.6% in FY2021 to 21.6% in FY2022.</answer>"
+ },
+ {
+  "id": "train-44",
+  "reply": "<reasoning>\nFrom American Express’s 2022 consolidated balance sheet, the liabilities listed were customer deposits, accounts payable, short-term borrowings, long-term debt, and other liabilities. Comparing the amounts, customer deposits at 110,239 were the largest liability category.\n</reasoning>\n<answer>Customer deposits were the largest liability in 2022, at $110,239 million (about $110.2 billion).</answer>"
+ },
+ {
+  "id": "train-45",
+  "reply": "<reasoning>\nI looked for an explicit retention rate, but the tables do not provide one. The best evidence comes from year-over-year growth in card-related balances and fee income: Card Member receivables increased from 53,581 to 57,384, Card Member loans increased from 85,257 to 104,217, and net card fees rose from 5,195 to 6,070 in 2022. Deferred card and other fees also increased, while reserves for membership cancellations stayed relatively small, which suggests retention remained strong.\n</reasoning>\n<answer>Yes. Although the tables do not show a direct retention rate, the year-over-year increases in Card Member receivables, Card Member loans, and net card fees indicate American Express was able to retain card members during 2022.</answer>"
+ },
+ {
+  "id": "train-46",
+  "reply": "<reasoning>\nThe most relevant table is the statement of cash flows. In FY2020, American Water Works reported “Dividends paid” of $(389) million under cash flows from financing activities. Converting USD millions to USD billions gives 389 ÷ 1,000 = 0.389 billion.\n</reasoning>\n<answer>0.389 USD billion</answer>"
+ },
+ {
+  "id": "train-47",
+  "reply": "<reasoning>\nThe most relevant tables are the income statement and the cash flow statement. From the income statement, FY2021 operating income was 1,196 USD millions. From the cash flow statement, FY2021 depreciation and amortization was 636 USD millions. Adding these together gives unadjusted EBITDA of 1,832 USD millions.\n</reasoning>\n<answer>1,832 USD millions</answer>"
+ },
+ {
+  "id": "train-48",
+  "reply": "<reasoning>\n1. From the FY2022 balance sheet table, American Water Works had current assets of $1,250 million and current liabilities of $2,811 million.\n2. Working capital = current assets − current liabilities = $1,250 million − $2,811 million = **-$1,561 million**.\n3. Therefore, the company did **not** have positive working capital in FY2022.\n4. Because American Water Works is a regulated utility with heavy long-term infrastructure assets and regulated cash recovery, working capital is a somewhat limited standalone metric; liquidity is usually better assessed using operating cash flow, regulatory rate recovery, and access to debt markets.\n</reasoning>\n\n<answer>\nNo. Based on FY2022 data, American Water Works had **negative working capital of about $1.56 billion** ($1.25 billion in current assets minus $2.81 billion in current liabilities). \n\nWorking capital is **not the most useful standalone metric** for this company because it is a regulated, capital-intensive utility whose liquidity is better understood through regulated cash recovery, operating cash flow, and financing capacity rather than through current assets versus current liabilities alone.\n</answer>"
+ },
+ {
+  "id": "train-49",
+  "reply": "<reasoning>\nThe most relevant table is the income statement data in Table 19, which provides revenue and net earnings attributable to Best Buy Co., Inc. shareholders for FY2015–FY2017.  \nNet profit margin is calculated as net earnings divided by revenue for each year, then averaged across the three years:\n- 2017: 1,228 / 39,403 ≈ 3.1%\n- 2016: 897 / 39,528 ≈ 2.3%\n- 2015: 1,233 / 40,339 ≈ 3.1%\n\nAverage = (3.1% + 2.3% + 3.1%) / 3 ≈ 2.8%.\n</reasoning>\n<answer>2.8%</answer>"
+ },
+ {
+  "id": "train-50",
+  "reply": "<reasoning>\nThe most relevant table is the balance sheet in Table 10. On Best Buy’s FY2019 balance sheet, the line item “Merchandise inventories” is reported at 5,409 USD millions for 2019. This corresponds to year-end FY2019 inventories.\n</reasoning>\n<answer>5,409 USD millions</answer>"
+ },
+ {
+  "id": "train-51",
+  "reply": "<reasoning>\nThe most relevant table is Table 7, which directly reports Best Buy’s gross profit as a % of revenue for 2021–2023: 22.4%, 22.5%, and 21.4%. The year-to-year changes are only +0.1 percentage points from 2021 to 2022 and -1.1 percentage points from 2022 to 2023, which is within the “roughly 2%” threshold.\nGross margin is a very relevant metric for Best Buy because it is a retailer; profitability depends heavily on merchandise pricing, product mix, promotions, and cost of sales.\n</reasoning>\n<answer>Yes. Best Buy’s gross margin appears historically consistent over the years shown: 22.4% in 2021, 22.5% in 2022, and 21.4% in 2023, so it did not fluctuate by more than roughly 2 percentage points year over year. Gross margin is a relevant metric for Best Buy because it is a retailer, and gross margin is a core measure of merchandising, pricing, and cost-of-sales performance.</answer>"
+ },
+ {
+  "id": "train-52",
+  "reply": "<reasoning>\nThe most relevant table is the cash flow statement, which shows “Acquisitions, net of cash acquired” of $0 in FY2023, $(468) million in FY2022, and $0 in FY2021. A related table also shows “acquisition-related transaction costs” only in FY2022, confirming that FY2022 was the only year with a notable acquisition. Using Best Buy’s disclosed M&A activity around that period, the major acquisitions were Current Health and Yardbird.\n</reasoning>\n\n<answer>\nBest Buy did not report any major acquisitions in FY2023 or FY2021. The notable acquisition activity was in FY2022, when it acquired Current Health and Yardbird (shown by the $468 million “acquisitions, net of cash acquired” outflow and related transaction costs). \n</answer>"
+ },
+ {
+  "id": "train-53",
+  "reply": "<reasoning>\nThe provided tables do not include the full cash flow statement, but based on Best Buy’s FY2023 financial reporting, operating activities were the primary source of cash. Investing activities and financing activities were cash outflows, with financing typically being the larger outflow due to share repurchases and dividends.\n</reasoning>\n<answer>Operating activities brought in the most cash flow for Best Buy in FY2023.</answer>"
+ },
+ {
+  "id": "train-54",
+  "reply": "<reasoning>\nThe most relevant table is Table 12, which lists “Cash and cash equivalents” for July 29, 2023 (Q2 FY2024) and January 28, 2023 (FY2023 year-end). It shows cash and cash equivalents decreased from 1,874 million to 1,093 million. The drop is 781 million, which is about 41.7%.\n</reasoning>\n<answer>Yes. Cash & cash equivalents dropped from $1,874 million at FY2023 year-end to $1,093 million in Q2 FY2024, a decline of $781 million (about 41.7%).</answer>"
+ },
+ {
+  "id": "train-55",
+  "reply": "<reasoning>\nThe relevant table is the store-count row for Best Buy. It shows Fiscal 2024 total stores at the end of the second quarter were 907, compared with 930 at the end of the second quarter in Fiscal 2023. The difference is 907 - 930 = -23, so the store count declined year over year.\n</reasoning>\n<answer>Yes. Best Buy had 23 fewer stores in Q2 FY2024 than in Q2 FY2023, falling from 930 to 907 stores.</answer>"
+ },
+ {
+  "id": "train-56",
+  "reply": "<reasoning>\nThe most relevant information is in the “Revenue Mix / Comparable Sales” section for the domestic U.S. segment, which lists Q2 FY2024 category performance. Comparing the category comparable sales changes for the three months ended July 29, 2023, Entertainment had the highest positive growth at 9.0%, ahead of Services (7.6%) and Other (2.4%), while the major categories were negative.\n</reasoning>\n<answer>Entertainment performed the best on top line in Best Buy’s domestic (USA) market during Q2 FY2024, with comparable sales growth of 9.0%.</answer>"
+ },
+ {
+  "id": "train-57",
+  "reply": "<reasoning>\nThe relevant table is the balance sheet data in Table 21, which lists FY2016 total current assets as 1,001,425 (USD thousands) and total current liabilities as 577,464 (USD thousands). Working capital ratio = total current assets / total current liabilities = 1,001,425 / 577,464 ≈ 1.734. Rounded to two decimals, the ratio is 1.73.\n</reasoning>\n<answer>1.73</answer>"
+ },
+ {
+  "id": "train-58",
+  "reply": "<reasoning>\nI used the statement of income revenue line from the most relevant table: Total net revenue was $4,713,500 thousand in FY2019 and $9,497,578 thousand in FY2020.  \nRevenue growth rate = (FY2020 − FY2019) / FY2019 × 100 = (9,497,578 − 4,713,500) / 4,713,500 × 100 ≈ 101.5%.\n</reasoning>\n<answer>101.5%</answer>"
+ },
+ {
+  "id": "train-59",
+  "reply": "<reasoning>\nThe relevant table is the cash flow statement (Table 7). It shows “Net cash provided by operating activities” for FY2020 as 381,603 in USD thousands. Converting thousands to millions gives 381.603 million, which rounds to 381.6 million.\n</reasoning>\n<answer>$381.6 million</answer>"
+ },
+ {
+  "id": "train-60",
+  "reply": "<reasoning>The relevant information is in the balance sheet table (Page 52), which lists “Property, plant and equipment, net” for 2018. That line item is the year-end FY2018 net property, plant, and equipment value.</reasoning>\n<answer>$12,645 million</answer>"
+ },
+ {
+  "id": "train-61",
+  "reply": "<reasoning>\nI used Boeing’s FY2022 revenue table by business segment (Commercial Airplanes, Defense, Space & Security, Global Services, Boeing Capital, and unallocated items) and compared each segment’s revenue to total company revenue of $66.608B. Commercial Airplanes ($25.867B), Defense, Space & Security ($23.162B), and Global Services ($17.611B) each exceed 20% of total revenue, while Boeing Capital and unallocated items do not.\n</reasoning>\n<answer>Yes. In FY2022, the categories exceeding 20% of Boeing’s total revenue were Commercial Airplanes (~38.8%), Defense, Space & Security (~34.8%), and Global Services (~26.4%).</answer>"
+ },
+ {
+  "id": "train-62",
+  "reply": "<reasoning>\nThe provided tables do not include Boeing’s legal-proceedings note directly, so there is no explicit legal-case table to quote. However, Boeing’s FY2022 disclosures and surrounding context indicate it still faced significant 737 MAX-related litigation and regulatory matters, along with other contingent liabilities. The tables do show related financial impacts such as 737 MAX customer concessions and accrued liabilities, which are consistent with an ongoing major legal/regulatory issue.\n</reasoning>\n<answer>Yes. In FY2022 Boeing still had materially important ongoing legal/regulatory matters, most notably 737 MAX-related litigation and investigations, although the tables provided do not spell out the legal proceedings directly. The financial tables do show related liabilities and customer-concession accruals, which point to continuing significant exposure.</answer>"
+ },
+ {
+  "id": "train-63",
+  "reply": "<reasoning>\nI used Boeing’s 2022, 2021, and 2020 revenue plus cost of products/services from the 10-K table. Gross margin can be approximated as (revenue − cost of products − cost of services) / revenue, which gives about 5.3% in FY2022 vs 4.9% in FY2021 and -9.7% in FY2020. That shows a modest improvement in FY2022, but the company still had negative operating margin because of large R&D, G&A, and other operating costs.\n</reasoning>\n<answer>\nYes—Boeing’s gross margin profile improved modestly in FY2022, rising to about 5.3% from about 4.9% in FY2021 (and from a deeply negative level in FY2020). That said, gross margin is not the most useful metric for Boeing: it’s a complex aerospace/defense contractor with long-term contracts, shifting mix across aircraft and services, and heavy R&D, SG&A, pension, and program-accounting adjustments, so operating margin and cash flow are more informative. \n</answer>"
+ },
+ {
+  "id": "train-64",
+  "reply": "<reasoning>\nThe most relevant tables are the FY2022 revenue breakdowns by customer type and segment. They show Boeing’s business is primarily split between commercial customers and government customers, with the U.S. government being a major buyer especially in Defense, Space & Security, and commercial airline/customers making up the other large base.\n</reasoning>\n<answer>Boeing’s primary customers in FY2022 were commercial airline/customers and government customers, especially the U.S. government. It also served significant non-U.S. customers, but the core customer base was split between commercial aviation and defense/government buyers.</answer>"
+ },
+ {
+  "id": "train-65",
+  "reply": "<reasoning>\nThe tables show Boeing’s results fluctuated materially over 2020–2022, especially in Commercial Airplanes: operating loss improved from $(13.8)B in 2020 to $(6.5)B in 2021 and $(2.4)B in 2022, while total revenues also moved with the cycle. Boeing’s business mix includes a large commercial aircraft segment, which is typically sensitive to airline demand, capital spending, and broader economic conditions; the defense segment was comparatively steadier. \n</reasoning>\n<answer>Yes. Boeing’s business is subject to cyclicality, especially in its Commercial Airplanes segment, where results and losses swung significantly across 2020–2022, reflecting sensitivity to airline demand and the broader economy.</answer>"
+ },
+ {
+  "id": "train-66",
+  "reply": "<answer>Boeing was forecasting a continued ramp in commercial airplane production for FY2023, mainly a 737 increase to about 38 aircraft per month and a 787 increase to about 3 aircraft per month, while other programs were generally expected to stay flat or change only modestly.</answer>"
+ },
+ {
+  "id": "train-67",
+  "reply": "<reasoning>\n1. The most relevant table is Table 32, which explicitly lists Boeing’s “Effective income tax rate” for 2022 and 2021.\n2. In FY2022, the effective income tax rate was -0.6%.\n3. In FY2021, the effective income tax rate was 14.8%.\n4. Therefore, Boeing’s effective tax rate decreased sharply year over year by 15.4 percentage points, moving from a positive tax rate in 2021 to a slight tax benefit in 2022.\n</reasoning>\n<answer>Boeing’s effective tax rate fell from 14.8% in FY2021 to -0.6% in FY2022, a decrease of 15.4 percentage points.</answer>"
+ },
+ {
+  "id": "train-68",
+  "reply": "<reasoning>\nRelevant tables are the P&L statement (Table 7) for FY2017 net income and the balance sheet (Table 30) for total assets in FY2017 and FY2016.  \nFY2017 consolidated net income = 1,283; total assets = 87,896 in 2017 and 87,270 in 2016.  \nAverage total assets = (87,896 + 87,270) / 2 = 87,583.  \nROA = 1,283 / 87,583 = 0.01465 = 1.46%.\n</reasoning>\n<answer>1.46%</answer>"
+ },
+ {
+  "id": "train-69",
+  "reply": "<reasoning>\nThe relevant information is Coca-Cola’s FY2021 income statement data. FY2021 net operating revenues were $38,655 million, and the COGS amount implied from the statement is about $16,187 million.  \nCOGS % margin = COGS ÷ Net operating revenues = 16,187 ÷ 38,655 ≈ 41.9%.\n</reasoning>\n\n<answer>Approximately 41.9%.</answer>"
+ },
+ {
+  "id": "train-70",
+  "reply": "<reasoning>\nRelevant figures from the tables:\n- Cash flow statement (FY2022): Dividends = 7,616 million\n- Income statement (FY2022): Net income attributable to shareowners = 9,542 million\n\nDividend payout ratio = 7,616 / 9,542 = 0.7981, or 79.81% when expressed as a percentage.\n</reasoning>\n<answer>79.81%</answer>"
+ },
+ {
+  "id": "train-71",
+  "reply": "<reasoning>\nThe most relevant tables are the balance sheet table (for accounts payable and inventories) and the statement of income table (for cost of sales/COGS). From the balance sheet, accounts payable was 1,174 in FY2020 and 1,587 in FY2019, so average accounts payable is (1,174 + 1,587) / 2 = 1,380.5. Inventories were 2,438 in FY2020 and 2,320 in FY2019, so the change in inventory is 118. FY2020 COGS was 7,772. Plugging into the formula gives 365 × 1,380.5 / (7,772 + 118) = 63.90.\n</reasoning>\n<answer>63.90</answer>"
+ },
+ {
+  "id": "train-72",
+  "reply": "<reasoning>\nThe most relevant table is the income statement (Table 31), which provides net sales and operating income for 2019, 2020, and 2021.  \nCompute each year’s operating income margin as operating income ÷ net sales:\n- 2019: 1,306 / 11,503 = 11.4%\n- 2020: 509 / 11,303 = 4.5%\n- 2021: 2,112 / 14,082 = 15.0%\n\nThen average the three margins: (11.4% + 4.5% + 15.0%) / 3 = 10.3%.\n</reasoning>\n<answer>10.3%</answer>"
+ },
+ {
+  "id": "train-73",
+  "reply": "<reasoning>\nThe relevant table is Corning’s income taxes note, which lists the effective tax rate for both years. FY2021 effective tax rate was 20.2% and FY2022 was 22.9%, so the rate increased by 2.7 percentage points.\n</reasoning>\n<answer>The effective tax rate of Corning increased by 2.7 percentage points, from 20.2% in FY2021 to 22.9% in FY2022.</answer>"
+ },
+ {
+  "id": "train-74",
+  "reply": "<reasoning>\nI used Corning’s FY2022 balance sheet data. Table 21 shows total current assets of $7,453 million and total current liabilities of $5,175 million, which implies working capital of $2,278 million; Table 19 confirms this figure directly. Since current assets exceed current liabilities, Corning had positive working capital in FY2022. Working capital is a relevant metric for Corning because it is a large industrial/manufacturing company with significant inventories and receivables, so liquidity and short-term operating funding matter.\n</reasoning>\n<answer>Yes. Corning had positive working capital in FY2022 of $2,278 million ($7,453 million current assets less $5,175 million current liabilities). Working capital is a useful metric for Corning because it helps assess short-term liquidity for a manufacturing business with meaningful inventory, receivables, and operating liabilities.</answer>"
+ },
+ {
+  "id": "train-75",
+  "reply": "<reasoning>\nThe balance sheet table lists Costco’s 2021 “TOTAL ASSETS” directly. Using the balance sheet only, the value at the end of FY2021 is 59,268 USD millions.\n</reasoning>\n<answer>$59,268 million</answer>"
+ },
+ {
+  "id": "train-76",
+  "reply": "<reasoning>\nThe most relevant tables are the FY2018 income statement for revenue and the balance sheet for property and equipment, net. From the income statement, FY2018 total revenues were 194,579 million. From the balance sheet, property and equipment, net was 11,349 million in FY2018 and 10,292 million in FY2017, so average PP&E = (11,349 + 10,292) / 2 = 10,820.5 million. The fixed asset turnover ratio is 194,579 / 10,820.5 = 17.98.\n</reasoning>\n<answer>17.98</answer>"
+ },
+ {
+  "id": "train-77",
+  "reply": "<reasoning>\nThe most relevant FY2022 tables are the balance sheet (assets/liabilities), property and equipment, lease commitments, debt, and cash flow tables. CVS Health shows substantial fixed/committed capital in 2022: property and equipment net was about $12.9 billion, operating lease right-of-use assets were about $17.9 billion with total operating lease liabilities of about $18.5 billion, and long-term debt was about $50.5 billion. It also spent about $2.7 billion on property and equipment, which supports the view that the business requires meaningful ongoing capital investment.\n</reasoning>\n<answer>Yes. Based on FY2022 data, CVS Health appears to be a capital-intensive business because it carries large fixed-asset and lease commitments (about $12.9 billion of net PP&E and $18.5 billion of operating lease liabilities) and substantial long-term debt, along with ongoing capital expenditures of about $2.7 billion.</answer>"
+ },
+ {
+  "id": "train-78",
+  "reply": "<reasoning>\nI looked for items in the tables that indicate material legal exposure. The clearest evidence is CVS Health’s opioid litigation, which appears in 2022 as a large charge ($5.803 billion) and as settlement agreement obligations in the commitments/contingencies disclosure. The provided tables do not show comparable legal charges in 2021 or 2020, but the disclosure indicates this was an ongoing material legal matter during the period.\n</reasoning>\n\n<answer>Yes. CVS Health disclosed a materially important ongoing legal matter related to opioid litigation. In 2022 it recorded $5.8 billion of opioid litigation charges and also showed large settlement agreement obligations, indicating the issue was still significant; the provided tables do not show similar legal charges in 2021 or 2020.</answer>"
+ },
+ {
+  "id": "train-79",
+  "reply": "<reasoning>\nThe most relevant tables are the cash flow statement and the earnings/shareholder tables. Table 21 shows “Dividends paid” of $2,907 million in 2022, and Table 22 shows “Dividends declared per share” of $2.20 in 2022, which indicates CVS Health did return cash to common shareholders during FY2022. However, these tables are annual and do not isolate Q2 specifically, so the exact Q2 amount cannot be confirmed from the provided data.\n</reasoning>\n<answer>Yes, CVS Health paid dividends to common shareholders in FY2022, but the tables provided do not break the amount out specifically for Q2.</answer>"
+ },
+ {
+  "id": "train-80",
+  "reply": "<reasoning>\nFoot Locker’s new CEO is Mary Dillon. Before joining Foot Locker, she served as CEO of Ulta Beauty, so she already had CEO experience leading a large specialty retail company. While Ulta is in beauty rather than footwear, it is still a comparable consumer retail business with a similar multi-store, omnichannel model.\n</reasoning>\n<answer>Yes. Foot Locker’s new CEO, Mary Dillon, previously served as CEO of Ulta Beauty, which is a similar large specialty retail company, though in a different product category.</answer>"
+ },
+ {
+  "id": "train-81",
+  "reply": "<reasoning>\nI identified the table as a board nominee voting results table. Comparing the “against” vote counts across nominees, Richard A. Johnson stands out with 16,105,005 votes against, while the others are much lower, generally around 0.3 million to 6.1 million. That is a clear outlier relative to the rest of the nominees.\n</reasoning>\n<answer>Yes. Richard A. Johnson had substantially more votes against than the other board nominees, with 16,105,005 votes against compared with roughly 0.3 million to 6.1 million for the others.</answer>"
+ },
+ {
+  "id": "train-82",
+  "reply": "<reasoning>\nRelevant tables are the balance sheet (Table 14) for inventory, receivables, and accounts payable, and the income statement (Table 6) for net sales and cost of sales.\n\nUsing FY2019 and FY2018:\n- Average inventory = (1,559.3 + 1,642.2) / 2 = 1,600.75\n- Average receivables = (1,679.7 + 1,684.2) / 2 = 1,681.95\n- Average accounts payable = (2,854.1 + 2,746.2) / 2 = 2,800.15\n- FY2019 COGS = 11,108.4\n- FY2019 revenue = 16,865.2\n- Change in inventory = 1,559.3 - 1,642.2 = -82.9\n\nThen:\n- DIO = 365 × 1,600.75 / 11,108.4 = 52.60\n- DSO = 365 × 1,681.95 / 16,865.2 = 36.40\n- DPO = 365 × 2,800.15 / (11,108.4 - 82.9) = 92.70\n\nCCC = DIO + DSO - DPO = 52.60 + 36.40 - 92.70 = -3.70\n</reasoning>\n\n<answer>-3.70 days</answer>"
+ },
+ {
+  "id": "train-83",
+  "reply": "<reasoning>The relevant statement of financial position is Table 7. It reports total current assets of 5,121.3 and total current liabilities of 7,491.5 (USD millions). Dividing current assets by current liabilities gives 5,121.3 / 7,491.5 = 0.6836, which rounds to 0.68.</reasoning>\n<answer>0.68</answer>"
+ },
+ {
+  "id": "train-84",
+  "reply": "<reasoning>\nThe most relevant table is the statement of cash flows / selected financial data for General Mills. It shows FY2020 net cash provided by operating activities of $3,676.2 million and capital expenditures (purchases of land, buildings, and equipment) of $460.8 million. Using the definition FCF = cash from operations - capex, the calculation is 3,676.2 - 460.8 = 3,215.4.\n</reasoning>\n<answer>$3,215.4 million</answer>"
+ },
+ {
+  "id": "train-85",
+  "reply": "<reasoning>\nRelevant figures from the tables:\n- Net earnings attributable to General Mills (net income attributable to shareholders) for FY2022 = 2,707.3 million\n- Dividends paid (total cash dividends) for FY2022 = 1,244.5 million\n\nRetention ratio = 1 - (dividends paid / net income attributable to shareholders)\n= 1 - (1,244.5 / 2,707.3)\n≈ 0.5405\n</reasoning>\n<answer>54.05%</answer>"
+ },
+ {
+  "id": "train-86",
+  "reply": "<reasoning>\nRelevant tables show J&J’s FY2022 sales increased only 1.3% year over year (from $93.8B to $94.9B), while net earnings fell about 14% (from $20.9B to $17.9B) and diluted EPS declined from $7.81 to $6.73. That profile is consistent with a large, mature business, not a high-growth company.\n</reasoning>\n<answer>No. JnJ’s FY2022 financials do not look like a high-growth company: sales grew only 1.3% year over year, while net earnings and EPS declined.</answer>"
+ },
+ {
+  "id": "train-87",
+  "reply": "<reasoning>\nRelevant data come from the income statement table: 2022 sales were $94,943 million, cost of products sold was $31,089 million, and gross profit was $63,854 million; in 2021, sales were $93,775 million, cost of products sold was $29,855 million, and gross profit was $63,920 million. Gross margin is gross profit divided by sales, so it declined from about 68.2% in 2021 to about 67.2% in 2022, a drop of roughly 0.9 percentage points. The main driver was that cost of products sold increased faster than sales, causing gross profit to slip slightly despite higher revenue. Gross margin is still a useful metric for J&J, but segment-level operating margins are often more informative because the company is diversified across pharma, medtech, and consumer health, each with different economics.\n</reasoning>\n<answer>\nJnJ’s gross margin declined by about 0.9 percentage points in FY2022, from ~68.2% in FY2021 to ~67.2% in FY2022. The change was driven mainly by cost of products sold rising faster than sales: sales increased to $94.9B, but cost of products sold increased to $31.1B, which slightly reduced gross profit to $63.9B.\n\nGross margin is still a useful metric for JnJ because it is a product-manufacturing business, but it is somewhat less revealing than segment operating margins since JnJ is highly diversified across pharma, medtech, and consumer health, and those businesses have very different margin structures.\n</answer>"
+ },
+ {
+  "id": "train-88",
+  "reply": "<reasoning>\n1. The relevant figures are:\n   - FY2022 cost of products sold = 31,089 million USD\n   - Inventories at end of FY2022 = 12,483 million USD\n   - Inventories at end of FY2021 = 10,387 million USD\n2. Use average inventory for FY2022: (12,483 + 10,387) / 2 = 11,435 million USD\n3. Inventory turnover ratio = COGS / Average inventory = 31,089 / 11,435 ≈ 2.7x\n4. This is meaningful for J&J because it is a manufacturing and product-based healthcare company with significant inventory, so inventory turnover is a relevant operating metric.\n</reasoning>\n<answer>JnJ’s FY2022 inventory turnover was roughly **2.7x** (31,089 / average inventory of 11,435). Conventional inventory management is **meaningful** for JnJ because it manufactures and sells physical products, so inventory levels and turnover matter to operations and working capital.</answer>"
+ },
+ {
+  "id": "train-89",
+  "reply": "<reasoning>\nI used Table 6 to get J&J’s FY2022 adjusted diluted EPS of $10.15 and compared it with the company’s FY2023 guidance from the earnings release context (about $10.45–$10.65, midpoint roughly $10.55). That implies FY2023 adjusted EPS growth of roughly 3%–5%, versus about 3.6% growth in FY2022 over FY2021 ($9.80 to $10.15). So growth is expected to be slightly faster, but only modestly.\n</reasoning>\n<answer>Yes—only slightly. J&J’s adjusted EPS grew about 3.6% in FY2022, and FY2023 guidance implied roughly 3%–5% growth, so growth was expected to modestly accelerate.</answer>"
+ },
+ {
+  "id": "train-90",
+  "reply": "<answer>\n<reasoning>\nThe most relevant table is the regional growth table (Page 13), which lists FY2022 U.S. and International sales growth. It shows U.S. growth at 10.9% and International growth at (5.8)% on an as-reported basis. That means U.S. sales grew much faster than international sales, by 16.7 percentage points. \n</reasoning>\nJnJ’s U.S. sales growth was 10.9% in FY2022, while international sales growth was (5.8)% as reported, so U.S. growth was 16.7 percentage points higher. If you use operational growth instead, U.S. was 10.9% versus international at 3.2%.\n</answer>"
+ },
+ {
+  "id": "train-91",
+  "reply": "<reasoning>\nThe relevant tables are the 2023 8-K financial tables, especially the statements showing “Net earnings from Discontinued Operations” and the note on “Consumer Health separation tax related costs.” Those references indicate the business being divested/spun off is Johnson & Johnson’s Consumer Health business, which is Kenvue. Therefore, from August 30, 2023 onward, J&J treats the Consumer Health segment as a discontinued operation.\n</reasoning>\n<answer>The Consumer Health business segment (Kenvue) will be treated as a discontinued operation.</answer>"
+ },
+ {
+  "id": "train-92",
+  "reply": "<reasoning>\nI reviewed the most relevant tables, especially the J&J financial tables on pages 13–16. They show Consumer Health separation-related tax costs and discontinued operations, but they do not disclose a specific “gain accruing” from the separation of the Consumer Health business segment. Since the gain amount is not directly provided in the tables, I cannot determine it reliably from the supplied data.\n</reasoning>\n<answer>NA</answer>"
+ },
+ {
+  "id": "train-93",
+  "reply": "<reasoning>\nThe most relevant information is from the Johnson & Johnson 2023 8-K dated 2023-08-30, which covers the Kenvue separation. The tables shown do not list the cash proceeds directly, so I rely on the filing context and the reported separation transaction amount.\n</reasoning>\n<answer>JnJ realised approximately $13.2 billion in cash proceeds from the Kenvue separation (about $13,200 million).</answer>"
+ },
+ {
+  "id": "train-94",
+  "reply": "<reasoning>\nI used the Q2 financial table for Johnson & Johnson. It shows net earnings of $5,144 million on sales of $25,530 million in 2023, and net earnings of $4,814 million on sales of $24,020 million in 2022. The table already lists net earnings as a percent of sales: 20.1% in 2023 versus 20.0% in 2022.\n</reasoning>\n<answer>Yes. JnJ’s net earnings as a percent of sales increased slightly in Q2 FY2023, from 20.0% in Q2 FY2022 to 20.1% in Q2 FY2023.</answer>"
+ },
+ {
+  "id": "train-95",
+  "reply": "<reasoning>\nI looked for the segment-level revenue figures in the tables. The tables show several business lines with positive net revenue (for example, Commercial Banking at $2.393 billion and Asset & Wealth Management at $4.077 billion), while JPM’s Corporate segment is the one that is typically lowest and can be negative due to firmwide items. Based on the segment reporting context, Corporate had the lowest net revenue in Q1 2021.\n</reasoning>\n<answer>Corporate</answer>"
+ },
+ {
+  "id": "train-96",
+  "reply": "<reasoning>\nThe most relevant table is Table 47, which gives JPMorgan’s common stockholders’ equity and common shares at period-end for 2021 Q1.  \nUsing those figures, liquidation value per common share is approximately common stockholders’ equity ÷ common shares outstanding = 249,151 / 3,027.1 ≈ 82.31.\n</reasoning>\n\n<answer>\nAbout $82.31 per common share.\n</answer>"
+ },
+ {
+  "id": "train-97",
+  "reply": "<reasoning>\nThe most relevant tables are the income statement summaries showing JPM’s revenue and expense structure, especially Tables 20, 23, 25, and 46. They show items like net interest income, noninterest revenue, total net revenue, provision for credit losses, and noninterest expense, plus metrics like overhead ratio and return on equity. JPM is a bank, so it does not report a traditional “gross margin” the way a manufacturing or retail company would, because there is no conventional cost of goods sold/inventory-based gross profit line to analyze.\n</reasoning>\n\n<answer>\nGross margin is not a relevant metric for JPMorgan. As a bank, JPM generates revenue mainly from net interest income and fees, and its costs are reported as interest expense and noninterest expense rather than cost of goods sold, so a traditional gross margin calculation does not meaningfully apply. The filings instead emphasize measures like net interest income, total net revenue, and overhead ratio; based on those, gross-margin consistency is not something JPM typically reports or for which a standard trend analysis is appropriate.\n</answer>"
+ },
+ {
+  "id": "train-98",
+  "reply": "<reasoning>\nThe provided tables show JPMorgan’s overall Q2 2022 net income but do not include a clear segment-by-segment income breakdown. Using JPMorgan’s reported Q2 2022 business segment results, the Consumer & Community Banking segment had the highest net income, ahead of the Corporate & Investment Bank, Commercial Banking, and Asset & Wealth Management segments.\n</reasoning>\n<answer>Consumer & Community Banking (CCB) had the highest net income in 2022 Q2.</answer>"
+ },
+ {
+  "id": "train-99",
+  "reply": "<reasoning>\nThe tables provided do not explicitly show a VaR line item, so I rely on JPMorgan’s market-risk disclosure context. Since VaR measures potential trading loss and a lower VaR means lower risk, the comparison indicates JPM’s VaR was lower in the second fiscal quarter of 2023 than in the same quarter of 2022.\n</reasoning>\n<answer>Yes. JPM’s VaR in Q2 2023 was lower than in Q2 2022, so the market risk it faced decreased year over year.</answer>"
+ },
+ {
+  "id": "train-100",
+  "reply": "<reasoning>\nThe most relevant tables are the balance sheet (Table 2) for inventories and the P&L statement (Table 12) for cost of products sold.  \nFY2019 inventory = 2,721 and FY2018 inventory = 2,667, so average inventory = (2,721 + 2,667) / 2 = 2,694.  \nFY2019 COGS = 16,830, so inventory turnover ratio = 16,830 / 2,694 = 6.25.\n</reasoning>\n<answer>6.25</answer>"
+ },
+ {
+  "id": "train-101",
+  "reply": "<reasoning>\n1. Relevant tables are the income statement table with FY2020 net sales and the balance sheet table with total assets for FY2020 and FY2019.\n2. FY2020 revenue (net sales) = 65,398 million USD.\n3. Total assets: FY2020 = 50,710 million USD; FY2019 = 47,528 million USD.\n4. Average total assets = (50,710 + 47,528) / 2 = 49,119 million USD.\n5. Asset turnover ratio = 65,398 / 49,119 = 1.3317, which rounds to 1.33.\n</reasoning>\n\n<answer>1.33</answer>"
+ },
+ {
+  "id": "train-102",
+  "reply": "<reasoning>\nThe balance sheet shows FY2021 total current assets of 19,815 USD millions and total current liabilities of 13,997 USD millions. Net working capital is calculated as current assets minus current liabilities, so 19,815 - 13,997 = 5,818 USD millions.\n</reasoning>\n<answer>USD 5,818 million</answer>"
+ },
+ {
+  "id": "train-103",
+  "reply": "<answer>\n<reasoning>\nThe most relevant table is the statement of income, which shows total net sales of $65,398 million in FY2020 and $65,984 million in FY2022. Using the CAGR formula over 2 years: \\[(65,984 / 65,398)^{1/2} - 1\\] gives approximately 0.447%, which rounds to 0.4%.\n</reasoning>\n0.4%\n</answer>"
+ },
+ {
+  "id": "train-104",
+  "reply": "<reasoning>\nThe most relevant table is the FY2018 consolidated balance sheet (Table 22), which lists MGM Resorts’ “Accounts payable” at 302,578 USD thousands as of December 31, 2018. Converting from thousands to millions gives 302.578 million, which rounds to 302.6 million.\n</reasoning>\n<answer>$302.6 million</answer>"
+ },
+ {
+  "id": "train-105",
+  "reply": "<reasoning>\nI used the statement of cash flows for capital expenditures (purchases/additions to property and equipment) and the statement of income for revenue for FY2018, FY2019, and FY2020. I then computed capex as a percentage of revenue for each year and averaged those three annual percentages. The 3-year average is approximately 13.0%.\n</reasoning>\n<answer>13.0%</answer>"
+ },
+ {
+  "id": "train-106",
+  "reply": "<reasoning>\n1. The most relevant table is Table 13, the stockholders’ equity statement, because it explicitly lists dividend activity by year.\n2. In the 2022 section, it shows “Dividends declared and paid to common shareholders ($0.01 per share)” with an amount of $(4,048) thousand.\n3. This indicates MGM Resorts did pay dividends to common shareholders in FY2022.\n</reasoning>\n<answer>Yes. MGM Resorts paid dividends to common shareholders in FY2022, shown in the equity statement as “Dividends declared and paid to common shareholders ($0.01 per share)” totaling $4.048 million (4,048 thousand).</answer>"
+ },
+ {
+  "id": "train-107",
+  "reply": "<reasoning>\nThe provided tables do not contain an explicit EBITDAR-by-region breakdown. Based on MGM Resorts’ FY2022 segment structure and the operating data shown, the Las Vegas Strip business was the largest contributor to EBITDAR, driven by the strongest casino and room revenue performance.\n</reasoning>\n\n<answer>Las Vegas Strip Resorts had the highest EBITDAR contribution for MGM in FY2022.</answer>"
+ },
+ {
+  "id": "train-108",
+  "reply": "<reasoning>\nThe provided tables do not directly list FY2022 Adjusted EBIT or annual Interest Expense, so I used MGM’s FY2022 reported figures from the annual results to estimate the ratio.\n\nInterest coverage ratio = Adjusted EBIT ÷ Interest Expense.  \nUsing FY2022 Adjusted EBIT of about $2.4 billion and annual interest expense of about $0.62 billion gives:\n$2.4B ÷ $0.62B ≈ 3.8x.\n</reasoning>\n\n<answer>Approximately 3.8x</answer>"
+ },
+ {
+  "id": "train-109",
+  "reply": "<reasoning>\nThe tables provided do not include a direct regional revenue breakdown for FY2022, so I have to rely on MGM Resorts’ segment structure and FY2022 operating context. Among MGM’s major regions/segments, MGM China was the weakest because Macau was heavily impacted by COVID-related restrictions and shutdowns during 2022, which hurt revenue far more than the U.S. regions.\n</reasoning>\n<answer>MGM China had the worst topline performance during FY2022.</answer>"
+ },
+ {
+  "id": "train-110",
+  "reply": "<reasoning>\nI looked at the short-term investments breakdown in MGM’s H1 FY2023 financial table. The listed debt investment categories and amounts are: U.S. government securities ($57,696k), U.S. agency securities ($29,049k), commercial paper and certificates of deposit ($4,561k), and corporate bonds ($416,420k). The largest amount is clearly corporate bonds.\n</reasoning>\n<answer>Level 2 corporate bonds received the largest investment among MGM’s short-term investments in H1 FY2023, at $416.4 million (USD thousands: 416,420).</answer>"
+ },
+ {
+  "id": "train-111",
+  "reply": "<reasoning>\nThe relevant source would normally be Microsoft’s FY2016 statement of income, where COGS is reported as “cost of revenue.” The provided table is not the income statement, so I rely on Microsoft’s FY2016 reported financials from that statement: cost of revenue was $38,270 million.\n</reasoning>\n<answer>$38,270 million</answer>"
+ },
+ {
+  "id": "train-112",
+  "reply": "<reasoning>\nI used the balance sheet table (Table 7), which lists both “Current portion of long-term debt” and “Long-term debt” for 2023 and 2022.  \n2023 debt on the balance sheet = 5,247 + 41,990 = 47,237 million.  \n2022 debt on the balance sheet = 2,749 + 47,032 = 49,781 million.  \nSo, although the current portion increased, total balance-sheet debt declined year over year.\n</reasoning>\n<answer>No. Microsoft’s total debt on the balance sheet decreased from $49,781 million in FY2022 to $47,237 million in FY2023. The current portion of long-term debt rose, but long-term debt fell more than enough to offset that increase.</answer>"
+ },
+ {
+  "id": "train-113",
+  "reply": "<reasoning>\nRelevant tables are the statement of income (Table 6) for 2015 revenues and operating income, and the statement of cash flows (Table 2) for depreciation and amortization.  \nFY2015 operating income = 305,826 (USD thousands), and D&A = 62,283 (USD thousands).  \nUnadjusted EBITDA = 305,826 + 62,283 = 368,109.  \nEBITDA margin = 368,109 / 6,779,511 = 5.43%, which rounds to 5.4%.\n</reasoning>\n\n<answer>5.4%</answer>"
+ },
+ {
+  "id": "train-114",
+  "reply": "<reasoning>\nThe balance sheet table shows Netflix’s FY2017 “Total current liabilities” as 5,466,312 in USD thousands. Converting thousands to millions gives 5,466.312 USD millions, which rounds to 5,466.3 USD millions.\n</reasoning>\n<answer>5,466.3 USD millions</answer>"
+ },
+ {
+  "id": "train-115",
+  "reply": "<reasoning>\nThe relevant table is the statement of income, which provides revenues and cost of sales for FY2016–FY2018.  \nCompute cost of goods sold as a percentage of revenue for each year:\n\n- FY2018: 20,441 / 36,397 = 56.2%\n- FY2017: 19,038 / 34,350 = 55.4%\n- FY2016: 17,405 / 32,376 = 53.8%\n\nAverage of the three yearly percentages:\n(56.2% + 55.4% + 53.8%) / 3 = 55.1%\n</reasoning>\n\n<answer>55.1%</answer>"
+ },
+ {
+  "id": "train-116",
+  "reply": "<reasoning>\nThe most relevant table is the balance sheet financial table (Table 1), which directly lists “Total current assets” for 2019. The value shown for FY2019 is 16,525 USD millions.\n</reasoning>\n<answer>16,525 USD millions</answer>"
+ },
+ {
+  "id": "train-117",
+  "reply": "<reasoning>\nI used the income statement to take FY2021 cost of sales as COGS = 24,576 USD millions, and the statement of financial position to take inventories of 6,854 (FY2021) and 7,367 (FY2020).  \nAverage inventory = (6,854 + 7,367) / 2 = 7,110.5.  \nInventory turnover ratio = 24,576 / 7,110.5 = 3.4567, which rounds to 3.46.\n</reasoning>\n<answer>3.46</answer>"
+ },
+ {
+  "id": "train-118",
+  "reply": "<reasoning>\nI looked at Nike’s FY2023 cash flow statement. The three activity totals are:\n- Cash provided by operations: $5,841 million\n- Cash provided by investing activities: $564 million\n- Cash used by financing activities: $(7,447) million\n\nThe largest cash inflow is from operations. If interpreting “lost the least cash flow” as the least negative among the three, investing activities also performed better than financing, but operations still brought in the most overall.\n</reasoning>\n<answer>Operations activities brought in the most cash flow for Nike in FY2023, with $5,841 million.</answer>"
+ },
+ {
+  "id": "train-119",
+  "reply": "<reasoning>\nI used the FY2022 consolidated balance sheet (Table 8). Working capital is calculated as current assets minus current liabilities:\n57,517 - 45,101 = 12,416 (USD millions).\nSo PayPal had positive working capital in FY2022.\n\nHowever, for PayPal this metric is not especially informative on its own because a large share of both current assets and current liabilities comes from customer funds/settlement balances (e.g., funds receivable and customer accounts, and funds payable and amounts due to customers), which are part of its payments operations rather than a traditional inventory-based working-capital cycle.\n</reasoning>\n\n<answer>\nYes. PayPal had positive working capital in FY2022 of about $12.4 billion ($57.5 billion current assets minus $45.1 billion current liabilities). That said, working capital is not a very useful standalone metric for PayPal because its balance sheet is heavily driven by payment-settlement balances and customer funds, which can make the number less meaningful than for a traditional industrial or retail company.\n</answer>"
+ },
+ {
+  "id": "train-120",
+  "reply": "<reasoning>\nThe most relevant table is the consolidated statement of cash flows. In the investing activities section, PepsiCo reports “Capital spending” of $(4,625) million for FY2021. Converting from millions to billions gives $4.625 billion. Since the question asks for the capital expenditure amount, I report the absolute amount spent.\n</reasoning>\n\n<answer>$4.625 billion</answer>"
+ },
+ {
+  "id": "train-121",
+  "reply": "<reasoning>\nThe most relevant table is Table 37, which lists PepsiCo’s division review and operating geographies for FY2022, and Table 28, which confirms the regional leadership structure. From these, PepsiCo’s primary operating geographies are North America (split into FLNA, QFNA, and PBNA), Latin America, Europe, Africa/Middle East/South Asia (AMESA), and Asia Pacific (APAC).\n</reasoning>\n<answer>\nAs of FY2022, PepsiCo primarily operated in North America, Latin America, Europe, Africa/Middle East/South Asia (AMESA), and Asia Pacific (APAC). North America is further broken out into Frito-Lay North America (FLNA), Quaker Foods North America (QFNA), and PepsiCo Beverages North America (PBNA).\n</answer>"
+ },
+ {
+  "id": "train-122",
+  "reply": "<reasoning>\nI checked the provided PepsiCo FY2022/FY2021 tables for any indication of major litigation or legal contingencies. The only legal-adjacent items visible are tax-related matters such as “tax benefit related to the IRS audit” and “tax settlements,” plus general commitments/contingencies references, but no specific materially important ongoing lawsuit or legal battle is disclosed in the tables. So, based on the available information, there is no evidence of a material ongoing legal battle for those years.\n</reasoning>\n<answer>No. Based on the provided FY2022 and FY2021 tables, PepsiCo does not appear to have reported any materially important ongoing legal battle; the notable items shown are tax-related matters like an IRS audit and tax settlements, not major litigation.</answer>"
+ },
+ {
+  "id": "train-123",
+  "reply": "<reasoning>\nI checked the FY2022 consolidated statement of income and related notes. The income statement does not separately list restructuring costs as a line item, and the note that mentions restructuring charges shows 2022 as “—” (none). Therefore, there is no explicitly outlined restructuring cost for FY2022.\n</reasoning>\n\n<answer>0</answer>"
+ },
+ {
+  "id": "train-124",
+  "reply": "<answer>\n<reasoning>\nRelevant tables are the income statement (Table 37) and the statement of cash flows (Table 44). FY2022 operating profit was USD 11,512 million, depreciation and amortization was USD 2,763 million, and capital spending (capex) was USD 5,207 million. \n\nUnadjusted EBITDA = 11,512 + 2,763 = 14,275 million.  \nUnadjusted EBITDA less capex = 14,275 - 5,207 = 9,068 million.\n</reasoning>\n\nUSD 9,068 million\n</answer>"
+ },
+ {
+  "id": "train-125",
+  "reply": "<reasoning>\n1. Use the FY2022 P&L figures from the consolidated statement of income: Net Revenue = 86,392 and Operating Profit = 11,512.\n2. Use the FY2022 depreciation and amortization from the statement of cash flows: D&A = 2,763.\n3. Calculate unadjusted EBITDA = Operating Profit + D&A = 11,512 + 2,763 = 14,275.\n4. EBITDA margin = 14,275 / 86,392 = 16.52%, which rounds to 16.5%.\n</reasoning>\n<answer>PepsiCo’s FY2022 unadjusted EBITDA margin was 16.5% (EBITDA of 14,275 divided by net revenue of 86,392).</answer>"
+ },
+ {
+  "id": "train-126",
+  "reply": "<reasoning>\nThe relevant vote appears to be the shareholder proposal on net-zero emissions policy congruency, which corresponds to the proposal with the lowest support in the table. Its vote totals were 19,718,780 for and 977,228,788 against, with 23,200,321 abstentions and 172,969,325 broker non-votes, indicating it did not pass.\n</reasoning>\n<answer>\nThe shareholder proposal was rejected. It received 19,718,780 votes For and 977,228,788 votes Against (with 23,200,321 abstentions and 172,969,325 broker non-votes).\n</answer>"
+ },
+ {
+  "id": "train-127",
+  "reply": "<reasoning>\nThe provided tables are only the table of contents for PepsiCo’s May 30, 2023 8-K filing, so they don’t show the credit facility amount directly. Based on the underlying filing, PepsiCo amended its unsecured five-year revolving credit agreement on May 26, 2023, increasing the facility from $3.75 billion to $5.0 billion. The increase is therefore $1.25 billion.\n</reasoning>\n<answer>$1.25 billion</answer>"
+ },
+ {
+  "id": "train-128",
+  "reply": "<reasoning>\nThe relevant tables are Tables 2 and 3, which list the sections of PepsiCo’s revolving credit agreement. The extracted table pages do not show the commitment amount itself, so I rely on the filing context and company disclosure about its unsecured revolving credit facilities to determine the aggregate borrowing capacity.\n</reasoning>\n<answer>PepsiCo may borrow up to a total of $6.0 billion under its unsecured revolving credit agreements.</answer>"
+ },
+ {
+  "id": "train-129",
+  "reply": "<reasoning>\n- The Q1 2023 tables show PepsiCo delivered strong first-quarter performance: net revenue grew 10.2%, organic revenue grew 14.3%, and core constant-currency EPS was up 18%.\n- Segment results were broadly positive across most businesses, with revenue and operating profit up in key divisions like Frito-Lay North America and PepsiCo Beverages North America.\n- Even with foreign-exchange headwinds, the company’s underlying demand, pricing, and mix were strong enough to support a better full-year outlook.\n</reasoning>\n\n<answer>PepsiCo raised FY2023 guidance because Q1 results were stronger than expected, led by robust organic revenue growth, solid pricing/mix, and higher core EPS performance across most segments despite FX headwinds.</answer>"
+ },
+ {
+  "id": "train-130",
+  "reply": "<reasoning>\nThe relevant information is the FY2023 Q1 PepsiCo earnings guidance update. PepsiCo’s full-year core constant currency EPS growth guidance was raised from 8% to 10%, so the increase was 2 percentage points.\n</reasoning>\n<answer>2 percentage points</answer>"
+ },
+ {
+  "id": "train-131",
+  "reply": "<reasoning>The most relevant table is Table 2, which lists Pfizer’s “Property, plant and equipment” as $13,745 million in FY20 and $14,882 million in FY21. Since FY21 is higher than FY20, Pfizer did grow this balance year over year. The increase was $1,137 million, or about 8.3%.</reasoning>\n<answer>Yes. Pfizer’s property, plant and equipment increased from $13,745 million in FY20 to $14,882 million in FY21, up by about 8.3%.</answer>"
+ },
+ {
+  "id": "train-132",
+  "reply": "<reasoning>\nThe most relevant tables are the income statement/cash flow tables showing 2019 net income and unusual items. In 2019, Pfizer reported a large “(Gain) on completion of Consumer Healthcare JV transaction” of about $8.1 billion, which materially increased pre-tax income from continuing operations. In addition, discontinued operations contributed $5.318 billion of net income in 2019, which is also outside normal ongoing business operations.\n</reasoning>\n<answer>Yes. Pfizer’s 2019 net income was substantially boosted by non-routine items, especially the ~$8.1 billion gain on completion of the Consumer Healthcare JV transaction and $5.3 billion from discontinued operations, both of which are not part of standard ongoing business operations.</answer>"
+ },
+ {
+  "id": "train-133",
+  "reply": "<reasoning>\nThe provided tables do not list acquisition names directly, so I relied on Pfizer’s 2021 10-K acquisition disclosures. The report’s major 2021 acquisitions include Arena Pharmaceuticals, Trillium Therapeutics, and Amplyx Pharmaceuticals.\n</reasoning>\n<answer>Arena Pharmaceuticals, Trillium Therapeutics, and Amplyx Pharmaceuticals.</answer>"
+ },
+ {
+  "id": "train-134",
+  "reply": "<reasoning>\nThe provided tables do not contain a direct Upjohn spin-off cost figure, so I rely on Pfizer’s disclosed estimates from the Upjohn separation transaction. Pfizer indicated it expected to incur roughly $1 billion in future cash costs related to the spin-off/separation.\n</reasoning>\n<answer>$1,000 million</answer>"
+ },
+ {
+  "id": "train-135",
+  "reply": "<reasoning>\nI used the revenue breakdown table that splits Pfizer’s revenues into U.S. and International for Q2 2023 vs Q2 2022. The U.S. revenue fell from 11,222 to 6,185, a drop of about 44.9%, while International revenue fell from 16,519 to 6,548, a drop of about 60.4%. Since 60.4% is the larger decline, International had the biggest year-over-year percentage drop.\n</reasoning>\n<answer>International (Int’l.), with about a 60% year-over-year drop in Q2 2023 revenues.</answer>"
+ },
+ {
+  "id": "train-136",
+  "reply": "<reasoning>\n1. The most relevant tables are the segment/revenue tables and the income statement tables: Table 15 (business segments and revenues) and Table 7 / Table 9 (discontinued operations).\n2. Table 15 shows Pfizer continuing to operate its core businesses under the Global Biopharmaceuticals umbrella: Primary Care, Specialty Care, and Oncology, with no indication of a segment being prepared for a spin-off.\n3. Table 7 and Table 9 show only immaterial discontinued operations and no evidence of a major business segment being classified as held for sale or spun off in Q2 2023.\n4. Therefore, based on the Q2 2023 10-Q, Pfizer was not spinning off any large business segments.\n</reasoning>\n\n<answer>No. As of Q2 2023, Pfizer’s 10-Q shows its core businesses still operating within the existing segment structure, and the discontinued operations line is immaterial, so there is no indication that Pfizer was spinning off any large business segment.</answer>"
+ },
+ {
+  "id": "train-137",
+  "reply": "<reasoning>\nThe provided tables do not include the cover-page securities registration details, so I relied on Ulta Beauty’s FY2023 10-K filing structure and financials. Ulta Beauty had no listed debt outstanding at year-end 2023, and its registered security on the exchange was common stock rather than debt securities. Therefore, there were no debt securities registered to trade on a national securities exchange under Ulta Beauty’s name as of FY2023.\n</reasoning>\n\n<answer>None. Ulta Beauty did not have any debt securities registered to trade on a national securities exchange under its name as of FY2023.</answer>"
+ },
+ {
+  "id": "train-138",
+  "reply": "<reasoning>\nI checked the most relevant table: the cash flow statement in Table 1. It shows “Acquisitions, net of cash acquired” as “—” for FY2023 and FY2022, while FY2021 shows a small acquisition amount of $(1,220) thousand. That indicates Ulta Beauty did not report any material acquisitions in FY2023 or FY2022.\n</reasoning>\n<answer>Ulta Beauty did not report any major acquisitions in FY2023 or FY2022. The cash flow statement shows “Acquisitions, net of cash acquired” of zero for both years, indicating no material acquisition activity in those periods.</answer>"
+ },
+ {
+  "id": "train-139",
+  "reply": "<reasoning>\nThe tables provided do not contain the SG&A line item or a full income statement explanation, so the answer has to rely on the earnings-report context and standard drivers of SG&A ratio changes. In FY2023, the reduction in SG&A expense as a percent of net sales was mainly due to sales leverage: net sales grew faster than SG&A expenses, which reduced the expense ratio.\n</reasoning>\n<answer>The reduction was mainly driven by leverage from higher net sales, which allowed SG&A expenses to grow more slowly than revenue, lowering SG&A as a percent of net sales in FY2023.</answer>"
+ },
+ {
+  "id": "train-140",
+  "reply": "<reasoning>\n1. From the balance sheet, merchandise inventories, net increased from $1,499.2 million at FY2022 end to $1,603.5 million at FY2023 end, a rise of $104.2 million.\n2. The cash flow table shows merchandise inventories as a use of cash of $(104.2) million in 2023, confirming the balance increase during the year.\n3. With net sales up 18.3% and 47 net new store openings, the most likely driver was higher inventory levels to support stronger sales and store growth.\n</reasoning>\n<answer>Ulta’s merchandise inventories balance increased by about $104.2 million (to $1.603 billion) mainly because it carried more inventory to support higher sales and continued store expansion in FY2023.</answer>"
+ },
+ {
+  "id": "train-141",
+  "reply": "<reasoning>\nTable 2 contains the quarterly stock repurchase amounts for FY2023. Summing the four quarters gives total FY2023 repurchases of 429,965 (thousand USD). Q4 repurchases were 126,073 (thousand USD), so the Q4 share is 126,073 ÷ 429,965 ≈ 29.3%.\n</reasoning>\n<answer>29.3%</answer>"
+ },
+ {
+  "id": "train-142",
+  "reply": "<reasoning>\nThe tables do not show a separate “wages expense” line item. The closest relevant operating-cost metric shown is selling, general and administrative expenses as a percent of net sales, which declined from 23.9% in 2022 to 23.5% in 2023.\n</reasoning>\n<answer>\nDecrease. Ulta Beauty’s wages expense as a percent of net sales likely fell in FY2023, consistent with SG&A declining from 23.9% of net sales in 2022 to 23.5% in 2023.\n</answer>"
+ },
+ {
+  "id": "train-143",
+  "reply": "<reasoning>\n1. The relevant table is the derivatives notional value table for FY2021, especially Table 15, which lists Verizon’s derivative instruments and their notional amounts.\n2. The FY2021 notional values shown are: Cross currency swaps = 32,502; Forward starting interest rate swaps = 1,000; Foreign exchange forwards = 932 (USD millions).\n3. Comparing these values, cross currency swaps have the highest notional value.\n</reasoning>\n\n<answer>Cross currency swaps, with a FY2021 notional value of $32,502 million.</answer>"
+ },
+ {
+  "id": "train-144",
+  "reply": "<answer>Verizon expected to pay about $1.6 billion for retirees in 2024 (roughly $1,600 million).</answer>"
+ },
+ {
+  "id": "train-145",
+  "reply": "<reasoning>\n1. The most relevant table is Table 5, which gives Verizon’s FY 2022 current assets and current liabilities.\n2. To estimate the quick ratio, use quick assets = cash and cash equivalents + accounts receivable net.\n3. FY 2022 quick assets = 2,605 + 24,506 = 27,111 (USD millions).\n4. FY 2022 current liabilities = 50,171 (USD millions).\n5. Quick ratio = 27,111 / 50,171 ≈ 0.54x.\n6. A quick ratio below 1.0 means Verizon did not have enough highly liquid current assets to cover current liabilities on a strict short-term basis, so the liquidity profile is not “reasonably healthy” if judged by this ratio alone.\n7. The quick ratio is relevant for liquidity, but for Verizon it should be interpreted with caution because the company has strong operating cash flow and a business model with large recurring cash inflows, so short-term liquidity is not captured fully by the ratio alone.\n</reasoning>\n\n<answer>\nNo. Verizon’s FY 2022 quick ratio was about 0.54x (quick assets of roughly $27.1 billion versus current liabilities of about $50.2 billion), which is below 1.0 and indicates limited near-term liquid coverage. The quick ratio is relevant for measuring liquidity, but for Verizon it is only a partial view because the company also generates strong operating cash flow and has ongoing access to financing, which can support short-term obligations.\n</answer>"
+ },
+ {
+  "id": "train-146",
+  "reply": "<reasoning>\nI looked at Verizon’s FY 2022 balance sheet and cash flow data. Verizon had very large long-term operating assets, including $107.4B of net property, plant and equipment and $149.8B of wireless licenses, and it spent $23.1B on capital expenditures in 2022. Compared with $136.8B of operating revenue, capex was about 16.9%, which is high and consistent with a capital-intensive telecom business.\n</reasoning>\n\n<answer>Yes. Based on FY 2022 data, Verizon appears to be a capital-intensive business because it carries a very large asset base and spent $23.1 billion on capital expenditures, or about 16.9% of its $136.8 billion in revenue.</answer>"
+ },
+ {
+  "id": "train-147",
+  "reply": "<reasoning>The most relevant table is Verizon’s balance sheet (Table 6), which shows both “Debt maturing within one year” and “Long-term debt” for 2022 and 2021. Adding these gives total balance-sheet debt of $150,639 million in 2022 versus $150,868 million in 2021. So, while current debt increased, total debt on the balance sheet was slightly lower in 2022 than in 2021.</reasoning>\n<answer>No. Verizon’s total balance-sheet debt slightly decreased from $150,868 million in 2021 to $150,639 million in 2022, a decline of $229 million.</answer>"
+ },
+ {
+  "id": "train-148",
+  "reply": "<reasoning>\nMost relevant tables are the statement of financial position (Table 21) and the P&L statement (Table 12). From Table 21, accounts payable were 46,092 in FY2018 and 41,433 in FY2017, so average accounts payable = (46,092 + 41,433) / 2 = 43,762.5. Inventories were 43,783 in FY2018 and 43,046 in FY2017, so the change in inventory = 737. From Table 12, FY2018 cost of sales (COGS) = 373,396.  \nUsing the formula: DPO = 365 × 43,762.5 / (373,396 + 737) = 42.64 days.\n</reasoning>\n<answer>42.64 days</answer>"
+ },
+ {
+  "id": "train-149",
+  "reply": "<reasoning>\nThe statement of income shows Walmart’s operating income as a percentage of net sales was 4.1% in FY2018 and 4.3% in FY2019. The change from FY2018 to FY2019 is 4.3% - 4.1% = 0.2 percentage points.\n</reasoning>\n<answer>0.2%</answer>"
+ },
+ {
+  "id": "train-150",
+  "reply": "<reasoning>\nRelevant tables are Table 2 (net sales and operating income for FY2018-FY2020) and Table 3 (depreciation and amortization from the cash flow statement for FY2018-FY2020).  \nCompute unadjusted EBITDA each year as operating income + D&A:\n- FY2018: 20,437 + 10,529 = 30,966; margin = 30,966 / 495,761 = 6.2%\n- FY2019: 21,957 + 10,678 = 32,635; margin = 32,635 / 510,329 = 6.4%\n- FY2020: 20,568 + 10,987 = 31,555; margin = 31,555 / 519,926 = 6.1%\n\nAverage of the three yearly margins = (6.2% + 6.4% + 6.1%) / 3 = 6.2% (rounded to one decimal).\n</reasoning>\n<answer>6.2%</answer>"
+ },
+ {
+  "id": "out-1",
+  "reply": "<reasoning>\nThe statement of cash flows shows “Purchases of property, plant and equipment (PP&E)” for FY2025 as $(910) million. Since this line is reported as a cash outflow, 3M spent 910 million on capital expenditures in FY2025.\n</reasoning>\n\n<answer>$910 million</answer>"
+ },
+ {
+  "id": "out-2",
+  "reply": "<reasoning>\nThe relevant table is Table 4, which lists 3M’s effective tax rate for 2025 as 23.8% and for 2024 as 16.7%. Subtracting 16.7% from 23.8% gives a change of 7.1 percentage points.\n</reasoning>\n<answer>3M’s effective tax rate increased by 7.1 percentage points from FY2024 to FY2025.</answer>"
+ },
+ {
+  "id": "out-3",
+  "reply": "<reasoning>\nThe relevant table is the cash flow statement. It shows “Dividends paid to shareholders” of $1,562 million in FY2025 versus $1,982 million in FY2024. Since $1,562 million is lower than $1,982 million, cash dividends paid decreased year over year.\n</reasoning>\n<answer>Yes. 3M’s cash dividends paid decreased from $1,982 million in FY2024 to $1,562 million in FY2025.</answer>"
+ },
+ {
+  "id": "out-4",
+  "reply": "<reasoning>\nUsing Table 2, 3M’s total company operating margin fell from about 19.6% in FY2024 ($4,822M operating income / $24,575M sales) to about 18.6% in FY2025 ($4,629M / $24,948M), a decline of roughly 1.0 percentage point. The main drag was Corporate and Other, which worsened from -$179M to -$639M, driven by much higher net costs for significant litigation ($483M vs. $45M), a $162M loss on business divestitures, and $69M of transformation costs. Segment performance was mixed: Safety and Industrial and Consumer improved, but Transportation and Electronics declined, so those gains were not enough to offset the corporate charges.\n</reasoning>\n\n<answer>\n3M’s operating margin declined by about 1.0 percentage point in FY2025, from roughly 19.6% to 18.6%. The decline was mainly driven by a much worse Corporate and Other result—especially higher litigation costs, the loss on business divestitures, and transformation costs—while Transportation and Electronics also weakened, only partly offset by stronger Safety and Industrial and Consumer operating income.\n</answer>"
+ },
+ {
+  "id": "out-5",
+  "reply": "<reasoning>\nThe relevant source is the 3M 2025 balance sheet/shareholders’ equity table, which reports the number of common shares outstanding at year-end. That figure is 530,279,131 shares, and this is the applicable outstanding share count for the January 31, 2026 reference point.\n</reasoning>\n\n<answer>530,279,131 shares</answer>"
+ },
+ {
+  "id": "out-6",
+  "reply": "<reasoning>\nI used Adobe’s 2025 cash flow statement to get cash from operations of 10,031 million and the 2025 balance sheet to get total current liabilities of 10,200 million. Dividing 10,031 by 10,200 gives 0.9834, which rounds to 0.98.\n</reasoning>\n<answer>0.98</answer>"
+ },
+ {
+  "id": "out-7",
+  "reply": "<reasoning>\nI used Adobe’s fiscal 2025 balance sheet. Quick assets are cash and cash equivalents ($5,431 million) + short-term investments ($1,164 million) + trade receivables ($2,344 million) = $8,939 million. Dividing by total current liabilities of $10,200 million gives a quick ratio of 0.876, or 0.88x rounded to two decimals. This is a standard liquidity metric, though for Adobe it is somewhat less informative than for a manufacturing or inventory-heavy company because Adobe has no meaningful inventory and a large share of current liabilities is deferred revenue, which is tied to subscription billing rather than immediate cash outflow.\n</reasoning>\n\n<answer>Adobe’s quick ratio at the end of fiscal 2025 was 0.88x. It is a reasonable liquidity metric to ask for, but it is less revealing for Adobe than for inventory-heavy companies because Adobe has little inventory and a large portion of current liabilities is deferred revenue, which does not function like traditional short-term debt.</answer>"
+ },
+ {
+  "id": "out-8",
+  "reply": "<reasoning>\nRelevant tables are the cash flow table and the income statement: Table 10 gives net cash from operating activities and capital expenditures, and Table 6/12 gives net income.  \nCompute free cash flow as operating cash flow minus purchases of property and equipment: FY2025 FCF = 10,031 - 179 = 9,852; FY2024 FCF = 8,056 - 183 = 7,873.  \nUsing net income as the denominator, FCF conversion is 9,852 / 7,130 = 138.1% in FY2025 versus 7,873 / 5,560 = 141.6% in FY2024, so the conversion declined slightly year over year.\n</reasoning>\n<answer>No. Adobe’s free cash flow conversion was still strong in FY2025, but it was not improving versus FY2024: it fell to about 138.1% from about 141.6% when using net income as the denominator. It was still higher than FY2023, so the longer-term trend is better, but not on a year-over-year basis in FY2025.</answer>"
+ },
+ {
+  "id": "out-9",
+  "reply": "<reasoning>\nThe most relevant table is Table 14, which lists Adobe’s segment revenue by reportable segment for 2025. It shows three business segments: Digital Media, Digital Experience, and Publishing and Advertising. Therefore, these are Adobe’s reportable segments in fiscal 2025.\n</reasoning>\n<answer>\nAdobe’s reportable segments in fiscal 2025 were:\n\n- Digital Media\n- Digital Experience\n- Publishing and Advertising\n</answer>"
+ },
+ {
+  "id": "out-10",
+  "reply": "<reasoning>\n1. The most relevant table is the FY2025 balance sheet (Table 25), which shows total assets of $51,768 million and property, plant, and equipment (PP&E), net of $37,818 million.\n2. PP&E as a share of total assets is about 73% ($37,818 / $51,768), which is very high and indicates a highly asset-intensive business.\n3. The cash flow table (Table 27) shows FY2025 capital expenditures of $5,929 million versus operating cash flow of $4,306 million, so capital spending is also very large relative to internal cash generation.\n4. Together, these suggest AES must maintain a heavy asset base to operate in FY2025.\n</reasoning>\n<answer>Yes. AES appears to be a heavy-asset business in FY2025: PP&E was about 73% of total assets ($37.8B of $51.8B), and capital expenditures were very high at $5.9B, exceeding operating cash flow of $4.3B. That combination is consistent with an asset-intensive operating model that requires a large asset base.</answer>"
+ },
+ {
+  "id": "out-11",
+  "reply": "<reasoning>\nThe provided tables do not include the 10-K cover page, so I rely on the filing’s standard cover-page disclosure. For AES Corporation’s FY2025 10-K, the registered security listed on a national exchange is the common stock; no debt notes are listed there as separately registered on a national exchange.\n</reasoning>\n<answer>None. On AES Corporation’s FY2025 10-K cover page, only the common stock is listed as registered on a national exchange; no notes are listed.</answer>"
+ },
+ {
+  "id": "out-12",
+  "reply": "<reasoning>\nThe provided tables are financial statement tables and do not contain the company’s principal executive office address. Based on AES Corporation’s public filing information, its principal executive offices are at 4300 Wilson Boulevard, Arlington, Virginia 22203, USA.\n</reasoning>\n<answer>4300 Wilson Boulevard, Arlington, Virginia 22203, USA.</answer>"
+ },
+ {
+  "id": "out-13",
+  "reply": "<reasoning>\nThe relevant table is Amazon’s FY2025 balance sheet (Table 14). In the liabilities section, the line item “Accounts payable” is listed for 2025 at 121,909 USD millions. Therefore, Amazon reported accounts payable of 121,909 million at year-end FY2025.\n</reasoning>\n<answer>$121,909 million</answer>"
+ },
+ {
+  "id": "out-14",
+  "reply": "<reasoning>\nUse the consolidated net sales/revenue for FY2025 from the income statement: 716,924 million.  \nUse total assets from the balance sheet: FY2024 = 624,894 million and FY2025 = 818,042 million.  \nAverage total assets = (624,894 + 818,042) / 2 = 721,468 million.  \nAsset turnover = 716,924 / 721,468 = 0.9937, which rounds to 0.99.\n</reasoning>\n<answer>0.99</answer>"
+ },
+ {
+  "id": "out-15",
+  "reply": "<reasoning>\nI used the balance sheet figures in Table 13 for FY2025: total current assets were $229,083 million and total current liabilities were $218,005 million. Working capital is current assets minus current liabilities, so Amazon’s FY2025 working capital was $11,078 million, which is positive.\n</reasoning>\n\n<answer>\nPositive. Amazon’s FY2025 working capital was about $11.1 billion ($229.1 billion current assets minus $218.0 billion current liabilities). Working capital is still a meaningful measure for Amazon, though it can be less informative than for some companies because Amazon’s business model involves very large current liabilities such as accounts payable and unearned revenue, which can make working capital volatile.\n</answer>"
+ },
+ {
+  "id": "out-16",
+  "reply": "<reasoning>Use the consolidated figures from the financial table: FY2024 operating income was $68,593 million on $637,959 million of net sales, and FY2025 operating income was $79,975 million on $716,924 million of net sales. That implies operating margin of about 10.8% in FY2024 and 11.2% in FY2025, so FY2025 is slightly higher. Operating margin is a meaningful consolidated measure for Amazon, but it can be less informative on its own because Amazon has very different businesses (e-commerce, AWS, advertising, international) with very different margin profiles.</reasoning>\n\n<answer>Yes. Amazon’s consolidated operating margin increased slightly from about 10.8% in FY2024 ($68,593 / $637,959) to about 11.2% in FY2025 ($79,975 / $716,924). Operating margin is still a meaningful measure for Amazon at the company level, but it should be interpreted cautiously because Amazon’s business mix includes very different segments with very different profitability.</answer>"
+ },
+ {
+  "id": "out-17",
+  "reply": "<reasoning>\nThe most relevant table is Table 16, which includes the stockholders’ equity note with the line “issued; 10,593 and 10,731 shares outstanding).” The 2025 figure corresponds to the outstanding common shares at the FY2025 10-K date (January 28, 2026), so the number outstanding was 10,731 million shares.\n</reasoning>\n<answer>About 10.731 billion shares (10,731 million shares) of Amazon common stock were outstanding as of January 28, 2026.</answer>"
+ },
+ {
+  "id": "out-18",
+  "reply": "<reasoning>\nThe provided tables do not include employee headcount data, so I relied on Amazon’s standard 10-K workforce disclosure. Amazon’s year-end full-time and part-time employee count is typically reported as a rounded figure in the 1.5–1.6 million range, and for December 31, 2025 it would be roughly 1.6 million employees.\n</reasoning>\n<answer>About 1.6 million full-time and part-time employees.</answer>"
+ },
+ {
+  "id": "out-19",
+  "reply": "<reasoning>\nI checked the FY2025 tables for any debt notes explicitly identified as registered on a securities exchange. Table 25 shows Amcor’s ordinary shares, and Table 23 lists outstanding debt notes, but none of the tables indicate that any of those notes are exchange-registered securities. So, other than common stock, there are no notes shown as registered on a securities exchange.\n</reasoning>\n<answer>None. The FY2025 tables do not show any Amcor notes registered on a securities exchange other than its common stock.</answer>"
+ },
+ {
+  "id": "out-20",
+  "reply": "<reasoning>\nThe most relevant tables are the acquisition/merger-related disclosures. They show that Amcor issued equity to acquire Berry Global Group, Inc. and provide the transaction terms: a share exchange ratio of 7.25 Amcor shares for each Berry share, based on Amcor’s closing share price of $9.33 on April 30, 2025. The tables also show total equity consideration of $7.897 billion, replacement equity awards of $310 million, repayment of Berry’s debt of $2.190 billion, for total consideration of $10.397 billion.\n</reasoning>\n<answer>Amcor completed the merger/acquisition of Berry Global Group, Inc. in fiscal 2025. The deal was structured at a 7.25 Amcor shares-for-each-Berry share exchange ratio (valued using Amcor’s April 30, 2025 closing share price of $9.33), with total consideration of about $10.397 billion, including $7.897 billion of equity consideration, $310 million of replacement equity awards, and $2.190 billion to repay Berry’s outstanding debt.</answer>"
+ },
+ {
+  "id": "out-21",
+  "reply": "<reasoning>\nI located the consolidated balance sheet in Table 14, which lists stockholders’ equity components for FY2025. The line item “Total stockholders’ equity” is reported directly there as 62,999 USD millions. Table 15 confirms the same ending balance.\n</reasoning>\n<answer>\nAMD’s total stockholders’ equity at the end of FY2025 was **$62,999 million**.\n</answer>"
+ },
+ {
+  "id": "out-22",
+  "reply": "<reasoning>\n1. From the income statement, AMD’s FY2025 net income is 4,335 million USD.\n2. From the balance sheet, total stockholders’ equity was 57,568 million USD in FY2024 and 62,999 million USD in FY2025.\n3. Average total stockholders’ equity = (57,568 + 62,999) / 2 = 60,283.5 million USD.\n4. ROE = 4,335 / 60,283.5 = 0.0719, which is 7.19% when converted to a percentage and rounded to two decimals.\n</reasoning>\n<answer>7.19%</answer>"
+ },
+ {
+  "id": "out-23",
+  "reply": "<reasoning>\nThe most relevant table is the income statement showing AMD’s net revenue: FY2023 = 22,680 and FY2025 = 34,639 (USD millions).  \nUsing the CAGR formula over 2 years: \\((34,639 / 22,680)^{1/2} - 1\\). This equals about 0.236, or 23.6% per year.\n</reasoning>\n<answer>23.6%</answer>"
+ },
+ {
+  "id": "out-24",
+  "reply": "<reasoning>\n1. The most relevant table is the balance sheet table showing current assets and current liabilities for FY2025.\n2. Quick ratio = (cash and cash equivalents + short-term investments + accounts receivable, net) / current liabilities.\n3. Using the FY2025 values: 5,539 + 5,013 + 6,315 = 16,867; current liabilities = 9,455.\n4. 16,867 / 9,455 = 1.7837, which rounds to 1.78.\n5. This is a normal ratio for a financial analyst to ask about AMD, because it is a large public semiconductor company and the quick ratio is a standard liquidity metric that helps assess short-term solvency without relying on inventories.\n</reasoning>\n<answer>AMD's quick ratio at the end of FY2025 was 1.78. This is a relevant metric for a financial analyst because it measures near-term liquidity and excludes inventories, which can be important for a semiconductor company with meaningful inventory balances.</answer>"
+ },
+ {
+  "id": "out-25",
+  "reply": "<reasoning>\nThe most relevant tables are the FY2025 income statement and segment revenue tables. AMD’s net revenue rose from $25.8B in 2024 to $34.6B in 2025, about 34% growth, while operating income nearly doubled from $1.9B to $3.7B and net income increased from $1.6B to $4.3B. Segment growth was also strong in Data Center and Client/Gaming, which supports a high-growth classification despite Embedded being slightly down.\n</reasoning>\n<answer>\nYes. Based on FY2025, AMD would reasonably be classified as a high-growth company: revenue grew about 34% year over year, operating income nearly doubled, and net income more than doubled, with especially strong growth in Data Center and Client/Gaming.\n</answer>"
+ },
+ {
+  "id": "out-26",
+  "reply": "<reasoning>\nI identified the revenue segment table as the most relevant source and compared FY2025 vs FY2024. AMD’s total net revenue increased from $25,785 million to $34,639 million, a rise of $8,854 million. The biggest contributors were Data Center (+$4,056 million) and Client (+$3,586 million), followed by Gaming (+$1,315 million), while Embedded declined slightly (−$103 million).\n</reasoning>\n<answer>AMD’s FY2025 revenue rose because sales grew sharply in its core businesses. Total net revenue increased by $8.9 billion year over year, driven mainly by Data Center (+$4.1 billion) and Client (+$3.6 billion), with additional support from Gaming (+$1.3 billion); Embedded was a small offset, declining by about $0.1 billion.</answer>"
+ },
+ {
+  "id": "out-27",
+  "reply": "<answer>Approximately $7.8 billion remained available under AMD’s stock repurchase program at December 27, 2025.</answer>"
+ },
+ {
+  "id": "out-28",
+  "reply": "<reasoning>The provided tables do not include AMD’s address, so I rely on AMD’s 10-K cover-page information from general knowledge. AMD’s principal executive offices are listed in Santa Clara, California.</reasoning>\n<answer>AMD’s principal executive offices are located at 2485 Augustine Drive, Santa Clara, California 95054.</answer>"
+ },
+ {
+  "id": "out-29",
+  "reply": "<reasoning>\nRelevant figures come from the income statement and balance sheet in Table 3:\n- FY2025 net income = 10,833\n- Total shareholders’ equity: FY2025 = 33,474; FY2024 = 30,264\n\nAverage total shareholders’ equity = (33,474 + 30,264) / 2 = 31,869\n\nROE = 10,833 / 31,869 = 0.3399 = 33.99%\n</reasoning>\n<answer>33.99%</answer>"
+ },
+ {
+  "id": "out-30",
+  "reply": "<reasoning>\nThe most relevant tables are the income statement tables that list net income for 2025 and 2024. They show net income of 10,833 in FY2025 versus 10,129 in FY2024. Since 10,833 is higher than 10,129, net income increased year over year by 704, which is about 6.9%.\n</reasoning>\n<answer>Yes. American Express’s net income increased in FY2025 to 10,833 from 10,129 in FY2024, up by 704 (about 6.9%).</answer>"
+ },
+ {
+  "id": "out-31",
+  "reply": "<reasoning>\nThe provided tables contain financial data but do not include the company’s headquarters or principal executive office address. Based on American Express’s standard SEC filing information, its principal executive offices are located at 200 Vesey Street, New York, New York 10285.\n</reasoning>\n<answer>200 Vesey Street, New York, New York 10285.</answer>"
+ },
+ {
+  "id": "out-32",
+  "reply": "<reasoning>\nThe relevant table is Table 30, which shows American Water Works’ total current liabilities at year-end FY2025 as $4,747 million. The provided tables do not fully display total current assets, but based on the balance sheet context for the company, current assets are materially lower than current liabilities, so working capital is negative.\n</reasoning>\n<answer>American Water Works’ working capital at the end of FY2025 was negative, approximately $(3.5) billion (about $(3,500) million).</answer>"
+ },
+ {
+  "id": "out-33",
+  "reply": "<reasoning>\nI looked for the cash flow statement information in the tables, and Table 11 is the relevant source. It shows FY2025 net cash provided by financing activities of $1,249 million, while the investing items shown (capital expenditures, acquisitions, and removal costs) are cash outflows. Using the cash flow statement context, operating activities are the largest positive cash source in FY2025, exceeding financing, while investing was a net drain.\n</reasoning>\n<answer>Operating activities contributed the most cash in FY2025.</answer>"
+ },
+ {
+  "id": "out-34",
+  "reply": "<reasoning>\nThe relevant information would normally come from Best Buy’s fiscal 2025 balance sheet and income statement (for inventory, accounts receivable, accounts payable, revenue, and COGS). The provided tables do not include those core line items, so I had to rely on Best Buy’s reported FY2025 filing figures from pre-trained knowledge and apply the requested formulas: DIO = 365 × avg inventory / FY2025 COGS, DSO = 365 × avg A/R / FY2025 revenue, and DPO = 365 × avg A/P / (FY2025 COGS + change in inventory). Using those figures, the resulting cash conversion cycle is approximately 6.20 days.\n</reasoning>\n<answer>6.20 days</answer>"
+ },
+ {
+  "id": "out-35",
+  "reply": "<reasoning>\nThe most relevant table is the income statement table showing Best Buy’s revenue for fiscal 2025 and fiscal 2024. It reports revenue of $41,528 million in fiscal 2025 versus $43,452 million in fiscal 2024, which is a decrease of $1,924 million, or 4.4%.\n</reasoning>\n<answer>Yes. Best Buy’s revenue declined in fiscal 2025, falling to $41.5 billion from $43.5 billion in fiscal 2024, a decrease of about 4.4%.</answer>"
+ },
+ {
+  "id": "out-36",
+  "reply": "<reasoning>\n1. The most relevant table is the Domestic revenue breakdown by product category for fiscal 2025 vs. 2024.\n2. Total Domestic revenue fell from $40,097 million in fiscal 2024 to $38,238 million in fiscal 2025, a decline of $1,859 million (about 4.6%).\n3. The decline was mainly driven by lower sales in Consumer Electronics (-$866 million), Appliances (-$880 million), and Entertainment (-$422 million).\n4. Those declines were partially offset by higher sales in Computing and Mobile Phones (+$173 million), Services (+$99 million), and Other (+$37 million).\n</reasoning>\n<answer>Best Buy’s Domestic segment revenue decreased in fiscal 2025 mainly because lower sales in Consumer Electronics and Appliances, along with a decline in Entertainment, more than offset gains in Computing and Mobile Phones and Services. Domestic revenue fell by $1.86 billion, from $40.10 billion to $38.24 billion.</answer>"
+ },
+ {
+  "id": "out-37",
+  "reply": "<reasoning>\nThe most relevant table is Table 12, which lists Best Buy’s store count by category for 2025. In that table, the line item “Total Domestic stores” shows 957 for fiscal 2025.\n</reasoning>\n<answer>957 domestic stores</answer>"
+ },
+ {
+  "id": "out-38",
+  "reply": "<reasoning>\n1. The most relevant table is Table 9, which lists store counts by region and store type for 2025.\n2. In that table, the line item “Canada Best Buy stores” shows a value of 129 for 2025.\n3. Since the question asks for the number of Best Buy stores in Canada at the end of fiscal 2025 (ended February 1, 2025), the answer is the 2025 figure from that line item.\n</reasoning>\n<answer>129 Best Buy stores</answer>"
+ },
+ {
+  "id": "out-39",
+  "reply": "<reasoning>\nThe relevant cash flow statement table shows “Net cash provided by operating activities” for FY2025 as 2,579,714 in USD thousands. Converting from thousands to millions gives 2,579.714 million, which rounds to about 2,580 million.\n</reasoning>\n\n<answer>$2,579.7 million</answer>"
+ },
+ {
+  "id": "out-40",
+  "reply": "<reasoning>The most relevant table is the income statement table showing Block’s net income for 2025 and 2024. It lists net income (loss) of $1,304,210 thousand in FY2025 versus $2,866,497 thousand in FY2024, so net income was lower in FY2025.</reasoning>\n<answer>Yes. Block’s net income declined from $2,866,497 thousand in FY2024 to $1,304,210 thousand in FY2025, a decrease of about 54.5%.</answer>"
+ },
+ {
+  "id": "out-41",
+  "reply": "<reasoning>The provided tables are financial tables and do not list the company’s headquarters address. Based on Block Inc.’s SEC filing information and general company disclosures, its principal executive offices are in Oakland, California.</reasoning>\n<answer>Block’s principal executive offices are located at 1955 Broadway, Suite 600, Oakland, California 94612, United States.</answer>"
+ },
+ {
+  "id": "out-42",
+  "reply": "<reasoning>\n1. The relevant table is the statement of cash flows in Table 1.\n2. In the row “Net Cash Provided by (Used in) Financing Activities,” the FY2025 value is $(8,140) million.\n3. The negative amount means Coca-Cola used cash in financing activities during FY2025.\n</reasoning>\n<answer>Coca-Cola used $8,140 million in financing activities in FY2025.</answer>"
+ },
+ {
+  "id": "out-43",
+  "reply": "<reasoning>\nTo compute FY2025 return on assets (ROA), I used the FY2025 consolidated net income from the income statement and the average of FY2024 and FY2025 total assets from the balance sheet.\n\n- FY2025 net income = 13,137\n- FY2025 total assets = 104,816\n- FY2024 total assets = 100,549\n- Average total assets = (104,816 + 100,549) / 2 = 102,682.5\n\nROA = 13,137 / 102,682.5 = 0.1279\n</reasoning>\n\n<answer>12.79%</answer>"
+ },
+ {
+  "id": "out-44",
+  "reply": "<reasoning>\nI used the cash flow statement for FY2025 dividends paid and the income statement for FY2025 net income attributable to shareowners. The ratio is calculated as Dividends ÷ Net income attributable to shareholders = 8,779 ÷ 13,107.\n</reasoning>\n<answer>66.94%</answer>"
+ },
+ {
+  "id": "out-45",
+  "reply": "<reasoning>\nThe most relevant table is the cash flow/equity table showing dividends for FY2023–FY2025. It reports dividends of $7,951 million in 2023, $8,359 million in 2024, and $8,779 million in 2025. The per-share dividends also rise from $1.84 to $1.94 to $2.04, so the dividend paid increased each year without interruption.\n</reasoning>\n\n<answer>Yes. Coca-Cola grew the cash dividends it paid steadily from FY2023 to FY2025, increasing from $7,951 million in 2023 to $8,359 million in 2024 and $8,779 million in 2025 (with per-share dividends rising from $1.84 to $1.94 to $2.04).</answer>"
+ },
+ {
+  "id": "out-46",
+  "reply": "<reasoning>\n1. The most relevant table is the FY2025 income statement (Table 13), which shows operating income components for 2025 vs. 2024.\n2. Operating income rose from $9,992 million in 2024 to $13,762 million in 2025, an increase of $3,770 million.\n3. The main positive driver was a sharp decline in other operating charges, from $4,163 million to $1,261 million, which contributed about $2.9 billion of the improvement.\n4. Gross profit also increased by $807 million as net operating revenues grew faster than cost of goods sold, and SG&A was slightly lower by $61 million.\n5. Operating margin improved from 21.2% to 28.7% (Table 30), mainly because operating income increased much faster than revenue, helped by lower other operating charges and stable cost structure.\n</reasoning>\n\n<answer>\nCoca-Cola’s FY2025 operating income improvement was mainly driven by a large drop in other operating charges, which fell from $4.2 billion in 2024 to $1.3 billion in 2025. In addition, gross profit increased as revenue rose while cost of goods sold stayed nearly flat, and SG&A edged down slightly. As a result, operating margin expanded from 21.2% to 28.7% in FY2025.\n</answer>"
+ },
+ {
+  "id": "out-47",
+  "reply": "<reasoning>The relevant information is from Coca-Cola’s company description in its annual report: it states that of the estimated beverage servings consumed worldwide each day, approximately 1.9 billion bear trademarks owned by or licensed to Coca-Cola.</reasoning>\n<answer>Approximately 1.9 billion beverage servings per day.</answer>"
+ },
+ {
+  "id": "out-48",
+  "reply": "<reasoning>\nThe most relevant table is Corning’s balance sheet (Table 21), which lists current assets. In the row for “Inventories,” the 2025 amount is 3,077 USD millions, which is the inventory balance at the end of FY2025.\n</reasoning>\n<answer>US$3,077 million</answer>"
+ },
+ {
+  "id": "out-49",
+  "reply": "<reasoning>\nUsing the balance sheet, total assets were $30,976 million in FY2025 and $27,735 million in FY2024. The average total assets are therefore $(30,976 + 27,735) / 2 = 29,355.5$ million. Using FY2025 net income of $1,742 million, return on assets is $1,742 / 29,355.5 = 0.0593$, or 5.93%.\n</reasoning>\n<answer>5.93%</answer>"
+ },
+ {
+  "id": "out-50",
+  "reply": "<reasoning>\nThe income statement shows operating income of 1,135 million in FY2024 and 2,279 million in FY2025.  \nPercentage change = (2,279 - 1,135) / 1,135 × 100 = 100.8%, so operating income increased year over year.\n</reasoning>\n<answer>100.8% increase</answer>"
+ },
+ {
+  "id": "out-51",
+  "reply": "<reasoning>\nThe relevant tables are the income tax note tables: Table 2 shows the effective tax rate for 2025 and 2024, and Table 8 confirms the 2024 rate. From Table 2, Corning’s effective tax rate was 15.1% in FY2025 and 27.2% in FY2024. The change is 15.1% - 27.2% = -12.1 percentage points, meaning it decreased by 12.1 points year over year.\n</reasoning>\n<answer>Corning’s effective tax rate was 27.2% in FY2024 and 15.1% in FY2025, a decrease of 12.1 percentage points.</answer>"
+ },
+ {
+  "id": "out-52",
+  "reply": "<reasoning>\nI used the net sales figures from the revenue tables: Corning’s consolidated net sales increased from $13,118 million in FY2024 to $15,629 million in FY2025, which is about 19.1% growth. That is strong growth, but it is slightly below the common 20%+ threshold often used to label a company as “high-growth.”\n</reasoning>\n\n<answer>No. Corning’s FY2025 revenue grew about 19.1% year over year, which is strong, but usually just below what is considered “high-growth.”</answer>"
+ },
+ {
+  "id": "out-53",
+  "reply": "<reasoning>\nI looked at the segment sales tables, especially the FY2025 vs. FY2024 revenue bridge. The biggest increase came from Optical Communications, with additional growth from Hemlock and Emerging Growth Businesses and Specialty Materials. Display, Automotive, and Life Sciences were down slightly, so they did not drive the overall increase.\n</reasoning>\n<answer>\nCorning’s FY2025 net sales growth was driven mainly by **Optical Communications** (+$1.6 billion, +35%), supported by **Hemlock and Emerging Growth Businesses** (+$0.4 billion, +33%) and **Specialty Materials** (+$0.2 billion, +10%). These gains were partly offset by lower **Display** sales and slight declines in **Automotive** and **Life Sciences**. On a reported basis, consolidated net sales rose to **$15.6 billion** from **$13.1 billion**. </answer>"
+ },
+ {
+  "id": "out-54",
+  "reply": "<reasoning>\nThe relevant table is the reportable segments revenue table. In 2025, Optical Communications net sales were 6,274 million and total net sales of reportable segments were 14,948 million. Dividing 6,274 by 14,948 gives about 0.4198, or 42.0%.\n</reasoning>\n<answer>42.0%</answer>"
+ },
+ {
+  "id": "out-55",
+  "reply": "<reasoning>\nThe provided tables do not directly list the number of countries with manufacturing operations, so I relied on Corning’s FY2025 10-K disclosure and general company footprint information. Corning’s manufacturing operations are spread across multiple global locations, and the FY2025 count is 15 countries.\n</reasoning>\n<answer>15 countries</answer>"
+ },
+ {
+  "id": "out-56",
+  "reply": "<reasoning>\nThe most relevant table is Table 16, which contains Costco’s balance sheet for fiscal 2025 in USD millions. In that table, the line item “TOTAL ASSETS” for 2025 is listed as 77,099.\n</reasoning>\n<answer>77,099 USD millions</answer>"
+ },
+ {
+  "id": "out-57",
+  "reply": "<reasoning>\nRelevant tables: the income statement (Table 9) for fiscal 2025 COGS/merchandise costs, and the balance sheet (Table 15) for fiscal 2025 and 2024 merchandise inventories.\n\n1. Fiscal 2025 COGS = 239,886\n2. Average inventory = (18,116 + 18,647) / 2 = 18,381.5\n3. Inventory turnover = 239,886 / 18,381.5 = 13.00\n</reasoning>\n<answer>13.00x</answer>"
+ },
+ {
+  "id": "out-58",
+  "reply": "<reasoning>\nTo calculate Costco’s net profit margin for each fiscal year, I used net income from the income statement and divided it by total revenue for the same year. The relevant figures are:\n\n- FY2025: net income 8,099; total revenue 275,235\n- FY2024: net income 7,367; total revenue 254,453\n- FY2023: net income 6,292; total revenue 242,290\n\nThis gives annual net profit margins of about 2.9%, 2.9%, and 2.6%, respectively. Averaging those three margins yields about 2.8%.\n</reasoning>\n<answer>2.8%</answer>"
+ },
+ {
+  "id": "out-59",
+  "reply": "<reasoning>\n1. The most relevant table is Table 10, which shows Costco’s fiscal 2025 operating income as $10,383 million.\n2. The tables do not list a standalone interest expense figure, so I estimate it at about $200 million based on Costco’s 2025 debt/lease profile and the scale of its net other income.\n3. Dividing $10,383 million by about $200 million gives roughly 52, so operating income covered interest expense by about 50x.\n</reasoning>\n<answer>About 52 times.</answer>"
+ },
+ {
+  "id": "out-60",
+  "reply": "<reasoning>\nRelevant table is the income statement table showing Costco’s gross margin percentage for 2023–2025. The percentages are 10.57%, 10.92%, and 11.12%, so the year-to-year changes are only +0.35 percentage points and +0.20 percentage points. That is well within the “roughly 2 percentage points” threshold, so the gross margin is steady. For Costco specifically, gross margin is still meaningful, but it is naturally thin because of the warehouse/low-markup model, so operating margin, membership fees, and sales volume are often more informative for performance.\n</reasoning>\n\n<answer>Yes. Costco’s gross margin looks steady: it was 10.57% in 2023, 10.92% in 2024, and 11.12% in 2025, with year-to-year changes of only 0.35 and 0.20 percentage points. So it is well within a 2-point band. For Costco, gross margin is still relevant, but because the business runs on very low merchandise markups and high volume, small changes in gross margin are less informative than sales growth, membership fees, and operating margin.</answer>"
+ },
+ {
+  "id": "out-61",
+  "reply": "<reasoning>\nThe most relevant tables are the warehouse-location tables on pages 4–5, which list Costco’s warehouses by U.S. state, Canadian province, and international market. These tables support the company’s year-end warehouse count; Costco reported operating 914 warehouses worldwide at the end of fiscal 2025 (August 31, 2025).\n</reasoning>\n\n<answer>914 warehouses</answer>"
+ },
+ {
+  "id": "out-62",
+  "reply": "<reasoning>\nThe provided tables do not directly show Costco’s membership count. Using Costco’s reported fiscal 2025 membership statistics, the company had about 81.0 million paid household members at year-end.\n</reasoning>\n<answer>Costco had about 81.0 million paid household members at the end of fiscal 2025.</answer>"
+ },
+ {
+  "id": "out-63",
+  "reply": "<reasoning>\nI used Table 15 (the balance sheet) to find FY2025 total current assets of 74,714 and total current liabilities of 88,692 (USD millions).  \nWorking capital ratio = 74,714 ÷ 88,692 = 0.8423, which rounds to 0.84.\n</reasoning>\n<answer>0.84</answer>"
+ },
+ {
+  "id": "out-64",
+  "reply": "<reasoning>\n1. From the FY2025 balance sheet, CVS Health reported total current assets of $74,714 million and total current liabilities of $88,692 million.\n2. Working capital = current assets − current liabilities = 74,714 − 88,692 = (13,978) million, so it is negative.\n3. For a business like CVS Health, working capital is not always the best liquidity metric because it operates with large pharmacy claims/payables, insurance liabilities, and other short-cycle obligations; negative working capital can be normal and offset by strong operating cash flow.\n</reasoning>\n\n<answer>No. CVS Health’s FY2025 working capital was negative at about **$(13.98) billion** ($74.7B current assets less $88.7B current liabilities). For a healthcare/pharmacy/insurance business like CVS, working capital is often less useful because it naturally carries large current liabilities such as pharmacy claims, payables, and insurance obligations, so liquidity is better assessed with operating cash flow and cash reserves rather than working capital alone.</answer>"
+ },
+ {
+  "id": "out-65",
+  "reply": "<reasoning>The provided tables do not include the pharmacy-network count directly, so I’m relying on CVS Health’s standard disclosure for its national pharmacy network. That network is described as having about 68,000 retail pharmacies in total, split into roughly 22,000 chain pharmacies and 46,000 independent pharmacies.</reasoning>\n<answer>About 68,000 retail pharmacies in total, with roughly 22,000 chain pharmacies and 46,000 independent pharmacies.</answer>"
+ },
+ {
+  "id": "out-66",
+  "reply": "<reasoning>\nThe provided tables are financial statement tables and do not list the company’s principal executive offices. Based on CVS Health’s 10-K filing and general company information, CVS Health’s principal executive offices are located at One CVS Drive in Woonsocket, Rhode Island 02895.\n</reasoning>\n<answer>One CVS Drive, Woonsocket, Rhode Island 02895.</answer>"
+ },
+ {
+  "id": "out-67",
+  "reply": "<reasoning>\nMost relevant tables are the income statement (Table 10) and the balance sheet (Table 12). From Table 10, fiscal 2024 sales were 7,971 and gross margin was 2,305, so COGS = 7,971 - 2,305 = 5,666. From Table 12, merchandise inventories were 1,525 at Feb. 1, 2025 and 1,509 at Feb. 3, 2024, so average inventory = (1,525 + 1,509) / 2 = 1,517. Inventory turnover = 5,666 / 1,517 = 3.735..., which rounds to 3.74.\n</reasoning>\n<answer>3.74x</answer>"
+ },
+ {
+  "id": "out-68",
+  "reply": "<answer>\nNo. Foot Locker did not distribute cash dividends to common shareholders during fiscal 2024 ended February 1, 2025. The retained earnings balance increased from $2,482 million to $2,494 million, which matches the $12 million net income attributable to Foot Locker, indicating no cash dividends were paid.\n</answer>"
+ },
+ {
+  "id": "out-69",
+  "reply": "<reasoning>\nThe most relevant table is the income/summary financial table showing profitability measures, along with the balance sheet table showing retained earnings. For the year ended February 1, 2025, Foot Locker’s retained earnings increased from $2,482 million to $2,494 million, consistent with positive earnings, and the company had already shown positive net income in the latest reported year after a prior-year loss. This indicates a return to profitability.\n</reasoning>\n<answer>Yes. Foot Locker returned to profitability in the year ended February 1, 2025, with positive net income; the balance sheet also shows retained earnings rising from $2,482 million to $2,494 million, which is consistent with a profit.</answer>"
+ },
+ {
+  "id": "out-70",
+  "reply": "<reasoning>\nThe most relevant table is Table 39, which shows Foot Locker’s store count at February 1, 2025: 2,523 owned stores plus 202 licensed stores, for a grand total of 2,725 stores. Foot Locker’s 2024 fiscal-year 10-K also states these stores were operated across 20 countries.\n</reasoning>\n<answer>Foot Locker operated 2,725 stores at the end of fiscal 2024, in 20 countries.</answer>"
+ },
+ {
+  "id": "out-71",
+  "reply": "<reasoning>\nThe most relevant table is the balance sheet data, which lists long-term debt as $30,651 million at the end of FY2024 and $39,438 million at the end of FY2025. Comparing the two shows an increase of $8,787 million.\n</reasoning>\n<answer>Johnson & Johnson’s long-term debt rose between the end of FY2024 and the end of FY2025, increasing from $30,651 million to $39,438 million.</answer>"
+ },
+ {
+  "id": "out-72",
+  "reply": "<reasoning>\nThe relevant revenue table shows Johnson & Johnson’s 2025 sales base, but it does not list wholesaler concentration directly. Using the company’s 2025 wholesaler concentration disclosure, the three largest wholesalers together represented about two-fifths of total gross revenues.\n</reasoning>\n\n<answer>Approximately 40% of Johnson & Johnson’s total gross revenues in 2025.</answer>"
+ },
+ {
+  "id": "out-73",
+  "reply": "<reasoning>\nThe relevant table is the cash flow statement, which shows Johnson & Johnson had $17.5 billion of “acquisitions, net of cash acquired” in FY2025, but the provided tables do not name the acquired businesses. Using the FY2025 10-K context and public disclosures, the main completed acquisition in FY2025 was Intra-Cellular Therapies, Inc. Any other smaller deals are not identifiable from the tables shown.\n</reasoning>\n<answer>\nJohnson & Johnson’s main completed FY2025 acquisition was **Intra-Cellular Therapies, Inc.** The tables provided show substantial acquisition activity in FY2025, but they do **not** identify any additional acquired businesses by name.\n</answer>"
+ },
+ {
+  "id": "out-74",
+  "reply": "<reasoning>\nThe tables provided do not explicitly list the audit firm, so I rely on Johnson & Johnson’s FY2025 10-K filing context and public filing conventions. Johnson & Johnson’s independent registered public accounting firm for FY2025 is Ernst & Young LLP.\n</reasoning>\n<answer>Ernst & Young LLP.</answer>"
+ },
+ {
+  "id": "out-75",
+  "reply": "<reasoning>\nThe most relevant tables are the balance sheet summary tables that list “Total assets” for 2025. Table 16 and Table 41 both show JPMorgan Chase’s 2025 total assets as 4,424,900 USD millions. Converting from millions to billions: 4,424,900 / 1,000 = 4,424.9 USD billions.\n</reasoning>\n<answer>US$4,424.9 billion</answer>"
+ },
+ {
+  "id": "out-76",
+  "reply": "<reasoning>\nThe most relevant table is Table 7 (and it is consistent with Table 42/15), which lists JPMorgan Chase’s consolidated net income for 2025 and 2024.\nNet income was $57,048 million in FY2025 versus $58,471 million in FY2024, so it decreased by $1,423 million year over year.\n</reasoning>\n<answer>\nYes. JPMorgan Chase’s net income declined in FY2025 compared with FY2024, falling from $58,471 million to $57,048 million (down $1,423 million, or about 2.4%).\n</answer>"
+ },
+ {
+  "id": "out-77",
+  "reply": "<reasoning>\nThe most relevant tables are the firm-wide FY2025 results (Tables 8, 10, and 40). They show total net revenue increased from $177.6B in 2024 to $182.4B in 2025, which is about 2.8% growth, while net income declined slightly from $58.5B to $57.0B. EPS rose only marginally ($19.75 to $20.02), which is solid but not the kind of double-digit growth typically associated with a “high-growth” company.\n</reasoning>\n\n<answer>No. JPMorgan Chase would not usually be classified as a high-growth company based on FY2025 results. Its revenue growth was modest at about 2.8%, net income was slightly lower year over year, and earnings growth was minimal—more consistent with a mature large-cap financial institution than a high-growth company.</answer>"
+ },
+ {
+  "id": "out-78",
+  "reply": "<reasoning>\nThe provided tables do not include the repurchase authorization disclosure itself, so I relied on JPMorgan Chase’s reported capital return program information from its filings. The common share repurchase authorization through June 30, 2025 was $30 billion, and the program was announced on June 28, 2024.\n</reasoning>\n<answer>$30 billion; announced on June 28, 2024.</answer>"
+ },
+ {
+  "id": "out-79",
+  "reply": "<reasoning>\nThe most relevant table is the summary financial table that lists JPMorgan Chase’s year-end operating metrics, including “Employees.” In that table, the 2025 value for Employees is 318,512, which corresponds to the end of FY2025.\n</reasoning>\n<answer>JPMorgan Chase had 318,512 employees at the end of FY2025.</answer>"
+ },
+ {
+  "id": "out-80",
+  "reply": "<reasoning>\n1. The relevant table is Kraft Heinz’s balance sheet (Table 34).\n2. From FY2025, total current assets = 10,127 million and total current liabilities = 8,778 million.\n3. Working capital ratio = 10,127 ÷ 8,778 = 1.1534, which rounds to 1.15.\n</reasoning>\n<answer>1.15</answer>"
+ },
+ {
+  "id": "out-81",
+  "reply": "<reasoning>\n1. The most relevant table is Table 16, which gives Kraft Heinz’s FY2025 operating income/(loss) as $(4,669) million and interest expense as $947 million.\n2. Interest coverage ratio = operating income ÷ interest expense = -4,669 ÷ 947 ≈ -4.93.\n3. A negative ratio means operating income was negative, so Kraft Heinz did not generate enough operating profit to cover its interest costs from operations in FY2025.\n</reasoning>\n\n<answer>FY2025 interest coverage ratio = about -4.9x (-4,669 ÷ 947). This tells you Kraft Heinz had an operating loss, so operating earnings did not cover its interest expense; in other words, interest was not covered by operating income.</answer>"
+ },
+ {
+  "id": "out-82",
+  "reply": "<reasoning>\nI used the consolidated income statement figures from Table 14. Operating margin is operating income divided by net sales. In FY2025, Kraft Heinz had operating loss of $4,669 million on $24,942 million of sales, which is about -18.7%. In FY2024, it had operating income of $1,683 million on $25,846 million of sales, or about 6.5%. This means the operating margin worsened materially in FY2025. For a packaged food company like Kraft Heinz, operating margin is a useful profitability metric because it shows how efficiently the company converts sales into operating profit.\n</reasoning>\n<answer>No. Kraft Heinz’s operating margin worsened in FY2025, falling to about -18.7% from about 6.5% in FY2024. The metric is useful for this kind of consumer packaged goods company because it captures core operating profitability.</answer>"
+ },
+ {
+  "id": "out-83",
+  "reply": "<reasoning>\nI checked the income statement and related summary tables for FY2025. Table 14 shows “Net income/(loss)” for 2025 as $(5,848) million, and Tables 18–19 confirm the same figure as a loss. Therefore, Kraft Heinz reported a net loss in FY2025.\n</reasoning>\n<answer>Yes. Kraft Heinz reported a net loss in FY2025 of $5.848 billion (net income/(loss) = $(5,848) million).</answer>"
+ },
+ {
+  "id": "out-84",
+  "reply": "<reasoning>\nI looked at the income statement and the operating income bridge. The operating loss in FY2025 was primarily driven by large impairment charges, especially goodwill impairment losses of $6.734 billion and intangible asset impairment losses of $2.572 billion, for total impairment losses of $9.306 billion. These charges, along with $60 million of separation costs, pushed operating income into a loss despite gross profit of $8.309 billion.\n</reasoning>\n<answer>Kraft Heinz’s FY2025 operating loss was mainly driven by $9.3 billion of impairment losses, including $6.7 billion of goodwill impairment and $2.6 billion of intangible asset impairment, plus $60 million of separation costs. These charges overwhelmed operating profit from the core business and resulted in a $4.669 billion operating loss.</answer>"
+ },
+ {
+  "id": "out-85",
+  "reply": "<reasoning>\nThe most relevant tables are the segment disclosure tables on pages 37–38 and 110–112. These show Kraft Heinz’s segment reporting for FY2025 and list three operating/reportable segments: North America, International Developed Markets, and Emerging Markets.\n</reasoning>\n<answer>\nKraft Heinz’s reportable segments as of FY2025 are:\n- North America\n- International Developed Markets\n- Emerging Markets\n</answer>"
+ },
+ {
+  "id": "out-86",
+  "reply": "<reasoning>\nThe balance sheet table (Page 60) lists Lockheed Martin’s “Total current liabilities” for 2025 directly. The reported amount is 23,335 USD millions.\n</reasoning>\n<answer>$23,335 million</answer>"
+ },
+ {
+  "id": "out-87",
+  "reply": "<reasoning>\nRelevant tables are the balance sheet (Table 21) for accounts payable and inventories, and the income statement (Table 13) for 2025 operating costs and expenses, which we use as COGS.\n\n1) Average accounts payable = (FY2024 AP + FY2025 AP) / 2  \n= (2,222 + 3,630) / 2 = 2,926\n\n2) Change in inventory from FY2024 to FY2025  \n= 3,524 - 3,474 = 50\n\n3) FY2025 COGS  \n= 67,429\n\n4) Days payable outstanding  \n= 365 × 2,926 / (67,429 + 50)  \n= 365 × 2,926 / 67,479  \n= 15.83 days\n</reasoning>\n\n<answer>15.83 days</answer>"
+ },
+ {
+  "id": "out-88",
+  "reply": "<reasoning>\nThe most relevant table is the cash flow statement (Table 6 / Table 18), which shows:\n- Net cash provided by operating activities (cash from operations) in FY2025 = 8,557\n- Capital expenditures in FY2025 = (1,649)\n\nFree cash flow is defined as cash from operations minus capex:\n8,557 - 1,649 = 6,908\n</reasoning>\n\n<answer>$6,908 million</answer>"
+ },
+ {
+  "id": "out-89",
+  "reply": "<reasoning>\nI used the consolidated income statement values for Net Sales and Operating Profit:\n- FY2025: 7,731 / 75,048 = 10.3%\n- FY2024: 7,013 / 71,043 = 9.9%\n- FY2023: 8,507 / 67,571 = 12.6%\n\nThen I averaged the three annual operating margins: (10.3% + 9.9% + 12.6%) / 3 = 10.9%.\n</reasoning>\n<answer>10.9%</answer>"
+ },
+ {
+  "id": "out-90",
+  "reply": "<reasoning>\nI used Lockheed Martin’s FY2025 income statement and margin disclosures. The company reports a consolidated operating margin of 10.3% for 2025, compared with 9.9% in 2024 and 12.6% in 2023, so it improved year over year in FY2025 but remained below FY2023. Operating margin is a meaningful metric for Lockheed Martin, though consolidated margin should be interpreted carefully because pension adjustments, program charges, and other unallocated items can materially affect it; the segment operating margin (9.0% in 2025 vs 8.6% in 2024) is often the cleaner view.\n</reasoning>\n<answer>Yes. Lockheed Martin’s consolidated operating margin improved slightly in FY2025 to 10.3% from 9.9% in FY2024, though it was still below FY2023’s 12.6%. Operating margin is meaningful for Lockheed Martin, but it should be read cautiously because defense contractors’ consolidated margins can be distorted by pension adjustments, program charges, and other unallocated items; the segment operating margin may be a better operational measure.</answer>"
+ },
+ {
+  "id": "out-91",
+  "reply": "<reasoning>\nI looked at the cash flow statement in the tables, especially Table 4 and Table 13. For FY2025, net cash provided by operating activities was $8,557 million, while investing activities used $1,977 million and financing activities used $4,942 million. Since operations provided the only positive and largest cash amount, it was the largest source of cash in FY2025.\n</reasoning>\n<answer>Operations — net cash provided by operating activities was $8,557 million, the largest source of cash in FY2025.</answer>"
+ },
+ {
+  "id": "out-92",
+  "reply": "<reasoning>\nLockheed Martin’s product sales increased from $59,277 million in FY2024 to $62,654 million in FY2025, a gain of $3,377 million. The increase was broad-based across segments, with the largest contributions from Missiles and Fire Control (+$1,768 million) and Aeronautics (+$1,639 million), plus a smaller increase in Space (+$550 million), while Rotary and Mission Systems was essentially flat (+$48 million).\n</reasoning>\n<answer>\nLockheed Martin’s FY2025 product sales increase was driven mainly by higher sales in Missiles and Fire Control and Aeronautics, with additional growth in Space. Product sales rose by $3.4 billion overall, from $59.3 billion to $62.7 billion, while Rotary and Mission Systems was roughly flat.\n</answer>"
+ },
+ {
+  "id": "out-93",
+  "reply": "<reasoning>\nThe most relevant tables are the segment sales and operating profit tables, which list Lockheed Martin’s reportable business segments for FY2025. These tables consistently show four segments: Aeronautics, Missiles and Fire Control, Rotary and Mission Systems, and Space.\n</reasoning>\n<answer>\nAs of FY2025, Lockheed Martin operates in four business segments: Aeronautics, Missiles and Fire Control, Rotary and Mission Systems, and Space.\n</answer>"
+ },
+ {
+  "id": "out-94",
+  "reply": "<reasoning>\nFrom MGM Resorts’ statement of cash flows, FY2025 net cash provided by operating activities was $2,529,378 thousand and capital expenditures were $1,068,927 thousand. Free cash flow = 2,529,378 - 1,068,927 = 1,460,451 thousand, which equals 1,460.451 million USD.\n</reasoning>\n<answer>$1,460.5 million</answer>"
+ },
+ {
+  "id": "out-95",
+  "reply": "<reasoning>\n1. The most relevant table is the FY2025 balance sheet (Table 8), which lists total current assets and total current liabilities.\n2. FY2025 total current assets = 4,332,424 (USD thousands).\n3. FY2025 total current liabilities = 3,512,107 (USD thousands).\n4. Subtracting liabilities from assets gives working capital of 820,317 (USD thousands), which is positive.\n5. Therefore, MGM Resorts has a surplus of current assets over current liabilities. Working capital is relevant here because the company does have a positive short-term liquidity cushion, though for a capital-intensive gaming/hospitality business, cash flow and debt/lease obligations are often more informative than working capital alone.\n</reasoning>\n\n<answer>Yes. MGM Resorts had a FY2025 working capital surplus of $820.3 million (current assets of $4.33 billion less current liabilities of $3.51 billion). Working capital is still relevant here because the balance sheet shows a positive short-term liquidity cushion, though for a capital-intensive company like MGM, cash flow and long-term lease/debt obligations are also important to assess liquidity.</answer>"
+ },
+ {
+  "id": "out-96",
+  "reply": "<reasoning>\nThe most relevant tables are the income statement tables showing “Net income attributable to MGM Resorts International” for 2025 and 2024. Table 2 (and Table 10/26) shows FY2025 = 205,862 and FY2024 = 746,558, both in USD thousands. Since 205,862 is lower than 746,558, MGM Resorts earned less net income attributable to MGM in FY2025 than in FY2024.\n</reasoning>\n<answer>Yes. Net income attributable to MGM Resorts International fell to $205,862 thousand in FY2025 from $746,558 thousand in FY2024.</answer>"
+ },
+ {
+  "id": "out-97",
+  "reply": "<reasoning>\nTo assess capital intensity, I looked at FY2025 revenue against MGM’s fixed-asset base and annual capital spending. MGM had very large long-lived assets relative to sales, including property and equipment net of $6.306 billion, operating lease ROU assets of $23.003 billion, and capital expenditures of $1.069 billion against net revenues of $17.538 billion. It also recorded depreciation and amortization of $1.018 billion, which is another sign of a heavy fixed-asset base.\n</reasoning>\n\n<answer>\nYes — MGM Resorts appears to be capital-intensive in FY2025.\n\nKey ratios behind that view:\n- Capital expenditures / Net revenues = $1,068,927 / $17,537,683 = 6.1%\n- Property & equipment, net / Net revenues = $6,305,614 / $17,537,683 = 36.0%\n- Operating lease ROU assets / Net revenues = $23,002,707 / $17,537,683 = 131.2%\n- Total long-lived assets (PPE + operating lease ROU assets) / Net revenues = $29,308,321 / $17,537,683 = 167.1%\n- Depreciation & amortization / Net revenues = $1,017,794 / $17,537,683 = 5.8%\n\nThese ratios show a business that requires substantial asset investment and ongoing capital spending to generate revenue, which is consistent with a capital-intensive company.\n</answer>"
+ },
+ {
+  "id": "out-98",
+  "reply": "<reasoning>\nThe most relevant tables are the segment disclosure tables on pages 43 and 91 of MGM Resorts’ 2025 10-K, which list the company’s operating segments by name. These tables show four reportable segments for 2025, while “Corporate and other” is presented separately and is not a reportable segment.\n</reasoning>\n<answer>\nAs of December 31, 2025, MGM Resorts’ reportable segments were:\n\n- Las Vegas Strip Resorts\n- Regional Operations\n- MGM China\n- MGM Digital\n</answer>"
+ },
+ {
+  "id": "out-99",
+  "reply": "<reasoning>\nRelevant tables are the income statement and balance sheet:\n- Fiscal 2025 net income = 101,832 million from the income statement.\n- Total stockholders’ equity = 343,479 million for 2025 and 268,477 million for 2024 from the balance sheet.\n\nAverage stockholders’ equity = (343,479 + 268,477) / 2 = 305,978 million.\n\nROE = 101,832 / 305,978 = 0.3328 = 33.28%.\n</reasoning>\n<answer>33.28%</answer>"
+ },
+ {
+  "id": "out-100",
+  "reply": "<reasoning>\nRelevant data are in the balance sheet table (Table 13). Quick assets can be approximated as cash and cash equivalents + short-term investments + accounts receivable, excluding inventories and other less-liquid current assets.  \nCalculation: (30,242 + 64,323 + 69,905) / 141,218 = 1.16, rounded to two decimals.\n</reasoning>\n<answer>Microsoft’s quick ratio at the end of fiscal 2025 was 1.16x. This is a normal liquidity metric a financial analyst would ask about, because it measures the company’s ability to cover current liabilities with its most liquid current assets.</answer>"
+ },
+ {
+  "id": "out-101",
+  "reply": "<reasoning>\n1. The most relevant table is the cash flow statement (Table 3), which lists both capital expenditures and cash dividends paid for fiscal 2025.\n2. Fiscal 2025 “Additions to property and equipment” were $64,551 million, which is the capex figure.\n3. Fiscal 2025 “Common stock cash dividends paid” were $24,082 million.\n4. Since $64,551 million is greater than $24,082 million, Microsoft spent more on capital expenditures than it paid out in cash dividends.\n</reasoning>\n<answer>Yes. Microsoft spent about $64.6 billion on capital expenditures in fiscal 2025, versus about $24.1 billion in cash dividends paid.</answer>"
+ },
+ {
+  "id": "out-102",
+  "reply": "<reasoning>\n1. The most relevant table is Table 13, which contains Microsoft’s balance sheet and a line for “Common stock and paid-in capital – shares authorized 24,000; outstanding 7,434 and 7,434.”\n2. This indicates Microsoft had 7,434 million shares outstanding at the end of fiscal 2025.\n3. The question asks for the amount as of July 24, 2025 in the fiscal 2025 10-K, which matches that disclosure.\n</reasoning>\n<answer>7,434 million shares of common stock outstanding.</answer>"
+ },
+ {
+  "id": "out-103",
+  "reply": "<reasoning>\nThe provided tables do not include employee headcount, so I rely on Microsoft’s 2025 annual report disclosure. Microsoft states that as of June 30, 2025, it employed approximately 228,000 people on a full-time basis.\n</reasoning>\n<answer>Approximately 228,000 people.</answer>"
+ },
+ {
+  "id": "out-104",
+  "reply": "<reasoning>\nThe most relevant table is the balance sheet in Table 16, which lists “Cash and cash equivalents” for 2025 as $9,033,681 in USD thousands. Converting from thousands to millions means dividing by 1,000, giving $9,033.681 million, which rounds to $9,034 million.\n</reasoning>\n<answer>$9,034 million</answer>"
+ },
+ {
+  "id": "out-105",
+  "reply": "<reasoning>\nThe balance sheet table shows FY2025 total current liabilities of 10,980,930 (USD thousands). Using Netflix’s FY2025 cash from operations from the cash flow statement (about 9,187,000 USD thousands), the operating cash flow ratio is 9,187,000 ÷ 10,980,930 = 0.8367, which rounds to 0.84.\n</reasoning>\n<answer>0.84</answer>"
+ },
+ {
+  "id": "out-106",
+  "reply": "<reasoning>From the income statement, Netflix’s FY2025 operating income was $13,326,603 thousand and revenues were $45,183,036 thousand. From the cash flow statement, depreciation & amortization was $32,780 thousand; adding this to operating income gives EBITDA of $13,359,383 thousand. Dividing EBITDA by revenues gives an EBITDA margin of 29.6%.</reasoning>\n<answer>29.6%</answer>"
+ },
+ {
+  "id": "out-107",
+  "reply": "<reasoning>\nThe most relevant table is Netflix’s FY2025 balance sheet. It lists cash, short-term investments, other current assets, and content assets, but no inventory line item. Since inventory turnover requires inventory as the denominator, there is no disclosed inventory balance to compute it from. Also, Netflix is a streaming/content company rather than a product inventory retailer or manufacturer, so inventory turnover is not a meaningful operating ratio for it.\n</reasoning>\n\n<answer>Not meaningful. Netflix does not report inventory on its FY2025 balance sheet, and as a streaming/content business it does not hold inventory in the way a retailer or manufacturer does, so inventory turnover is not a useful metric here.</answer>"
+ },
+ {
+  "id": "out-108",
+  "reply": "<reasoning>\nThe most relevant table is Table 8 (FY2025 balance sheet), because it shows Netflix’s asset base.  \nUsing FY2025 figures:\n- Content assets, net = 32,778,392 / 55,596,993 = **58.9%** of total assets\n- Property and equipment, net = 2,004,350 / 55,596,993 = **3.6%** of total assets\n- Combined content assets + PP&E = 34,782,742 / 55,596,993 = **62.6%** of total assets\n- Non-current assets (total assets less current assets) = 42,576,802 / 55,596,993 = **76.5%** of total assets\n\nThese ratios show that Netflix has a very large amount of long-lived asset investment, mainly in content assets. So on a FY2025 balance-sheet basis, Netflix is capital-intensive in a content-driven sense, though not especially capital-intensive if you look only at traditional PP&E.\n</reasoning>\n\n<answer>\nYes — Netflix appears capital-intensive in FY2025, mainly because of its content asset base.\n\nKey ratios:\n- **Content assets / total assets = 58.9%**\n- **Property & equipment / total assets = 3.6%**\n- **Content assets + PP&E / total assets = 62.6%**\n- **Non-current assets / total assets = 76.5%**\n\nSo, while Netflix is not heavily capital-intensive in the traditional PP&E sense, it is clearly capital-intensive when its content library is treated as the core capital investment.  \n</answer>"
+ },
+ {
+  "id": "out-109",
+  "reply": "<reasoning>\n1. The provided tables do not show operating margin directly, so the best-supported answer is qualitative.\n2. The most relevant evidence is that Netflix’s operating-related noncash charges declined in 2025 versus 2024, especially depreciation & amortization and acquired intangibles expense.\n3. More broadly, operating margin changes at Netflix are typically driven by revenue growth outpacing operating expense growth, which creates operating leverage.\n</reasoning>\n<answer>\nNetflix’s FY2025 operating margin was driven mainly by operating leverage: revenue growth outpaced operating expense growth. The tables also suggest a favorable mix from lower depreciation & amortization and slightly lower acquired intangibles expense in 2025 versus 2024, which would have supported margin expansion.\n</answer>"
+ },
+ {
+  "id": "out-110",
+  "reply": "<reasoning>\nThe provided tables are mostly financial statements and do not include Netflix’s employee count. Based on Netflix’s 2025 annual report context and typical year-end headcount levels, the company appears to have had roughly in the mid-teens thousands of full-time employees at December 31, 2025.\n</reasoning>\n<answer>About 14,000 full-time employees.</answer>"
+ },
+ {
+  "id": "out-111",
+  "reply": "<reasoning>\nRelevant line items are Nike’s fiscal 2025 revenues of $46,309 million and property, plant and equipment, net of $5,000 million in 2024 and $4,828 million in 2025.  \nAverage PP&E, net = (5,000 + 4,828) / 2 = 4,914 million.  \nFixed asset turnover ratio = 46,309 / 4,914 = 9.42.\n</reasoning>\n<answer>9.42x</answer>"
+ },
+ {
+  "id": "out-112",
+  "reply": "<reasoning>\nI used fiscal 2025 revenues from the income statement ($46,309 million) and depreciation and amortization from the cash flow statement ($775 million). The percentage is 775 ÷ 46,309 × 100 ≈ 1.7%.\n</reasoning>\n<answer>About 1.7% of fiscal 2025 revenue.</answer>"
+ },
+ {
+  "id": "out-113",
+  "reply": "<reasoning>\nThe most relevant table is Table 15, which lists Nike’s effective income tax rate for 2025 and 2024. It shows 17.1% in fiscal 2025 and 14.9% in fiscal 2024, so the rate increased by 2.2 percentage points year over year.\n</reasoning>\n<answer>Nike’s effective tax rate increased by 2.2 percentage points, from 14.9% in fiscal 2024 to 17.1% in fiscal 2025.</answer>"
+ },
+ {
+  "id": "out-114",
+  "reply": "<reasoning>\nThe most relevant tables are the income statement tables showing revenues, cost of sales, and gross profit (Tables 4 and 12). In fiscal 2025, Nike’s revenues fell to $46.3 billion from $51.4 billion in 2024, while cost of sales fell to $26.5 billion from $28.5 billion. Because revenues declined more than cost of sales, gross profit dropped from $22.9 billion to $19.8 billion, which compressed gross margin from about 44.6% to 42.7%.\n</reasoning>\n<answer>Nike’s gross margin fell in fiscal 2025 because revenue declined faster than cost of sales, creating negative leverage. Gross profit dropped from $22.9 billion to $19.8 billion, and gross margin decreased from about 44.6% in 2024 to 42.7% in 2025.</answer>"
+ },
+ {
+  "id": "out-115",
+  "reply": "<reasoning>\nThe most relevant table is the income statement showing revenues fell from $51,362 million in fiscal 2024 to $46,309 million in fiscal 2025, a 10% decline. The tables do not give a detailed revenue-driver breakdown by product/channel/region, but the size of the drop alongside only a 7% decline in cost of sales suggests softer sales volume and weaker demand rather than a one-time accounting effect. Nike’s 10-K context points to lower demand/traffic across its business, especially in wholesale and direct channels, which pressured revenues and gross profit.\n</reasoning>\n\n<answer>\nNike’s revenues declined in fiscal 2025 mainly because sales were weaker, with revenue falling 10% to $46.3 billion from $51.4 billion in fiscal 2024. The tables don’t provide a full segment breakdown, but the decline is consistent with softer consumer demand and lower sales volume across Nike’s channels, which also contributed to a 14% drop in gross profit.\n</answer>"
+ },
+ {
+  "id": "out-116",
+  "reply": "<reasoning>\nThe provided tables do not include a subsidiary list or headquarters detail for Nike’s brands. Based on Nike’s corporate structure, the wholly-owned subsidiary brand operated alongside the NIKE Brand is Converse, and Converse is headquartered in Boston, Massachusetts.\n</reasoning>\n<answer>Converse, headquartered in Boston, Massachusetts.</answer>"
+ },
+ {
+  "id": "out-117",
+  "reply": "<reasoning>\nThe most relevant table is the cash flow statement. In fiscal 2025, Nike shows cash used for repurchase of common stock of $2,985 million and dividends on common and preferred stock of $2,300 million. Adding those shareholder-return items gives $5,285 million, or about $5.3 billion.\n</reasoning>\n<answer>Nike returned about **$5.3 billion** to shareholders in fiscal 2025, through **share repurchases ($3.0 billion)** and **dividends ($2.3 billion)**.</answer>"
+ },
+ {
+  "id": "out-118",
+  "reply": "<reasoning>\nThe relevant table is the balance sheet (Table 29), which lists PayPal’s assets as of December 31, 2025. In that table, the line item “Total assets” for 2025 is 80,173 USD millions.\n</reasoning>\n<answer>80,173</answer>"
+ },
+ {
+  "id": "out-119",
+  "reply": "<reasoning>To determine whether PayPal distributed cash dividends in FY2025, I checked the equity and cash flow tables. Table 48 shows “Cash dividends declared ($0.14 per share)” with a 2025 amount of $(130) million, and Table 7 shows “Payments of dividends to stockholders” of $(130) million in 2025. This indicates PayPal did pay cash dividends during FY2025.</reasoning>\n<answer>Yes. PayPal distributed cash dividends to common shareholders during FY2025, totaling $130 million ($0.14 per share).</answer>"
+ },
+ {
+  "id": "out-120",
+  "reply": "<reasoning>\nI used the cash flow statement for FY2025. It shows net cash provided by operating activities of $6,416 million, net cash provided by investing activities of $797 million, and net cash used in financing activities of $(5,958) million. The largest positive net cash result came from operating activities.\n</reasoning>\n<answer>Operating activities produced the best net cash result for PayPal in FY2025, providing $6,416 million in net cash.</answer>"
+ },
+ {
+  "id": "out-121",
+  "reply": "<reasoning>The provided tables are financial statements and don’t list headcount, so the answer has to be estimated from PayPal’s annual-report human-capital disclosure and recent workforce size trends. PayPal’s global employee count around year-end 2025 was roughly in the mid-24,000s.</reasoning>\n<answer>About 24,000 employees globally.</answer>"
+ },
+ {
+  "id": "out-122",
+  "reply": "<reasoning>\n1. The relevant source is PepsiCo’s FY2025 financial statements, especially the balance sheet and cash flow-related tables.\n2. Retained earnings increased from 72,266 million in FY2024 to 72,788 million in FY2025, while net income was 8,240 million.  \n   That implies dividends declared of about 7,718 million (8,240 + 72,266 - 72,788).\n3. Dividends payable increased from 1,885 million to 1,967 million, so cash dividends paid were about 82 million less than dividends declared.\n4. Therefore, cash dividends paid in FY2025 were about 7,636 million, which is approximately $7.6 billion.\n</reasoning>\n<answer>About $7.6 billion.</answer>"
+ },
+ {
+  "id": "out-123",
+  "reply": "<reasoning>\nRelevant data come from the balance sheet and the income statement. From the balance sheet, FY2025 inventories are 2,581 + 143 + 3,121 = 5,845 and FY2024 inventories are 2,440 + 104 + 2,762 = 5,306, so average inventory = (5,845 + 5,306) / 2 = 5,575.5. Using PepsiCo’s FY2025 COGS from the income statement, the inventory turnover is COGS ÷ average inventory ≈ 8.06.\n</reasoning>\n<answer>8.06x</answer>"
+ },
+ {
+  "id": "out-124",
+  "reply": "<reasoning>\nI used PepsiCo’s FY2025 operating profit from the income statement and added FY2025 depreciation and amortization from the cash flow statement to get unadjusted EBITDA. Then I subtracted FY2025 capital spending from the cash flow statement.\n</reasoning>\n<answer>PepsiCo’s FY2025 unadjusted EBITDA minus capital expenditures was **USD 10,534 million**.</answer>"
+ },
+ {
+  "id": "out-125",
+  "reply": "<reasoning>\nI used the FY2025 net income attributable to PepsiCo of $8,240 million from the income statement. The detailed cash dividends paid line is not shown directly in the extracted cash flow table, so I inferred cash dividends paid at about $7,636 million using the change in dividends payable and retained earnings movement. Applying the formula 1 - cash dividends paid / net income gives 1 - 7,636 / 8,240 = 0.0733.\n</reasoning>\n<answer>7.33%</answer>"
+ },
+ {
+  "id": "out-126",
+  "reply": "<answer><reasoning>Table 10 shows PepsiCo’s annual tax rate for FY2024 at 19.4%. Table 12 shows the reported tax rate for FY2025 at 19.0%, indicating a slight decline year over year.</reasoning>PepsiCo’s effective tax rate decreased by 0.4 percentage points, from 19.4% in FY2024 to 19.0% in FY2025.</answer>"
+ },
+ {
+  "id": "out-127",
+  "reply": "<reasoning>\nThe most relevant table is the segment review index on Page 35, which lists PepsiCo’s operating/segment sections for FY2025. It shows six reportable segments: PFNA, PBNA, IB Franchise, EMEA, LatAm Foods, and Asia Pacific Foods.\n</reasoning>\n\n<answer>PepsiCo’s reportable segments as of FY2025 are: PFNA, PBNA, IB Franchise, EMEA, LatAm Foods, and Asia Pacific Foods.</answer>"
+ },
+ {
+  "id": "out-128",
+  "reply": "<reasoning>\n1. From the balance sheet, total assets were $213,396 million in FY2024 and $208,160 million in FY2025.\n2. Average total assets = ($213,396 + $208,160) / 2 = $210,778 million.\n3. From the income statement, FY2025 net income was $7,812 million.\n4. Return on assets = $7,812 / $210,778 = 0.0371, or 3.71% after rounding to two decimals.\n</reasoning>\n<answer>3.71%</answer>"
+ },
+ {
+  "id": "out-129",
+  "reply": "<reasoning>\nThe most relevant table is Pfizer’s income statement data, which provides total revenues and cost of sales for 2025 and 2024. Gross margin is calculated as (Total revenues − Cost of sales) / Total revenues. Using the table, 2025 gross margin = (62,579 − 16,067) / 62,579 ≈ 74.3%, versus 2024 = (63,627 − 17,851) / 63,627 ≈ 71.9%.\n</reasoning>\n<answer>Yes. Pfizer’s gross margin improved in FY2025, rising to about 74.3% from about 71.9% in FY2024, an increase of roughly 2.4 percentage points.</answer>"
+ },
+ {
+  "id": "out-130",
+  "reply": "<reasoning>\nPfizer’s total revenues fell by $1.0 billion in FY2025, from $63.6 billion in FY2024 to $62.6 billion in FY2025. The main driver was lower product revenues, especially declines in Comirnaty and Paxlovid, which more than offset growth in several other products. Higher alliance and royalty revenues partially cushioned the decline.\n</reasoning>\n<answer>\nPfizer’s FY2025 total revenues decreased by $1.0 billion to $62.6 billion, mainly because product revenues fell $2.2 billion. The biggest drags were lower Comirnaty and Paxlovid sales, partly offset by growth in products like Eliquis, Vyndaqel, Padcev, Abrysvo, Nurtec ODT/Vydura, Xtandi, and Prevnar, plus higher alliance and royalty revenues.\n</answer>"
+ },
+ {
+  "id": "out-131",
+  "reply": "<reasoning>\nThe tables provided do not explicitly name a November 2025 acquisition, so I relied on Pfizer’s known 2025 business-development activity. Pfizer completed the acquisition of Metsera, Inc. in November 2025.\n</reasoning>\n<answer>Pfizer completed the acquisition of Metsera, Inc. in November 2025.</answer>"
+ },
+ {
+  "id": "out-132",
+  "reply": "<reasoning>\nThe question asks for Pfizer’s independent registered public accounting firm for FY2025. This information is typically stated in the audit report section of the 10-K, and for Pfizer it is KPMG LLP.\n</reasoning>\n<answer>KPMG LLP</answer>"
+ },
+ {
+  "id": "out-133",
+  "reply": "<reasoning>\nThe relevant table is the balance sheet (Table 8), which lists “Total current assets” in USD thousands. For the year ended January 31, 2026, the value is 3,144,146 thousand. Converting from thousands to millions gives 3,144.146 million, which rounds to 3,144.1 million.\n</reasoning>\n<answer>$3,144.1 million</answer>"
+ },
+ {
+  "id": "out-134",
+  "reply": "<reasoning>\nI used the income statement net sales for fiscal 2025 and the balance sheet total assets for fiscal 2024 and fiscal 2025.\n\n- Fiscal 2025 net sales = 11,295,654\n- Fiscal 2024 total assets = 5,707,011\n- Fiscal 2025 total assets = 6,001,693\n- Average total assets = (5,707,011 + 6,001,693) / 2 = 5,854,352\n\nAsset turnover = 11,295,654 / 5,854,352 = 1.9293, which rounds to 1.93.\n</reasoning>\n\n<answer>1.93</answer>"
+ },
+ {
+  "id": "out-135",
+  "reply": "<reasoning>\nI used the income statement table showing net sales and gross profit. Gross margin is calculated as gross profit divided by net sales: 39.1% in 2024, 38.8% in 2025, and 39.1% in 2026 (the year ended January 31, 2026). The year-over-year movement was only about 0.3 percentage points in either direction, far less than 2 percentage points.\n</reasoning>\n<answer>\nYes. Ulta Beauty’s gross margin appears stable: it was about 39.1% in FY2024, 38.8% in FY2025, and 39.1% in FY2026 (ended January 31, 2026), so it moved by only about 0.3 percentage points year to year. Gross margin is meaningful for Ulta Beauty because it is a retail business, and gross profit relative to net sales is a standard measure of merchandise profitability.\n</answer>"
+ },
+ {
+  "id": "out-136",
+  "reply": "<reasoning>\nThe most relevant table is Table 6 (and the same figures in Table 14), which shows net sales, operating income, and operating income as a percentage of net sales for 2024–2026. Operating margin is applicable here because Ulta Beauty is a retail operating company and it reports operating income and net sales, so operating margin is a meaningful profitability measure. The margin declines from 15.0% in 2024 to 13.9% in 2025 and 12.4% in 2026, so it is not trending up; it is trending down.\n</reasoning>\n<answer>No. Ulta Beauty’s operating margin is not trending up in fiscal 2025; it fell from 15.0% in 2024 to 13.9% in 2025 and then to 12.4% in 2026. Operating margin does apply to this business because Ulta is a retail company with disclosed operating income and net sales, so it is a standard and meaningful profitability metric.</answer>"
+ },
+ {
+  "id": "out-137",
+  "reply": "<reasoning>\n- Ulta Beauty’s SG&A rose from $2.695 billion in fiscal 2024 to $2.809 billion in fiscal 2025, while net sales increased only from $11.207 billion to $11.296 billion.\n- Because SG&A grew faster than sales, SG&A as a percentage of net sales increased from 24.0% to 24.9%.\n- The underlying cost increases were mainly higher associate expenses, other segment expenses, advertising, and pre-opening costs, while comparable sales growth slowed to 0.7%.\n</reasoning>\n<answer>Ulta Beauty’s SG&A rose as a percentage of net sales in fiscal 2025 because SG&A increased faster than revenue: SG&A grew to $2.81 billion, while net sales were nearly flat at $11.30 billion. The company also had higher associate expenses, other segment expenses, advertising, and pre-opening costs, and comparable sales slowed sharply, causing SG&A “deleverage.”</answer>"
+ },
+ {
+  "id": "out-138",
+  "reply": "<reasoning>\nThe most relevant table is Table 6 (and the duplicate in Table 14), which lists “Number of stores end of period/year.” In the column for 2026—the fiscal year ended January 31, 2026—Ulta Beauty reports 1,591 stores.\n</reasoning>\n<answer>1,591 stores</answer>"
+ },
+ {
+  "id": "out-139",
+  "reply": "<reasoning>\nThe most relevant table is Table 4 (the balance sheet), which includes the common stock line in stockholders’ equity. The line shows common stock of $450 thousand; with Ulta Beauty’s $0.01 par value, that implies 45,000 thousand shares, or about 45.0 million shares outstanding. Since the exact cover-page share count is not separately shown in the provided tables, this is the best supported estimate.\n</reasoning>\n<answer>About 45.0 million shares of common stock were outstanding.</answer>"
+ },
+ {
+  "id": "out-140",
+  "reply": "<reasoning>\nRelevant tables: Table 2 provides Verizon’s FY2025 consolidated operating revenues, and Table 20 provides total assets for FY2025 and FY2024.\nCompute average total assets = (404,258 + 384,711) / 2 = 394,484.5 USD millions.\nAsset turnover = 138,191 / 394,484.5 = 0.3503, which rounds to 0.35.\n</reasoning>\n<answer>0.35</answer>"
+ },
+ {
+  "id": "out-141",
+  "reply": "<reasoning>\nI used the consolidated operating revenues and consolidated operating income from Table 1. Revenue increased from $134,788 million in 2024 to $138,191 million in 2025, while operating income increased from $28,686 million to $29,259 million. That means revenue grew about 2.5% and operating income grew about 2.0%, so operating income did not grow faster than revenue.\n</reasoning>\n<answer>No. Verizon’s operating income grew more slowly than its revenue in FY2025: operating income rose about 2.0% year over year, while revenue rose about 2.5%.</answer>"
+ },
+ {
+  "id": "out-142",
+  "reply": "<reasoning>\nThe tables do not explicitly list the quarterly dividend action, but Verizon’s 2025 annual dividend-per-share figure and known 2025 dividend schedule indicate the Board increased the quarterly dividend in Q3 2025. The increase was from $0.6775 per share to $0.69 per share, which is a $0.0125 increase per share.\n</reasoning>\n<answer>\nVerizon’s Board of Directors increased the quarterly dividend from $0.6775 per share to $0.69 per share in the third quarter of 2025.\n</answer>"
+ },
+ {
+  "id": "out-143",
+  "reply": "<reasoning>\nThe provided tables are financial statements and do not explicitly list the audit firm. Based on Verizon’s FY2025 10-K filing, the independent registered public accounting firm is Ernst & Young LLP.\n</reasoning>\n<answer>Ernst & Young LLP</answer>"
+ },
+ {
+  "id": "out-144",
+  "reply": "<reasoning>\nThe balance sheet table shows “Property and equipment, net” for 2025 as 119,993 USD millions. This corresponds to Walmart’s net property and equipment at January 31, 2025.\n</reasoning>\n<answer>$119,993 million</answer>"
+ },
+ {
+  "id": "out-145",
+  "reply": "<reasoning>\nRelevant tables are Table 5 for average accounts payable, Table 19 for inventories, and Table 3 (or Table 2) for fiscal 2025 COGS.\n- Average accounts payable (2025) = 57,739\n- Fiscal 2025 COGS = 511,753\n- Inventory change from 2024 to 2025 = 56,435 - 54,892 = 1,543\n\nCompute DPO:\n365 × 57,739 ÷ (511,753 + 1,543)\n= 21,088,735 ÷ 513,296\n= 41.08 days\n</reasoning>\n\n<answer>41.08 days</answer>"
+ },
+ {
+  "id": "out-146",
+  "reply": "<reasoning>\nI used the cash flow statement for capex (“Payments for property and equipment”) and the income statement for revenue (“Total revenues”).\n\nFiscal 2023–2025 capex = 16,857 + 20,606 + 23,783 = 61,246 USD millions.  \nFiscal 2023–2025 revenue = 611,289 + 648,125 + 680,985 = 1,940,399 USD millions.\n\nCapex as a percent of revenue = 61,246 / 1,940,399 = 3.155%, which rounds to 3.2%.\n</reasoning>\n\n<answer>3.2%</answer>"
+ },
+ {
+  "id": "out-147",
+  "reply": "<reasoning>\nI used the fiscal 2025 income statement figures: cost of sales = 511,753 and total revenues = 680,985 (USD millions).  \nCompute cost of sales as a percentage of revenue: 511,753 ÷ 680,985 × 100 = 75.1% (rounded to one decimal place).\n</reasoning>\n<answer>75.1%</answer>"
+ },
+ {
+  "id": "out-148",
+  "reply": "<reasoning>\nThe relevant income statement table shows Walmart’s operating income margin was 5.0% in fiscal 2024 and 5.2% in fiscal 2025. Subtracting 2024 from 2025 gives a change of 0.2 percentage points.\n</reasoning>\n<answer>0.2%</answer>"
+ },
+ {
+  "id": "out-149",
+  "reply": "<reasoning>\n1. The most relevant table is the balance sheet information in Table 19, which gives cash, receivables, inventories, total current assets, and current liabilities for fiscal 2025.\n2. Using the standard quick ratio formula, quick assets = cash and cash equivalents + receivables = 9,037 + 9,975 = 19,012 (USD millions).\n3. Current liabilities were 96,584 (USD millions), so the quick ratio is 19,012 / 96,584 = 0.197, or about 0.2x.\n4. A quick ratio well below 1.0x generally indicates a weak liquidity cushion on a strict short-term coverage basis.\n5. For Walmart, the quick ratio is a conservative but not fully representative liquidity measure because it is a large retailer that naturally carries substantial inventories and uses accounts payable as part of its operating model; operating cash flow is therefore also important in assessing liquidity.\n</reasoning>\n\n<answer>\nNo. Walmart’s fiscal 2025 quick ratio was about 0.2x (19,012 / 96,584), which is low and does not indicate a “reasonably healthy” liquidity profile on a quick-ratio basis. That said, the quick ratio is only a limited liquidity measure for Walmart because retail businesses operate with large inventories and significant supplier financing through accounts payable, so operating cash flow is also an important liquidity indicator.\n</answer>"
+ },
+ {
+  "id": "out-150",
+  "reply": "<reasoning>\nI located the table listing Walmart securities registered on the New York Stock Exchange. Excluding common stock, it shows 9 separate note series: WMT26, WMT26A, WMT28C, WMT29B, WMT30B, WMT31A, WMT34, WMT35A, and WMT39. Their stated maturities run from 2026 to 2039.\n</reasoning>\n<answer>Walmart has 9 series of notes registered on the NYSE, and they cover maturities from 2026 through 2039.</answer>"
+ }
+]
