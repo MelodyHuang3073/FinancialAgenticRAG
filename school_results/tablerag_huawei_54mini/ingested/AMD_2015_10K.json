@@ -1,0 +1,13 @@
+{
+ "loaded": 54,
+ "failed": [
+  {
+   "table": "AMD_2015_10K_p112_t1.xlsx",
+   "error": "IndexError('string index out of range')"
+  },
+  {
+   "table": "AMD_2015_10K_p115_t1.xlsx",
+   "error": "IndexError('string index out of range')"
+  }
+ ]
+}
