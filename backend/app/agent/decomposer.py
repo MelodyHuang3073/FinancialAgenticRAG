@@ -215,7 +215,7 @@ class QueryDecomposer:
             try:
                 from openai import OpenAI
                 self._llm_client = OpenAI(api_key=openai_key)
-                self._llm_model = os.getenv("OPENAI_MODEL", "gpt-5-mini")
+                self._llm_model = os.getenv("OPENAI_MODEL", "gpt-5.4-mini")
                 self._llm_enabled = True
                 return self._llm_client
             except Exception:
@@ -291,6 +291,8 @@ class QueryDecomposer:
                 }
                 if not reasoning:
                     create_kwargs["temperature"] = 0
+                else:  # unset: medium (gpt-5.4-mini would otherwise not reason)
+                    create_kwargs["reasoning_effort"] = os.getenv("OPENAI_REASONING_EFFORT") or "medium"
                 response = client.chat.completions.create(**create_kwargs)
                 record_usage(self._llm_model, "decomposer", getattr(response, "usage", None), len(user_content))
                 raw = response.choices[0].message.content or ""
@@ -376,6 +378,8 @@ class QueryDecomposer:
                 }
                 if not reasoning:
                     create_kwargs["temperature"] = 0
+                else:  # unset: medium (gpt-5.4-mini would otherwise not reason)
+                    create_kwargs["reasoning_effort"] = os.getenv("OPENAI_REASONING_EFFORT") or "medium"
                 response = client.chat.completions.create(**create_kwargs)
                 record_usage(self._llm_model, "decomposer", getattr(response, "usage", None), len(prompt))
                 raw = (response.choices[0].message.content or "").strip()

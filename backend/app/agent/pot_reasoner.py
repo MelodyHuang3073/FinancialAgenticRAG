@@ -2463,27 +2463,28 @@ def _adjust_quick_ratio_for_prepaid_and_other(
     resolved: Dict[str, float],
     resolved_series: Optional[Dict[str, List[Tuple[float, str]]]],
     extracted_table: Dict[str, Dict],
-) -> None:
+) -> Optional[str]:
     """Handle quick ratio shorthand "(current_assets - inventory) /
     current_liabilities" when a material "prepaid/other current assets"
     bucket exists. Subtracts that bucket from current_assets (and the
     matching year in resolved_series if present) before formula codegen so
     the shorthand aligns with the stricter liquid-assets definition. No-op
     when the bucket is not identifiable or not material. Mutates resolved
-    (and resolved_series if given) in place.
+    (and resolved_series if given) in place. Returns a note saying what was
+    subtracted (for the calculation's source comment), or None when nothing was.
     """
     if "current_assets" not in resolved or "current_liabilities" not in resolved:
-        return
+        return None
     cl_val = resolved["current_liabilities"]
     if not cl_val:
-        return
+        return None
     ca_year = None
     for v in extracted_table.values():
         if v.get("canonical") == "current_assets" and v.get("val") == resolved["current_assets"]:
             ca_year = v.get("year")
             break
     if ca_year is None:
-        return
+        return None
     # For prepaid vs other-current-assets buckets, take the single largest matching row,
     # not the sum of all similarly labeled rows.
     # The consolidated total is usually the largest; max-per-bucket avoids double-
@@ -2505,15 +2506,29 @@ def _adjust_quick_ratio_for_prepaid_and_other(
         max(other_candidates) if other_candidates else 0.0
     )
     if nonliquid_total <= 0:
-        return
+        return None
     if nonliquid_total / cl_val < _QUICK_RATIO_NONLIQUID_MATERIALITY_THRESHOLD:
-        return
+        return None
+    adjusted = resolved["current_assets"] - nonliquid_total
+    note = (
+        f"current assets excluding prepaid and other current assets: the "
+        f"balance-sheet total {resolved['current_assets']:g} less "
+        f"{nonliquid_total:g} = {adjusted:g}; the quick-ratio formula then "
+        f"subtracts inventory from this amount"
+    )
+    inventory = resolved.get("inventory")
+    if isinstance(inventory, (int, float)):
+        note += (
+            f", so quick assets are {adjusted:g} less inventory {inventory:g} "
+            f"= {adjusted - inventory:g}"
+        )
     resolved["current_assets"] = resolved["current_assets"] - nonliquid_total
     if resolved_series and resolved_series.get("current_assets"):
         resolved_series["current_assets"] = [
             ((val - nonliquid_total) if yr == ca_year else val, yr)
             for val, yr in resolved_series["current_assets"]
         ]
+    return note
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -2604,7 +2619,15 @@ def _gen_formula_code(
                     meta["source_detail"] = f"{meta.get('source_detail') or ''} ({note})".strip()
 
     if fk == "quick_ratio":
-        _adjust_quick_ratio_for_prepaid_and_other(resolved, resolved_series, extracted_table)
+        # Same reason as above: the adjusted current assets no longer equal the total
+        # the source label names, so the note says what was subtracted.
+        note = _adjust_quick_ratio_for_prepaid_and_other(resolved, resolved_series, extracted_table)
+        meta = (resolved_meta or {}).get("current_assets")
+        if note and meta is not None:
+            # The value is no longer the total the label names, so the label says so too.
+            detail = re.sub(r'(Line Item "[^"]*")', r'\1 less prepaid and other current assets',
+                            meta.get("source_detail") or "", count=1)
+            meta["source_detail"] = f"{detail} ({note})".strip()
 
     # ── Multi-year trend comparison ─────────────────────────────────────────
     # A "did X improve or decline" question needs the SAME ratio computed

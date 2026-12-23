@@ -238,7 +238,9 @@ def acceleration_directive(query: str) -> str:
         "filing's own statement of that year's currency effect (a headwind means the prior "
         "year's operational growth was at least its reported growth) and state that this "
         "comparison is across bases. Give the verdict, the basis it rests on, and the other "
-        "bases' verdicts."
+        "bases' verdicts. When an operational (currency-excluded) outlook is in the evidence, "
+        "your first word (\"Yes\"/\"No\") is the OPERATIONAL-basis verdict, even if the "
+        "reported or adjusted basis points the other way; state those other bases after it."
     )
 
 

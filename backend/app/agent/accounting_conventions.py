@@ -114,7 +114,12 @@ def incurred_cost_directive(query: str, evidence_text: str) -> str:
         "<period>\"). \"Incurred\" means already occurred, so the initiative is still in "
         "progress even if its main transaction closed earlier: the completed transaction and "
         "the ongoing cost of finishing it are two different facts. Your VERDICT on a "
-        "question whether the company is still doing it MUST be YES."
+        "question whether the company is still doing it MUST be YES. A question in the "
+        "present tense (\"is the company spinning off / separating / restructuring ...\") "
+        "asks exactly that: it is not limited to a new, not yet announced transaction, so "
+        "do not answer No because the main transaction already closed or because no new "
+        "one is disclosed. Your first word is \"Yes\"; then name the initiative and the "
+        "cost figures."
     )
 
 

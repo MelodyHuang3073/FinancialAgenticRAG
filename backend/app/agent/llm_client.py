@@ -189,7 +189,7 @@ class LLMAnswerGenerator:
                 openai_api_key = None
             else:
                 self._client = OpenAI(api_key=openai_api_key)
-                self._model = os.getenv("OPENAI_MODEL", "gpt-5-mini")
+                self._model = os.getenv("OPENAI_MODEL", "gpt-5.4-mini")
                 return self._client
 
         google_api_key = os.getenv("GOOGLE_API_KEY") or os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_GENAI_API_KEY")
@@ -368,9 +368,10 @@ Available Evidence:
    column is not a segment).
 10. Attribute a segment table's figures only to the segment its own page
     names.
-11. When asked about the composition of a total, give each component's
-    amount and its share of the total. Figures needed for one ratio may sit
-    in different evidence items; combine them.
+11. When asked about the composition of a total, or the nature of a balance
+    (a liability, reserve or accrual), give each component's amount and its
+    share of the total. Figures needed for one ratio may sit in different
+    evidence items; combine them.
 
 ④ Completeness
 12. When asked what drove a change, or to list items (acquisitions, legal
@@ -435,6 +436,10 @@ the filing sentence it rests on.
 - Did you list every item the evidence names, including plans and forecasts
   stated without a figure? Check the whole list, not only the items that carry
   numbers.
+- Asked what drove a change in a margin or profit measure: besides the
+  operating drivers, name the special items the evidence lists inside that
+  measure (litigation costs, impairments, exit or restructuring charges,
+  gains on divestitures), each with its amount.
 - ⚠️ CRITICAL: if a change is driven by an acquisition, merger or divestiture,
   you MUST name the other company or the deal in the first sentence that
   mentions it, never only "acquisition-related".
@@ -460,6 +465,8 @@ the filing sentence it rests on.
                 }
                 if not _is_reasoning_model(self._model):
                     create_kwargs["temperature"] = 0.2
+                else:  # unset: medium (gpt-5.4-mini would otherwise not reason)
+                    create_kwargs["reasoning_effort"] = os.getenv("OPENAI_REASONING_EFFORT") or "medium"
                 response = client.chat.completions.create(**create_kwargs)
                 record_usage(self._model, "answer", getattr(response, "usage", None), len(prompt))
                 if response and getattr(response, "choices", None):
