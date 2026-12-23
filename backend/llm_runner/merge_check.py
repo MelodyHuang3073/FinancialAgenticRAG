@@ -1,6 +1,6 @@
 """Merge the four shard files of one model-swap run and check the run is complete and really that model.
 
-    python backend/llm_runner/merge_check.py --model gpt-5-nano --run-dir <RunDir> --out answers_raw.json
+    python backend/llm_runner/merge_check.py --model gpt-5.6-terra --run-dir <RunDir> --out answers_raw.json
 
 Stops (and writes nothing) when: a question is missing or appears twice; a record has an error, an empty
 answer or a fallback-shaped answer (the system's own rule-based synthesis, which means a model call failed);
@@ -69,7 +69,7 @@ def ledger(model, since, ledger_dir=LEDGER):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", choices=["gpt-5-nano", "gpt-4o-mini", "gpt-5.4-mini"], required=True)
+    ap.add_argument("--model", choices=["gpt-5.4-mini", "gpt-5.6-terra", "gpt-5.6-luna", "gpt-4o-mini"], required=True)
     ap.add_argument("--run-dir", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--ledger-since", default="", help="'YYYY-MM-DD HH:MM:SS'; default = start time in config.json")
