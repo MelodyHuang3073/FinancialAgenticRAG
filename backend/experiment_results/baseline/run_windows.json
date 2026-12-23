@@ -1,0 +1,33 @@
+{
+ "note": "Both sets ran at the same time (launch.ps1, 2 processes per set, code d20d2fb, gpt-5.4-mini, reasoning effort medium). Four answers whose model call had failed (fallback-shaped answers) were removed with drop_failed.py and re-run with launch.ps1 -Resume; their answers, elapsed and usage are from the re-run, and the failed attempt's ledger lines are not kept. wall_seconds = main run + re-run.",
+ "train": {
+  "start": "2026-12-23 14:30:36",
+  "end": "2026-12-23 14:43:53",
+  "main_seconds": 797,
+  "rerun": {
+   "start": "2026-12-23 14:51:42",
+   "end": "2026-12-23 14:52:05",
+   "seconds": 23,
+   "questions": [
+    "train-83",
+    "train-85"
+   ]
+  },
+  "wall_seconds": 820
+ },
+ "test": {
+  "start": "2026-12-23 14:30:36",
+  "end": "2026-12-23 14:42:43",
+  "main_seconds": 727,
+  "rerun": {
+   "start": "2026-12-23 14:51:42",
+   "end": "2026-12-23 14:52:20",
+   "seconds": 38,
+   "questions": [
+    "out-92",
+    "out-95"
+   ]
+  },
+  "wall_seconds": 765
+ }
+}

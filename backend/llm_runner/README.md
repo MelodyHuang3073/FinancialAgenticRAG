@@ -1,4 +1,4 @@
-# OpenAI 換模型實驗的執行工具(gpt-5-nano、gpt-4o-mini、gpt-5.4-mini)
+# 完整系統與 OpenAI 換模型實驗的執行工具(gpt-5.4-mini、gpt-5-nano、gpt-4o-mini)
 
 規劃見 [EXPERIMENT_PLAN.md](../experiment_results/EXPERIMENT_PLAN.md) 第 8 節,評分規則在第 9 節。完整系統七個元件全開、不動任何系統程式,只把作答與拆題器的 LLM 換成指定模型:系統從環境變數 `OPENAI_MODEL` 選模型(未設定時是 gpt-5.4-mini),`gpt-5-*` 走推理模型的參數(不設 temperature、用 `max_completion_tokens`),`gpt-4o-mini` 走一般參數,所以 gpt-5-nano 與 gpt-4o-mini 兩組**沒有改 `app/`**。
 
@@ -33,4 +33,4 @@ python backend\llm_runner\merge_check.py --model gpt-5-nano --run-dir <RunDir> -
 
 ## 額度
 
-OpenAI 的 mini 與 nano 小模型共用每個 UTC 日 10,000,000 token 的免費額度(UTC 00:00 = 台灣 08:00 重置)。一次 300 題約 440 萬到 550 萬 token(舊版執行的實測:gpt-4o-mini 約 442 萬、gpt-5-nano 約 549 萬;基準 gpt-5-mini 為 4,936,782),所以兩個模型**不放在同一天跑**:各自一個額度日,啟動前先看 `python -m app.agent.usage_tracker`(在 `backend/` 下)確認當天已用多少。
+OpenAI 的 mini 與 nano 小模型共用每個 UTC 日 10,000,000 token 的免費額度(UTC 00:00 = 台灣 08:00 重置)。一次 300 題約 440 萬到 550 萬 token(實測:比較基準 gpt-5.4-mini 推理強度 medium 為 4,793,649(2026-12-23);12-23 改程式前的舊版 gpt-4o-mini 約 442 萬、gpt-5-nano 約 549 萬、gpt-5-mini 為 4,936,782),所以兩個模型**不放在同一天跑**:各自一個額度日,啟動前先看 `python -m app.agent.usage_tracker`(在 `backend/` 下)確認當天已用多少。
