@@ -1,4 +1,4 @@
-"""Model-swap runs (gpt-5-nano, gpt-4o-mini): the system picks the model from OPENAI_MODEL, every LLM call uses it
+"""Model-swap runs (gpt-5.6-terra, gpt-5.6-luna, gpt-4o-mini): the system picks the model from OPENAI_MODEL, every LLM call uses it
 with the parameters its family accepts, every call lands in the usage ledger under that model, and the run tools
 (merge check, failed-record removal) catch what they must. No network, no API key, no model call.
 """
@@ -20,7 +20,7 @@ import drop_failed  # noqa: E402,F401  (imports cleanly)
 import merge_check  # noqa: E402
 from failed import failure  # noqa: E402
 
-MODELS = ("gpt-5-nano", "gpt-4o-mini")
+MODELS = ("gpt-5.6-terra", "gpt-5.6-luna", "gpt-4o-mini")
 
 
 class _FakeOpenAI:
@@ -62,7 +62,8 @@ def _ledger_models(tmp_path):
 
 
 def test_model_families():
-    assert llm_mod._is_reasoning_model("gpt-5-nano") and dec_mod._is_reasoning_model("gpt-5-nano")
+    for m in ("gpt-5.4-mini", "gpt-5.6-terra", "gpt-5.6-luna"):
+        assert llm_mod._is_reasoning_model(m) and dec_mod._is_reasoning_model(m)
     assert not llm_mod._is_reasoning_model("gpt-4o-mini") and not dec_mod._is_reasoning_model("gpt-4o-mini")
 
 
@@ -78,7 +79,7 @@ def test_answer_and_decomposer_calls_use_the_swapped_model(swapped, tmp_path, mo
     dec.suggest_narrative_topic_query("What legal battles did 3M face?", "3M")
     calls = _FakeOpenAI.calls
     assert len(calls) == 3 and all(c["model"] == model for c in calls)
-    if model == "gpt-5-nano":  # reasoning family: no temperature, large completion budget on the decomposer calls
+    if model.startswith("gpt-5"):  # reasoning family: no temperature, large completion budget on the decomposer calls
         assert all("temperature" not in c for c in calls)
         assert [c["max_completion_tokens"] for c in calls[1:]] == [dec_mod.REASONING_MAX_COMPLETION_TOKENS] * 2
     else:  # gpt-4o-mini: temperatures are set, small budgets
@@ -88,7 +89,7 @@ def test_answer_and_decomposer_calls_use_the_swapped_model(swapped, tmp_path, mo
 
 
 @pytest.mark.parametrize("model,effort,sent", [("gpt-5.4-mini", "high", "high"), ("gpt-5.4-mini", None, "medium"),
-                                                ("gpt-5-mini", None, "medium"), ("gpt-4o-mini", "medium", None)])
+                                                ("gpt-5.6-luna", None, "medium"), ("gpt-4o-mini", "medium", None)])
 def test_reasoning_effort_defaults_to_medium_and_is_sent_only_to_reasoning_models(swapped, monkeypatch, model, effort, sent):
     swapped(model)
     if effort:
@@ -103,7 +104,7 @@ def test_reasoning_effort_defaults_to_medium_and_is_sent_only_to_reasoning_model
 
 
 def test_default_model_is_gpt54_mini_with_medium_effort_when_nothing_is_set(swapped, monkeypatch):
-    swapped("gpt-5-nano")
+    swapped("gpt-5.6-luna")
     monkeypatch.delenv("OPENAI_MODEL")
     monkeypatch.setitem(sys.modules, "dotenv", types.SimpleNamespace(load_dotenv=lambda *a, **k: None))  # ignore a local .env
     gen = llm_mod.LLMAnswerGenerator()
@@ -135,35 +136,35 @@ def _run_dir(tmp_path, model, bad=False):
 
 
 def test_merge_check_accepts_a_complete_run_and_rejects_the_other_cases(tmp_path):
-    run = _run_dir(tmp_path, "gpt-5-nano")
-    cfg, merged, problems = merge_check.merge(str(run), "gpt-5-nano")
+    run = _run_dir(tmp_path, "gpt-5.6-terra")
+    cfg, merged, problems = merge_check.merge(str(run), "gpt-5.6-terra")
     assert problems == [] and len(merged["train"]) == 150 and len(merged["out"]) == 150
     assert merge_check.merge(str(run), "gpt-4o-mini")[2]  # config says another model
     rows = json.load(open(run / "train_0.json"))
     json.dump(rows[:-1], open(run / "train_0.json", "w"))  # one question missing
-    assert any("records, expected" in p for p in merge_check.merge(str(run), "gpt-5-nano")[2])
+    assert any("records, expected" in p for p in merge_check.merge(str(run), "gpt-5.6-terra")[2])
 
 
 def test_merge_check_flags_a_fallback_answer_and_drop_failed_removes_only_it(tmp_path):
-    run = _run_dir(tmp_path, "gpt-5-nano", bad=True)
-    problems = merge_check.merge(str(run), "gpt-5-nano")[2]
+    run = _run_dir(tmp_path, "gpt-5.6-terra", bad=True)
+    problems = merge_check.merge(str(run), "gpt-5.6-terra")[2]
     assert len(problems) == 1 and "fallback" in problems[0]
     import subprocess
     script = os.path.join(HERE, "..", "llm_runner", "drop_failed.py")
     subprocess.run([sys.executable, script, "--run-dir", str(run), "--apply"], check=True, capture_output=True)
     assert len(json.load(open(run / "out_0.json"))) == 74 and len(json.load(open(run / "out_1.json"))) == 75
     assert len(json.load(open(run / "out_0.failed.json"))) == 1
-    assert len(merge_check.merge(str(run), "gpt-5-nano")[2]) == 1  # one question missing now, as it must re-run
+    assert len(merge_check.merge(str(run), "gpt-5.6-terra")[2]) == 1  # one question missing now, as it must re-run
 
 
 def test_ledger_check_flags_a_call_by_another_model(tmp_path):
     d = tmp_path / "led"
     d.mkdir()
-    lines = [{"ts": "2026-11-12 08:31:00", "model": "gpt-5-nano", "caller": "answer", "total_tokens": 100},
-             {"ts": "2026-11-12 08:32:00", "model": "gpt-5-mini", "caller": "decomposer", "total_tokens": 7},
-             {"ts": "2026-11-12 07:00:00", "model": "gpt-5-mini", "caller": "answer", "total_tokens": 9}]  # before the run
+    lines = [{"ts": "2026-11-12 08:31:00", "model": "gpt-5.6-terra", "caller": "answer", "total_tokens": 100},
+             {"ts": "2026-11-12 08:32:00", "model": "gpt-5.6-luna", "caller": "decomposer", "total_tokens": 7},
+             {"ts": "2026-11-12 07:00:00", "model": "gpt-5.6-luna", "caller": "answer", "total_tokens": 9}]  # before the run
     (d / "2026-11-12_1.jsonl").write_text("\n".join(json.dumps(x) for x in lines))
-    problems, calls, tokens = merge_check.ledger("gpt-5-nano", "2026-11-12 08:30:00", str(d))
+    problems, calls, tokens = merge_check.ledger("gpt-5.6-terra", "2026-11-12 08:30:00", str(d))
     assert len(problems) == 1 and calls["answer"] == 1 and tokens["answer"] == 100
 
 

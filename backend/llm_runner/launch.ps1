@@ -10,7 +10,7 @@
 # adds the time of each resume to its "resumed" list.
 # Shard i of a set writes <RunDir>\<set>_<i>.json, .log and, when it exits, .done.
 param(
-    [ValidateSet("gpt-5-nano", "gpt-4o-mini", "gpt-5.4-mini")][string]$Model = "gpt-5.4-mini",
+    [ValidateSet("gpt-5.4-mini", "gpt-5.6-terra", "gpt-5.6-luna", "gpt-4o-mini")][string]$Model = "gpt-5.4-mini",
     [Parameter(Mandatory = $true)][string]$RunDir,
     [Parameter(Mandatory = $true)][string]$Python,
     [ValidateSet("low", "medium", "high")][string]$ReasoningEffort = "medium",  # sent to every reasoning-model call
