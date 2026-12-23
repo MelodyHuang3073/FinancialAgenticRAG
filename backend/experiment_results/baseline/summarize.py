@@ -1,8 +1,8 @@
 """Tables for the full-system baseline from answers.json (label + rule per question), usage_ledger/ and run_windows.json.
     python backend/experiment_results/baseline/summarize.py   (writes summary.json next to it)
 
-The training set and the test set were run one after the other (4 processes each), so the usage ledger is split
-into train.jsonl and test.jsonl by the two time windows in run_windows.json; usage and time are reported per set."""
+The training set and the test set were run at the same time (2 processes each); the usage ledger is split into
+train.jsonl and test.jsonl by process (each process ran one set), and usage and time are reported per set."""
 import collections, json, os, statistics as st
 
 HERE = os.path.dirname(os.path.abspath(__file__))
