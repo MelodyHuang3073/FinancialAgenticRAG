@@ -53,3 +53,9 @@ backend/uploaded_files/
 backend/tests/*_corpus_cache.pkl
 backend/build_original_cache_log.txt
 backend/outsample_run_log.txt
+
+# Regression-run outputs written by backend/tests/run_*_questions.py
+backend/domain_relevant_results.json
+backend/metrics_generated_results.json
+backend/novel_generated_results.json
+backend/outsample_results.json
