@@ -1,0 +1,92 @@
+{
+ "all": {
+  "n": 300,
+  "C": 186,
+  "S": 4,
+  "P": 55,
+  "W": 55
+ },
+ "train": {
+  "n": 150,
+  "C": 79,
+  "S": 2,
+  "P": 35,
+  "W": 34
+ },
+ "test": {
+  "n": 150,
+  "C": 107,
+  "S": 2,
+  "P": 20,
+  "W": 21
+ },
+ "by_type": {
+  "domain-relevant": {
+   "n": 100,
+   "C": 56,
+   "S": 0,
+   "P": 27,
+   "W": 17
+  },
+  "metrics-generated": {
+   "n": 100,
+   "C": 45,
+   "S": 4,
+   "P": 21,
+   "W": 30
+  },
+  "novel-generated": {
+   "n": 100,
+   "C": 85,
+   "S": 0,
+   "P": 7,
+   "W": 8
+  }
+ },
+ "w_breakdown": {
+  "train": {
+   "W": 34,
+   "lack_or_ask_back": 1,
+   "gave_wrong_answer": 33
+  },
+  "test": {
+   "W": 21,
+   "lack_or_ask_back": 0,
+   "gave_wrong_answer": 21
+  }
+ },
+ "per_set": {
+  "train": {
+   "calls": 150,
+   "errors": 0,
+   "prompt_tokens": 2002548,
+   "completion_tokens": 191300,
+   "total_tokens": 2193848,
+   "tokens_per_question": 14625,
+   "list_price_usd": 2.363,
+   "wall_seconds": 722.0,
+   "seconds_per_question": {
+    "mean": 9.0,
+    "median": 3.8,
+    "max": 58.7
+   }
+  },
+  "test": {
+   "calls": 150,
+   "errors": 0,
+   "prompt_tokens": 2043432,
+   "completion_tokens": 128235,
+   "total_tokens": 2171667,
+   "tokens_per_question": 14477,
+   "list_price_usd": 2.11,
+   "wall_seconds": 520.2,
+   "seconds_per_question": {
+    "mean": 6.4,
+    "median": 2.8,
+    "max": 47.1
+   }
+  }
+ },
+ "total_tokens": 4365515,
+ "list_price_usd": 4.47
+}
