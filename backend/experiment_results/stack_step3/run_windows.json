@@ -1,0 +1,25 @@
+{
+ "train": {
+  "start": "2026-12-24 10:13:03",
+  "start_epoch": 1798078383.0,
+  "end": "2026-12-24 10:25:04",
+  "end_epoch": 1798079104.804,
+  "exit_codes": [
+   0,
+   0
+  ],
+  "wall_seconds": 721.8
+ },
+ "test": {
+  "start": "2026-12-24 10:29:34",
+  "start_epoch": 1798079374.0,
+  "end": "2026-12-24 10:40:24",
+  "end_epoch": 1798080024.076,
+  "exit_codes": [
+   0,
+   0
+  ],
+  "wall_seconds": 650.1
+ },
+ "note": "train ran first, then test, 2 processes each; start is each set's launch time (its .log files were created then), end is each set's last .done marker"
+}
