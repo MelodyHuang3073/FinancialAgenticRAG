@@ -1,0 +1,13 @@
+{
+ "note": "Both sets ran at the same time (ablation_runner/launch.ps1 -Row 1, 2 processes per set, code aad65e5, gpt-5.4-mini, reasoning effort medium). start = common launch time (config.json), end = the set's last .done marker; no re-run was needed.",
+ "train": {
+  "start": "2026-12-25 19:09:08",
+  "end": "2026-12-25 19:22:18",
+  "wall_seconds": 791
+ },
+ "test": {
+  "start": "2026-12-25 19:09:08",
+  "end": "2026-12-25 19:21:45",
+  "wall_seconds": 758
+ }
+}
