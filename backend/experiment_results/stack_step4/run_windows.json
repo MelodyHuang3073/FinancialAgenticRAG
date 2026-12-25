@@ -1,0 +1,25 @@
+{
+ "train": {
+  "start": "2026-12-25 13:48:53",
+  "start_epoch": 1798177733.0,
+  "end": "2026-12-25 13:58:35",
+  "end_epoch": 1798178315.824,
+  "exit_codes": [
+   0,
+   0
+  ],
+  "wall_seconds": 582.8
+ },
+ "test": {
+  "start": "2026-12-25 13:48:53",
+  "start_epoch": 1798177733.0,
+  "end": "2026-12-25 13:57:36",
+  "end_epoch": 1798178256.137,
+  "exit_codes": [
+   0,
+   0
+  ],
+  "wall_seconds": 523.1
+ },
+ "note": "both sets ran at the same time, 2 processes each (4 in all, launched together by launch.ps1); start is the common launch time, end is each set's last .done marker"
+}
