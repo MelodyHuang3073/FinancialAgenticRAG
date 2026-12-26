@@ -1,0 +1,141 @@
+{
+ "note": "Row 2a ran in five parts on 2026-12-26 because of the daily free quota (ablation_runner/launch.ps1 -Row 2a, code 2077d3c, gpt-5.4-mini, reasoning effort medium, 2 processes per set). Part 1 used -Limit 30 (first 30 questions per set); parts 2-5 used -Resume, which skips questions already in the shard files, with -Limit 42, 45, 59 and no limit. start = part launch time (config.json started / resumed), end = last ledger call of that set in the part; wall_seconds per set = sum over parts.",
+ "parts": [
+  {
+   "part": "1",
+   "start": "2026-12-26 00:16:06",
+   "limit": "30",
+   "ledger_day": "2026-12-25",
+   "train": {
+    "pids": [
+     "15200",
+     "13924"
+    ],
+    "end": "2026-12-26 00:18:59",
+    "wall_seconds": 173,
+    "answer_calls": 30,
+    "tokens": 441429
+   },
+   "test": {
+    "pids": [
+     "14160",
+     "5332"
+    ],
+    "end": "2026-12-26 00:18:20",
+    "wall_seconds": 134,
+    "answer_calls": 30,
+    "tokens": 438507
+   }
+  },
+  {
+   "part": "2",
+   "start": "2026-12-26 00:45:13",
+   "limit": "42 (-Resume)",
+   "ledger_day": "2026-12-25",
+   "train": {
+    "pids": [
+     "12988",
+     "8468"
+    ],
+    "end": "2026-12-26 00:46:33",
+    "wall_seconds": 80,
+    "answer_calls": 12,
+    "tokens": 172771
+   },
+   "test": {
+    "pids": [
+     "5848",
+     "13688"
+    ],
+    "end": "2026-12-26 00:46:14",
+    "wall_seconds": 61,
+    "answer_calls": 12,
+    "tokens": 192177
+   }
+  },
+  {
+   "part": "3",
+   "start": "2026-12-26 00:52:30",
+   "limit": "45 (-Resume)",
+   "ledger_day": "2026-12-25",
+   "train": {
+    "pids": [
+     "14096",
+     "20936"
+    ],
+    "end": "2026-12-26 00:52:57",
+    "wall_seconds": 27,
+    "answer_calls": 3,
+    "tokens": 41061
+   },
+   "test": {
+    "pids": [
+     "17752",
+     "5296"
+    ],
+    "end": "2026-12-26 00:52:57",
+    "wall_seconds": 27,
+    "answer_calls": 3,
+    "tokens": 47002
+   }
+  },
+  {
+   "part": "4",
+   "start": "2026-12-26 00:54:30",
+   "limit": "59 (-Resume)",
+   "ledger_day": "2026-12-25",
+   "train": {
+    "pids": [
+     "15592",
+     "8256"
+    ],
+    "end": "2026-12-26 00:55:41",
+    "wall_seconds": 71,
+    "answer_calls": 14,
+    "tokens": 224554
+   },
+   "test": {
+    "pids": [
+     "21520",
+     "16028"
+    ],
+    "end": "2026-12-26 00:55:28",
+    "wall_seconds": 58,
+    "answer_calls": 14,
+    "tokens": 199833
+   }
+  },
+  {
+   "part": "5",
+   "start": "2026-12-26 10:36:36",
+   "limit": "none (-Resume)",
+   "ledger_day": "2026-12-26",
+   "train": {
+    "pids": [
+     "1888",
+     "19960"
+    ],
+    "end": "2026-12-26 10:45:50",
+    "wall_seconds": 554,
+    "answer_calls": 91,
+    "tokens": 1375805
+   },
+   "test": {
+    "pids": [
+     "2752",
+     "21452"
+    ],
+    "end": "2026-12-26 10:45:19",
+    "wall_seconds": 523,
+    "answer_calls": 91,
+    "tokens": 1447006
+   }
+  }
+ ],
+ "train": {
+  "wall_seconds": 905
+ },
+ "test": {
+  "wall_seconds": 803
+ }
+}
