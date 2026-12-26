@@ -1,0 +1,8 @@
+﻿{
+    "limit":  0,
+    "started":  "2026-12-26T10:47:20",
+    "model":  "gpt-5.4-mini",
+    "ablate_row":  "2b",
+    "reasoning_effort":  "medium",
+    "code_commit":  "2077d3c88143c8c03bb5e4ad4a756bbd0e69d065"
+}
