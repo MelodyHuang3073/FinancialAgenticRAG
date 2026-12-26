@@ -1,0 +1,15 @@
+﻿{
+    "ablate_row":  "2a",
+    "model":  "gpt-5.4-mini",
+    "code_commit":  "2077d3c88143c8c03bb5e4ad4a756bbd0e69d065",
+    "resume_code_commit":  "2077d3c88143c8c03bb5e4ad4a756bbd0e69d065",
+    "reasoning_effort":  "medium",
+    "started":  "2026-12-26T00:16:06",
+    "limit":  30,
+    "resumed":  [
+                    "2026-12-26T00:45:13",
+                    "2026-12-26T00:52:30",
+                    "2026-12-26T00:54:30",
+                    "2026-12-26T10:36:36"
+                ]
+}
