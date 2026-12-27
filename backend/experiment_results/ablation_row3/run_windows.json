@@ -1,0 +1,43 @@
+{
+ "note": "Both sets ran at the same time in three parts (ablation_runner/launch.ps1 -Row 3, 2 processes per set, code 39230de, gpt-5.4-mini, reasoning effort medium): part 1 -Limit 70 (70 questions per set), part 2 -Resume -Limit 85 (15 more per set), part 3 -Resume with no limit (the other 65 per set, next quota day). Each part: start = launch time, end = the set's last .done marker of that part; wall_seconds = sum of the three parts. No question failed, so no re-run was needed.",
+ "train": {
+  "parts": [
+   {
+    "start": "2026-12-26 12:49:09",
+    "end": "2026-12-26 12:53:15",
+    "wall_seconds": 246
+   },
+   {
+    "start": "2026-12-26 12:54:55",
+    "end": "2026-12-26 12:56:46",
+    "wall_seconds": 111
+   },
+   {
+    "start": "2026-12-27 12:18:10",
+    "end": "2026-12-27 12:24:10",
+    "wall_seconds": 360
+   }
+  ],
+  "wall_seconds": 717
+ },
+ "test": {
+  "parts": [
+   {
+    "start": "2026-12-26 12:49:09",
+    "end": "2026-12-26 12:52:23",
+    "wall_seconds": 194
+   },
+   {
+    "start": "2026-12-26 12:54:55",
+    "end": "2026-12-26 12:55:42",
+    "wall_seconds": 47
+   },
+   {
+    "start": "2026-12-27 12:18:10",
+    "end": "2026-12-27 12:21:28",
+    "wall_seconds": 198
+   }
+  ],
+  "wall_seconds": 439
+ }
+}

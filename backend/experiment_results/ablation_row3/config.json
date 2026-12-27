@@ -1,0 +1,13 @@
+﻿{
+    "ablate_row":  "3",
+    "model":  "gpt-5.4-mini",
+    "code_commit":  "39230dede717e1553435f50f4fa4a5e77dfd4d1e",
+    "resume_code_commit":  "39230dede717e1553435f50f4fa4a5e77dfd4d1e",
+    "reasoning_effort":  "medium",
+    "started":  "2026-12-26T12:49:08",
+    "limit":  70,
+    "resumed":  [
+                    "2026-12-26T12:54:54",
+                    "2026-12-27T12:18:09"
+                ]
+}
