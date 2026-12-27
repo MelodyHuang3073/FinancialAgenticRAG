@@ -1,0 +1,11 @@
+﻿{
+    "started":  "2026-12-27T14:10:57",
+    "limit":  75,
+    "resumed":  [
+                    "2026-12-27T14:19:05"
+                ],
+    "model":  "gpt-4o-mini",
+    "resume_code_commit":  "2339eaa9004e7681e48a8ed9039ac6b2390a9ad3",
+    "reasoning_effort":  "medium",
+    "code_commit":  "2339eaa9004e7681e48a8ed9039ac6b2390a9ad3"
+}

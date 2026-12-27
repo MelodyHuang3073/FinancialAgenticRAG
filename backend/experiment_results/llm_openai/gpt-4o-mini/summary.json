@@ -1,0 +1,454 @@
+{
+ "all": {
+  "n": 300,
+  "C": 243,
+  "S": 2,
+  "P": 25,
+  "W": 30
+ },
+ "train": {
+  "n": 150,
+  "C": 123,
+  "S": 1,
+  "P": 11,
+  "W": 15
+ },
+ "test": {
+  "n": 150,
+  "C": 120,
+  "S": 1,
+  "P": 14,
+  "W": 15
+ },
+ "by_type": {
+  "domain-relevant": {
+   "n": 100,
+   "C": 75,
+   "S": 0,
+   "P": 15,
+   "W": 10
+  },
+  "metrics-generated": {
+   "n": 100,
+   "C": 83,
+   "S": 2,
+   "P": 4,
+   "W": 11
+  },
+  "novel-generated": {
+   "n": 100,
+   "C": 85,
+   "S": 0,
+   "P": 6,
+   "W": 9
+  }
+ },
+ "by_type_and_set": {
+  "train/domain-relevant": {
+   "n": 50,
+   "C": 36,
+   "S": 0,
+   "P": 8,
+   "W": 6
+  },
+  "train/metrics-generated": {
+   "n": 50,
+   "C": 48,
+   "S": 1,
+   "P": 0,
+   "W": 1
+  },
+  "train/novel-generated": {
+   "n": 50,
+   "C": 39,
+   "S": 0,
+   "P": 3,
+   "W": 8
+  },
+  "test/domain-relevant": {
+   "n": 50,
+   "C": 39,
+   "S": 0,
+   "P": 7,
+   "W": 4
+  },
+  "test/metrics-generated": {
+   "n": 50,
+   "C": 35,
+   "S": 1,
+   "P": 4,
+   "W": 10
+  },
+  "test/novel-generated": {
+   "n": 50,
+   "C": 46,
+   "S": 0,
+   "P": 3,
+   "W": 1
+  }
+ },
+ "w_breakdown": {
+  "train": {
+   "wrong": 15
+  },
+  "test": {
+   "wrong": 15
+  }
+ },
+ "not_correct": [
+  {
+   "id": "train-3",
+   "label": "W",
+   "rule": 14
+  },
+  {
+   "id": "train-4",
+   "label": "P",
+   "rule": "9.4-1"
+  },
+  {
+   "id": "train-5",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "train-11",
+   "label": "S",
+   "rule": 1
+  },
+  {
+   "id": "train-15",
+   "label": "P",
+   "rule": 15
+  },
+  {
+   "id": "train-28",
+   "label": "P",
+   "rule": 15
+  },
+  {
+   "id": "train-30",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "train-32",
+   "label": "P",
+   "rule": "9.4-4"
+  },
+  {
+   "id": "train-39",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "train-40",
+   "label": "P",
+   "rule": 19
+  },
+  {
+   "id": "train-51",
+   "label": "W",
+   "rule": 14
+  },
+  {
+   "id": "train-61",
+   "label": "W",
+   "rule": 14
+  },
+  {
+   "id": "train-74",
+   "label": "P",
+   "rule": "9.4-4"
+  },
+  {
+   "id": "train-78",
+   "label": "P",
+   "rule": "9.4-3"
+  },
+  {
+   "id": "train-89",
+   "label": "P",
+   "rule": "9.4-10"
+  },
+  {
+   "id": "train-90",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "train-119",
+   "label": "P",
+   "rule": 6
+  },
+  {
+   "id": "train-121",
+   "label": "P",
+   "rule": 19
+  },
+  {
+   "id": "train-122",
+   "label": "W",
+   "rule": 14
+  },
+  {
+   "id": "train-124",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "train-128",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "train-131",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "train-135",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "train-138",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "train-141",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "train-142",
+   "label": "W",
+   "rule": 14
+  },
+  {
+   "id": "train-145",
+   "label": "P",
+   "rule": "9.4-4"
+  },
+  {
+   "id": "out-3",
+   "label": "P",
+   "rule": "9.4-10"
+  },
+  {
+   "id": "out-7",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-8",
+   "label": "W",
+   "rule": 14
+  },
+  {
+   "id": "out-23",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-24",
+   "label": "P",
+   "rule": "9.4-4"
+  },
+  {
+   "id": "out-29",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-34",
+   "label": "P",
+   "rule": 6
+  },
+  {
+   "id": "out-43",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-54",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-57",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-60",
+   "label": "W",
+   "rule": 14
+  },
+  {
+   "id": "out-67",
+   "label": "W",
+   "rule": 3
+  },
+  {
+   "id": "out-76",
+   "label": "P",
+   "rule": "9.4-4"
+  },
+  {
+   "id": "out-87",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-92",
+   "label": "P",
+   "rule": "9.4-1"
+  },
+  {
+   "id": "out-97",
+   "label": "P",
+   "rule": "9.4-4"
+  },
+  {
+   "id": "out-100",
+   "label": "P",
+   "rule": "9.4-4"
+  },
+  {
+   "id": "out-106",
+   "label": "P",
+   "rule": 6
+  },
+  {
+   "id": "out-108",
+   "label": "W",
+   "rule": 14
+  },
+  {
+   "id": "out-115",
+   "label": "P",
+   "rule": 18
+  },
+  {
+   "id": "out-123",
+   "label": "W",
+   "rule": 3
+  },
+  {
+   "id": "out-124",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-129",
+   "label": "W",
+   "rule": 14
+  },
+  {
+   "id": "out-134",
+   "label": "P",
+   "rule": 6
+  },
+  {
+   "id": "out-135",
+   "label": "P",
+   "rule": 6
+  },
+  {
+   "id": "out-140",
+   "label": "S",
+   "rule": 1
+  },
+  {
+   "id": "out-141",
+   "label": "P",
+   "rule": "9.4-10"
+  },
+  {
+   "id": "out-146",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-147",
+   "label": "P",
+   "rule": 2
+  },
+  {
+   "id": "out-150",
+   "label": "P",
+   "rule": 12
+  }
+ ],
+ "errors": 0,
+ "per_set": {
+  "train": {
+   "questions": 150,
+   "rerun_questions": 0,
+   "wall_seconds": 510,
+   "seconds_per_question": {
+    "mean": 6.3,
+    "median": 5.4,
+    "max": 20.1
+   },
+   "usage": {
+    "prompt_tokens": 2187366,
+    "completion_tokens": 23362,
+    "total_tokens": 2210728,
+    "calls": 273
+   },
+   "usage_by_caller": {
+    "decomposer": {
+     "prompt_tokens": 38414,
+     "completion_tokens": 6614,
+     "total_tokens": 45028,
+     "calls": 123
+    },
+    "answer": {
+     "prompt_tokens": 2148952,
+     "completion_tokens": 16748,
+     "total_tokens": 2165700,
+     "calls": 150
+    }
+   },
+   "tokens_per_question": 14738,
+   "list_price_usd": 0.342
+  },
+  "test": {
+   "questions": 150,
+   "rerun_questions": 0,
+   "wall_seconds": 452,
+   "seconds_per_question": {
+    "mean": 5.8,
+    "median": 5.3,
+    "max": 19.7
+   },
+   "usage": {
+    "prompt_tokens": 2343276,
+    "completion_tokens": 22343,
+    "total_tokens": 2365619,
+    "calls": 285
+   },
+   "usage_by_caller": {
+    "decomposer": {
+     "prompt_tokens": 37777,
+     "completion_tokens": 6216,
+     "total_tokens": 43993,
+     "calls": 135
+    },
+    "answer": {
+     "prompt_tokens": 2305499,
+     "completion_tokens": 16127,
+     "total_tokens": 2321626,
+     "calls": 150
+    }
+   },
+   "tokens_per_question": 15771,
+   "list_price_usd": 0.365
+  }
+ },
+ "total_tokens": 4576347,
+ "list_price_usd": 0.71
+}
