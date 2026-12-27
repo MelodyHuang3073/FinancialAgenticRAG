@@ -38,7 +38,7 @@
  {
   "doc_name": "ADOBE_2025_10K",
   "question": "What is Adobe's quick ratio at the end of fiscal 2025? If the quick ratio is not something a financial analyst would ask about a company like this, state that and explain why. Round your answer to two decimal places.",
-  "answer": "The quick ratio is about 0.88, calculated as (cash and cash equivalents $5,431 million + short-term investments $1,164 million + accounts receivable $2,344 million) / total current liabilities $10,200 million.",
+  "answer": "The quick ratio is about 1.00, calculated as (total current assets $10,163 million - inventories, none reported) / total current liabilities $10,200 million (current assets less inventory, the same convention as the training set's 3M and Amcor quick-ratio questions, where prepaid and other current assets are small).",
   "question_type": "domain-relevant"
  },
  {
@@ -890,7 +890,7 @@
  {
   "doc_name": "WALMART_2025_10K",
   "question": "Does Walmart have a reasonably healthy liquidity profile based on its quick ratio for fiscal 2025 (ended January 31, 2025)? If the quick ratio is not relevant to measure liquidity, please state that and explain why.",
-  "answer": "No. The quick ratio was about 0.20, calculated as (cash and cash equivalents $9,037 million + receivables $9,975 million) / current liabilities $96,584 million, well below 1x (Walmart relies on fast inventory turnover and supplier credit).",
+  "answer": "No. The quick ratio was about 0.24, calculated as (total current assets $79,458 million - inventories $56,435 million) / current liabilities $96,584 million (current assets less inventory, the same convention as the training set's 3M and Amcor quick-ratio questions, where prepaid and other current assets are small), well below 1x (Walmart relies on fast inventory turnover and supplier credit).",
   "question_type": "domain-relevant"
  },
  {
