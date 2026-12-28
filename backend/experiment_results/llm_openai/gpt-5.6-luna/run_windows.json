@@ -1,0 +1,27 @@
+{
+ "note": "gpt-5.6-luna, code 7b1040d (app/ and llm_runner/ identical to 2339eaa). Both sets ran at the same time (llm_runner/launch.ps1, 2 processes per set) in one pass. start = common launch time (config.json), end = the set's last .done marker. No question failed, so no record was removed or re-run. The 2-question smoke test is not included.",
+ "train": {
+  "passes": [
+   {
+    "pass": "single",
+    "start": "2026-12-28 19:46:09",
+    "end": "2026-12-28 19:56:41",
+    "seconds": 632
+   }
+  ],
+  "rerun_questions": [],
+  "wall_seconds": 632
+ },
+ "test": {
+  "passes": [
+   {
+    "pass": "single",
+    "start": "2026-12-28 19:46:09",
+    "end": "2026-12-28 19:55:17",
+    "seconds": 548
+   }
+  ],
+  "rerun_questions": [],
+  "wall_seconds": 548
+ }
+}

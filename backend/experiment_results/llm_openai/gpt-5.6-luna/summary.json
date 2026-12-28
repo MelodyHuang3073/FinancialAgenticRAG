@@ -1,0 +1,271 @@
+{
+ "all": {
+  "n": 300,
+  "C": 281,
+  "S": 1,
+  "P": 9,
+  "W": 9
+ },
+ "train": {
+  "n": 150,
+  "C": 143,
+  "S": 0,
+  "P": 4,
+  "W": 3
+ },
+ "test": {
+  "n": 150,
+  "C": 138,
+  "S": 1,
+  "P": 5,
+  "W": 6
+ },
+ "by_type": {
+  "domain-relevant": {
+   "n": 100,
+   "C": 93,
+   "S": 0,
+   "P": 5,
+   "W": 2
+  },
+  "metrics-generated": {
+   "n": 100,
+   "C": 92,
+   "S": 1,
+   "P": 2,
+   "W": 5
+  },
+  "novel-generated": {
+   "n": 100,
+   "C": 96,
+   "S": 0,
+   "P": 2,
+   "W": 2
+  }
+ },
+ "by_type_and_set": {
+  "train/domain-relevant": {
+   "n": 50,
+   "C": 47,
+   "S": 0,
+   "P": 3,
+   "W": 0
+  },
+  "train/metrics-generated": {
+   "n": 50,
+   "C": 49,
+   "S": 0,
+   "P": 0,
+   "W": 1
+  },
+  "train/novel-generated": {
+   "n": 50,
+   "C": 47,
+   "S": 0,
+   "P": 1,
+   "W": 2
+  },
+  "test/domain-relevant": {
+   "n": 50,
+   "C": 46,
+   "S": 0,
+   "P": 2,
+   "W": 2
+  },
+  "test/metrics-generated": {
+   "n": 50,
+   "C": 43,
+   "S": 1,
+   "P": 2,
+   "W": 4
+  },
+  "test/novel-generated": {
+   "n": 50,
+   "C": 49,
+   "S": 0,
+   "P": 1,
+   "W": 0
+  }
+ },
+ "w_breakdown": {
+  "train": {
+   "wrong": 2,
+   "lack": 1
+  },
+  "test": {
+   "wrong": 6
+  }
+ },
+ "not_correct": [
+  {
+   "id": "train-61",
+   "label": "P",
+   "rule": "9.4-4"
+  },
+  {
+   "id": "train-95",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "train-119",
+   "label": "P",
+   "rule": 6
+  },
+  {
+   "id": "train-121",
+   "label": "P",
+   "rule": 19
+  },
+  {
+   "id": "train-124",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "train-133",
+   "label": "P",
+   "rule": 19
+  },
+  {
+   "id": "train-141",
+   "label": "W",
+   "rule": 13
+  },
+  {
+   "id": "out-7",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-29",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-34",
+   "label": "P",
+   "rule": 6
+  },
+  {
+   "id": "out-40",
+   "label": "P",
+   "rule": "9.4-10"
+  },
+  {
+   "id": "out-57",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-67",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-87",
+   "label": "W",
+   "rule": 6
+  },
+  {
+   "id": "out-92",
+   "label": "P",
+   "rule": 18
+  },
+  {
+   "id": "out-97",
+   "label": "P",
+   "rule": "9.4-4"
+  },
+  {
+   "id": "out-129",
+   "label": "W",
+   "rule": 14
+  },
+  {
+   "id": "out-134",
+   "label": "P",
+   "rule": 6
+  },
+  {
+   "id": "out-146",
+   "label": "S",
+   "rule": 1
+  }
+ ],
+ "errors": 0,
+ "per_set": {
+  "train": {
+   "questions": 150,
+   "rerun_questions": 0,
+   "wall_seconds": 632,
+   "seconds_per_question": {
+    "mean": 7.7,
+    "median": 6.8,
+    "max": 63.2
+   },
+   "usage": {
+    "prompt_tokens": 2226792,
+    "completion_tokens": 64819,
+    "reasoning_tokens": 40892,
+    "total_tokens": 2291611,
+    "calls": 273
+   },
+   "usage_by_caller": {
+    "decomposer": {
+     "prompt_tokens": 38291,
+     "completion_tokens": 34349,
+     "reasoning_tokens": 25252,
+     "total_tokens": 72640,
+     "calls": 123
+    },
+    "answer": {
+     "prompt_tokens": 2188501,
+     "completion_tokens": 30470,
+     "reasoning_tokens": 15640,
+     "total_tokens": 2218971,
+     "calls": 150
+    }
+   },
+   "tokens_per_question": 15277,
+   "list_price_usd": 0.523
+  },
+  "test": {
+   "questions": 150,
+   "rerun_questions": 0,
+   "wall_seconds": 548,
+   "seconds_per_question": {
+    "mean": 7.0,
+    "median": 6.6,
+    "max": 19.1
+   },
+   "usage": {
+    "prompt_tokens": 2345713,
+    "completion_tokens": 63059,
+    "reasoning_tokens": 40122,
+    "total_tokens": 2408772,
+    "calls": 285
+   },
+   "usage_by_caller": {
+    "decomposer": {
+     "prompt_tokens": 37642,
+     "completion_tokens": 31933,
+     "reasoning_tokens": 22938,
+     "total_tokens": 69575,
+     "calls": 135
+    },
+    "answer": {
+     "prompt_tokens": 2308071,
+     "completion_tokens": 31126,
+     "reasoning_tokens": 17184,
+     "total_tokens": 2339197,
+     "calls": 150
+    }
+   },
+   "tokens_per_question": 16058,
+   "list_price_usd": 0.545
+  }
+ },
+ "total_tokens": 4700383,
+ "list_price_usd": 1.07
+}
